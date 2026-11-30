@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "3999ad979e10350ff172cb8be9f16054",
+    "content-hash": "2ebf385829016536479620b13c37c326",
     "packages": [
         {
             "name": "barryvdh/laravel-dompdf",
@@ -8079,6 +8079,225 @@
             "time": "2026-02-18T12:37:06+00:00"
         },
         {
+            "name": "qase/php-commons",
+            "version": "2.1.23",
+            "source": {
+                "type": "git",
+                "url": "https://github.com/qase-tms/qase-php-commons.git",
+                "reference": "9e59988fe3d1d6af3e980b742c2e19ed0198a188"
+            },
+            "dist": {
+                "type": "zip",
+                "url": "https://api.github.com/repos/qase-tms/qase-php-commons/zipball/9e59988fe3d1d6af3e980b742c2e19ed0198a188",
+                "reference": "9e59988fe3d1d6af3e980b742c2e19ed0198a188",
+                "shasum": ""
+            },
+            "require": {
+                "php": "^8.0",
+                "qase/qase-api-client": "^1.1.5",
+                "qase/qase-api-v2-client": "^1.1.5",
+                "ramsey/uuid": "^4.7"
+            },
+            "require-dev": {
+                "ext-json": "*",
+                "phpunit/phpunit": "^9 || ^10 || ^11"
+            },
+            "type": "library",
+            "autoload": {
+                "psr-4": {
+                    "Qase\\PhpCommons\\": "src/"
+                }
+            },
+            "notification-url": "https://packagist.org/downloads/",
+            "license": [
+                "Apache-2.0"
+            ],
+            "authors": [
+                {
+                    "name": "Qase Team",
+                    "email": "support@qase.io"
+                }
+            ],
+            "description": "Library with common classes for Qase PHP reporters",
+            "homepage": "https://qase.io",
+            "keywords": [
+                "common",
+                "php",
+                "qase",
+                "reporter",
+                "tms"
+            ],
+            "support": {
+                "issues": "https://github.com/qase-tms/qase-php-commons/issues",
+                "source": "https://github.com/qase-tms/qase-php-commons/tree/v2.1.23"
+            },
+            "time": "2026-10-27T16:18:59+00:00"
+        },
+        {
+            "name": "qase/phpunit-reporter",
+            "version": "2.1.13",
+            "source": {
+                "type": "git",
+                "url": "https://github.com/qase-tms/qase-phpunit.git",
+                "reference": "6c9b4c3192ef3dc7f539c3440dec5893232adf3a"
+            },
+            "dist": {
+                "type": "zip",
+                "url": "https://api.github.com/repos/qase-tms/qase-phpunit/zipball/6c9b4c3192ef3dc7f539c3440dec5893232adf3a",
+                "reference": "6c9b4c3192ef3dc7f539c3440dec5893232adf3a",
+                "shasum": ""
+            },
+            "require": {
+                "php": "^8.1",
+                "phpunit/phpunit": "^10 || ^11 || ^12",
+                "qase/php-commons": "^2.1.18"
+            },
+            "type": "library",
+            "autoload": {
+                "psr-4": {
+                    "Qase\\PHPUnitReporter\\": "src/"
+                }
+            },
+            "notification-url": "https://packagist.org/downloads/",
+            "license": [
+                "Apache-2.0"
+            ],
+            "authors": [
+                {
+                    "name": "Qase Team",
+                    "email": "support@qase.io"
+                }
+            ],
+            "description": "Qase PHPUnit reporter",
+            "homepage": "https://qase.io",
+            "keywords": [
+                "common",
+                "php",
+                "phpunit",
+                "qase",
+                "reporter",
+                "tms",
+                "unit"
+            ],
+            "support": {
+                "issues": "https://github.com/qase-tms/qase-phpunit/issues",
+                "source": "https://github.com/qase-tms/qase-phpunit/tree/v2.1.13"
+            },
+            "time": "2026-11-02T07:20:19+00:00"
+        },
+        {
+            "name": "qase/qase-api-client",
+            "version": "1.1.16",
+            "source": {
+                "type": "git",
+                "url": "https://github.com/qase-tms/qase-api-client.git",
+                "reference": "12816711ae9d96c555c9eb4a9a3843a48ca3ff91"
+            },
+            "dist": {
+                "type": "zip",
+                "url": "https://api.github.com/repos/qase-tms/qase-api-client/zipball/12816711ae9d96c555c9eb4a9a3843a48ca3ff91",
+                "reference": "12816711ae9d96c555c9eb4a9a3843a48ca3ff91",
+                "shasum": ""
+            },
+            "require": {
+                "ext-curl": "*",
+                "ext-json": "*",
+                "ext-mbstring": "*",
+                "guzzlehttp/guzzle": "^7.3",
+                "guzzlehttp/psr7": "^1.7 || ^2.0",
+                "php": "^8.0"
+            },
+            "require-dev": {
+                "phpunit/phpunit": "^9"
+            },
+            "type": "library",
+            "autoload": {
+                "psr-4": {
+                    "Qase\\APIClientV1\\": "src/"
+                }
+            },
+            "notification-url": "https://packagist.org/downloads/",
+            "license": [
+                "Apache-2.0"
+            ],
+            "authors": [
+                {
+                    "name": "Qase Team",
+                    "email": "support@qase.io"
+                }
+            ],
+            "description": "Qase TestOps API V1 client for PHP",
+            "homepage": "https://developers.qase.io",
+            "keywords": [
+                "api",
+                "client",
+                "php",
+                "qase",
+                "tms"
+            ],
+            "support": {
+                "issues": "https://github.com/qase-tms/qase-api-client/issues",
+                "source": "https://github.com/qase-tms/qase-api-client/tree/v1.1.16"
+            },
+            "time": "2026-08-17T09:58:38+00:00"
+        },
+        {
+            "name": "qase/qase-api-v2-client",
+            "version": "1.1.5",
+            "source": {
+                "type": "git",
+                "url": "https://github.com/qase-tms/qase-api-v2-client.git",
+                "reference": "9cc363fc035bd66b8bdae5cf894525136d660000"
+            },
+            "dist": {
+                "type": "zip",
+                "url": "https://api.github.com/repos/qase-tms/qase-api-v2-client/zipball/9cc363fc035bd66b8bdae5cf894525136d660000",
+                "reference": "9cc363fc035bd66b8bdae5cf894525136d660000",
+                "shasum": ""
+            },
+            "require": {
+                "ext-curl": "*",
+                "ext-json": "*",
+                "ext-mbstring": "*",
+                "guzzlehttp/guzzle": "^7.3",
+                "guzzlehttp/psr7": "^1.7 || ^2.0",
+                "php": "^8.0"
+            },
+            "require-dev": {
+                "phpunit/phpunit": "^9"
+            },
+            "type": "library",
+            "autoload": {
+                "psr-4": {
+                    "Qase\\APIClientV2\\": "src/"
+                }
+            },
+            "notification-url": "https://packagist.org/downloads/",
+            "license": [
+                "Apache-2.0"
+            ],
+            "authors": [
+                {
+                    "name": "Qase Team",
+                    "email": "support@qase.io"
+                }
+            ],
+            "description": "Qase TestOps API V2 client for PHP",
+            "homepage": "https://developers.qase.io",
+            "keywords": [
+                "api",
+                "client",
+                "php",
+                "qase",
+                "tms"
+            ],
+            "support": {
+                "issues": "https://github.com/qase-tms/qase-api-v2-client/issues",
+                "source": "https://github.com/qase-tms/qase-api-v2-client/tree/v1.1.5"
+            },
+            "time": "2026-04-07T12:51:13+00:00"
+        },
+        {
             "name": "sebastian/cli-parser",
             "version": "3.0.2",
             "source": {
@@ -9252,5 +9471,5 @@
         "php": "^8.2"
     },
     "platform-dev": {},
-    "plugin-api-version": "2.6.0"
+    "plugin-api-version": "2.9.0"
 }

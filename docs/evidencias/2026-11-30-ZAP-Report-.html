@@ -1,0 +1,3533 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ZAP por Informe de Escaneo Checkmarx</title>
+<link
+	href="2026-11-30-ZAP-Report-/normalize/normalize.css" rel="stylesheet">
+<link
+	href="2026-11-30-ZAP-Report-/themes/original/main.css" rel="stylesheet">
+<link
+	href="2026-11-30-ZAP-Report-/themes/original/colors.css" rel="stylesheet">
+</head>
+<body>
+	<header>
+		<h1>ZAP por Informe de Escaneo Checkmarx</h1>
+		<p>
+			<span>Generated with</span> <a href="https://zaproxy.org"><img
+				src="2026-11-30-ZAP-Report-/zap32x32.png" alt="The ZAP logo" class="zap-logo">ZAP</a>
+			<span>on lun 30 nov 2026, at 03:51:04</span>
+		</p>
+		<p>ZAP Versión: 2.17.0</p>
+		<p>
+			ZAP by <a href="https://checkmarx.com/">Checkmarx</a>
+		</p>
+	</header>
+
+	<main>
+
+		<section id="contents" class="contents">
+			<h2>Contents</h2>
+			<nav>
+				<ol>
+					<li><a
+						href="#about-this-report">About This Report</a>
+						<ol>
+							
+							<li><a
+								href="#report-parameters">Report Parameters</a></li>
+						</ol></li>
+					<data-th-block>
+					<li><a
+						href="#summaries">Summaries</a>
+						<ol>
+							<li><a
+								href="#risk-confidence-counts">Alert Counts by Risk and Confidence</a></li>
+							<li><a
+								href="#site-risk-counts">Alert Counts by Site and Risk</a></li>
+							<li><a
+								href="#alert-type-counts">Alert Counts by Alert Type</a></li>
+							<li><a
+								href="#insights">Insights</a></li>
+						</ol></li>
+					<li><a
+						href="#alerts">Alerts</a>
+						<ol>
+							
+							
+							
+							
+							
+							
+							
+							<li><a
+								href="#alerts--risk-3-confidence-2"><span>Risk</span>=<span
+									class="risk-level">Alto</span>, <span>Confidence</span>=<span
+									class="confidence-level">Media</span> <span>(1)</span></a></li>
+							
+							
+							  
+							
+							
+							
+							
+							<li><a
+								href="#alerts--risk-2-confidence-3"><span>Risk</span>=<span
+									class="risk-level">Medio</span>, <span>Confidence</span>=<span
+									class="confidence-level">Alta</span> <span>(2)</span></a></li>
+							
+							<li><a
+								href="#alerts--risk-2-confidence-2"><span>Risk</span>=<span
+									class="risk-level">Medio</span>, <span>Confidence</span>=<span
+									class="confidence-level">Media</span> <span>(1)</span></a></li>
+							
+							
+							  
+							
+							
+							
+							
+							
+							
+							<li><a
+								href="#alerts--risk-1-confidence-2"><span>Risk</span>=<span
+									class="risk-level">Bajo</span>, <span>Confidence</span>=<span
+									class="confidence-level">Media</span> <span>(5)</span></a></li>
+							
+							
+							  
+							
+							
+							
+							
+							<li><a
+								href="#alerts--risk-0-confidence-3"><span>Risk</span>=<span
+									class="risk-level">Informativo</span>, <span>Confidence</span>=<span
+									class="confidence-level">Alta</span> <span>(1)</span></a></li>
+							
+							<li><a
+								href="#alerts--risk-0-confidence-2"><span>Risk</span>=<span
+									class="risk-level">Informativo</span>, <span>Confidence</span>=<span
+									class="confidence-level">Media</span> <span>(2)</span></a></li>
+							
+							
+							  
+						</ol></li>
+					<li><a
+						href="#appendix">Appendix</a>
+						<ol>
+							<li><a
+								href="#alert-types">Alert Types</a></li>
+						</ol></li>
+					</data-th-block>
+				</ol>
+			</nav>
+		</section>
+
+		<section
+			id="about-this-report" class="about-this-report">
+			<h2>About This Report</h2>
+
+			
+
+			<section
+				id="report-parameters">
+				<h3>Report Parameters</h3>
+				<div class="report-parameters--container">
+					<h4>Contexts</h4>
+					
+					
+					<p>No contexts were selected, so all contexts were included by default.</p>
+					  
+
+					<h4>Sites</h4>
+					
+					<p>The following sites were included:</p>
+					<ul class="sites-list">
+						<li><span class="site">http://127.0.0.1:8000</span></li>
+					</ul>
+					
+					<p>(If no sites were selected, all sites were included by default.)</p>
+					<p>An included site must also be within one of the included contexts for its data to be included in the report.</p>
+
+					<h4>Risk levels</h4>
+					<p>
+						<span>Included</span>:
+						 
+						<span class="included-risk-codes"><span class="risk-level">Alto</span>, <span class="risk-level">Medio</span>, <span class="risk-level">Bajo</span>, <span class="risk-level">Informativo</span></span>
+					</p>
+					<p>
+						<span>Excluded</span>:
+						 <span>None</span>
+						
+					</p>
+
+					<h4>Confidence levels</h4>
+					<p>
+						<span>Included</span>:
+						
+						
+						<span class="included-confidence-codes"><span class="confidence-level">Confirmado por Usuario</span>, <span class="confidence-level">Alta</span>, <span class="confidence-level">Media</span>, <span class="confidence-level">Baja</span></span>
+					</p>
+					<p>
+						<span>Excluded</span>:
+						
+						
+						<span class="included-confidence-codes"> <span class="confidence-level">Confirmado por Usuario</span>, <span class="confidence-level">Alta</span>, <span class="confidence-level">Media</span>, <span class="confidence-level">Baja</span>, <span class="confidence-level">Falso positivo</span></span>
+					</p>
+				</div>
+			</section>
+		</section>
+
+		
+		<section>
+			
+		</section>
+		
+		<section id="summaries" class="summaries">
+			<h2>Summaries</h2>
+
+			<section
+				id="risk-confidence-counts">
+				<h3>Alert Counts by Risk and Confidence</h3>
+				<table class="risk-confidence-counts-table">
+					<caption>
+						<p>This table shows the number of alerts for each level of risk and confidence included in the report.</p>
+						<p>(The percentages in brackets represent the count as a percentage of the total number of alerts included in the report, rounded to one decimal place.)</p>
+					</caption>
+					<colgroup>
+						<col>
+						<col>
+					</colgroup>
+					<colgroup>
+						<col
+							style="width: 14.0%"><col
+							style="width: 14.0%"><col
+							style="width: 14.0%"><col
+							style="width: 14.0%">
+						<col style="width: 14.0%">
+					</colgroup>
+					<thead>
+						<tr>
+							<td colspan="2" rowspan="2"></td>
+							<th scope="colgroup"
+								colspan="5">Confidence</th>
+						</tr>
+						<tr>
+							<th scope="col">Confirmado por Usuario</th>
+							<th scope="col">Alta</th>
+							<th scope="col">Media</th>
+							<th scope="col">Baja</th>
+							<th scope="col">Total</th>
+						</tr>
+					</thead>
+					<tbody>
+						<tr>
+							<th scope="rowgroup"
+								rowspan="5">Risk</th>
+							<th scope="row">Alto</th>
+							<td><span>0</span><br> <span
+								class="additional-info-percentages">(0,0 %)</span></td>
+							<td><span>0</span><br> <span
+								class="additional-info-percentages">(0,0 %)</span></td>
+							<td><span>1</span><br> <span
+								class="additional-info-percentages">(8,3 %)</span></td>
+							<td><span>0</span><br> <span
+								class="additional-info-percentages">(0,0 %)</span></td>
+							<td><span>1</span><br> <span class="additional-info-percentages">(8,3 %)</span></td>
+						</tr>
+						<tr>
+							
+							<th scope="row">Medio</th>
+							<td><span>0</span><br> <span
+								class="additional-info-percentages">(0,0 %)</span></td>
+							<td><span>2</span><br> <span
+								class="additional-info-percentages">(16,7 %)</span></td>
+							<td><span>1</span><br> <span
+								class="additional-info-percentages">(8,3 %)</span></td>
+							<td><span>0</span><br> <span
+								class="additional-info-percentages">(0,0 %)</span></td>
+							<td><span>3</span><br> <span class="additional-info-percentages">(25,0 %)</span></td>
+						</tr>
+						<tr>
+							
+							<th scope="row">Bajo</th>
+							<td><span>0</span><br> <span
+								class="additional-info-percentages">(0,0 %)</span></td>
+							<td><span>0</span><br> <span
+								class="additional-info-percentages">(0,0 %)</span></td>
+							<td><span>5</span><br> <span
+								class="additional-info-percentages">(41,7 %)</span></td>
+							<td><span>0</span><br> <span
+								class="additional-info-percentages">(0,0 %)</span></td>
+							<td><span>5</span><br> <span class="additional-info-percentages">(41,7 %)</span></td>
+						</tr>
+						<tr>
+							
+							<th scope="row">Informativo</th>
+							<td><span>0</span><br> <span
+								class="additional-info-percentages">(0,0 %)</span></td>
+							<td><span>1</span><br> <span
+								class="additional-info-percentages">(8,3 %)</span></td>
+							<td><span>2</span><br> <span
+								class="additional-info-percentages">(16,7 %)</span></td>
+							<td><span>0</span><br> <span
+								class="additional-info-percentages">(0,0 %)</span></td>
+							<td><span>3</span><br> <span class="additional-info-percentages">(25,0 %)</span></td>
+						</tr>
+						<tr>
+							<th scope="row">Total</th>
+							<td><span>0</span><br> <span
+								class="additional-info-percentages">(0,0 %)</span></td>
+							<td><span>3</span><br> <span
+								class="additional-info-percentages">(25,0 %)</span></td>
+							<td><span>9</span><br> <span
+								class="additional-info-percentages">(75,0 %)</span></td>
+							<td><span>0</span><br> <span
+								class="additional-info-percentages">(0,0 %)</span></td>
+							<td><span>12</span><br> <span
+								class="additional-info-percentages">(100%)</span></td>
+						</tr>
+					</tbody>
+				</table>
+			</section>
+
+			<section
+				id="site-risk-counts">
+				<h3>Alert Counts by Site and Risk</h3>
+				<table class="site-risk-counts-table">
+					<caption>
+						<p>This table shows, for each site for which one or more alerts were raised, the number of alerts raised at each risk level.</p>
+						<p>Alerts with a confidence level of &quot;False Positive&quot; have been excluded from these counts.</p>
+						<p>(The numbers in brackets are the number of alerts raised for the site at or above that risk level.)</p>
+					</caption>
+					<colgroup>
+						<col>
+						<col>
+					</colgroup>
+					<colgroup>
+						<col
+							style="width: 16.25%"><col
+							style="width: 16.25%"><col
+							style="width: 16.25%"><col
+							style="width: 16.25%">
+					</colgroup>
+					<thead>
+						<tr>
+							<td colspan="2" rowspan="2"></td>
+							<th scope="colgroup" colspan="4">Risk</th>
+						</tr>
+						<tr>
+							<th scope="col">
+								<span>Alto</span><br>  <span
+									class="additional-info-percentages">(= Alto)</span>  
+							</th>
+							<th scope="col">
+								<span>Medio</span><br>   <span
+									class="additional-info-percentages">(&gt;= Medio)</span> 
+							</th>
+							<th scope="col">
+								<span>Bajo</span><br>   <span
+									class="additional-info-percentages">(&gt;= Bajo)</span> 
+							</th>
+							<th scope="col">
+								<span>Informativo</span><br>   <span
+									class="additional-info-percentages">(&gt;= Informativo)</span> 
+							</th>
+						</tr>
+					</thead>
+					<tbody>
+						<tr>
+							<th scope="rowgroup"
+								rowspan="1">Site</th>
+							<th scope="row">http://127.0.0.1:8000</th>
+							
+							<td><span>1</span><br> <span
+								class="additional-info-percentages">(1)</span></td>
+							<td><span>3</span><br> <span
+								class="additional-info-percentages">(4)</span></td>
+							<td><span>5</span><br> <span
+								class="additional-info-percentages">(9)</span></td>
+							<td><span>3</span><br> <span
+								class="additional-info-percentages">(12)</span></td>
+							
+						</tr>
+					</tbody>
+				</table>
+			</section>
+
+			<section
+				id="alert-type-counts">
+				<h3>Alert Counts by Alert Type</h3>
+				<table class="alert-type-counts-table">
+					<caption>
+						<p>This table shows the number of alerts of each alert type, together with the alert type&#39;s risk level.</p>
+						<p>(The percentages in brackets represent each count as a percentage, rounded to one decimal place, of the total number of alerts included in this report.)</p>
+					</caption>
+					<thead>
+						<tr>
+							<th scope="col">Alert type</th>
+							<th scope="col">Risk</th>
+							<th scope="col">Count</th>
+						</tr>
+					</thead>
+					<tbody>
+						<tr>
+							<th scope="row"><a
+								href="#alert-type-0">PHP Version with Known Vulnerabilities</a></th>
+							<td class="risk-level">Alto</td>
+							<td><span>1</span><br> <span
+								class="additional-info-percentages">(8,3 %)</span></td>
+						</tr>
+						<tr>
+							<th scope="row"><a
+								href="#alert-type-1">Cabecera Content Security Policy (CSP) no configurada</a></th>
+							<td class="risk-level">Medio</td>
+							<td><span>3</span><br> <span
+								class="additional-info-percentages">(25,0 %)</span></td>
+						</tr>
+						<tr>
+							<th scope="row"><a
+								href="#alert-type-2">Falta atributo de integridad de recursos secundarios</a></th>
+							<td class="risk-level">Medio</td>
+							<td><span>4</span><br> <span
+								class="additional-info-percentages">(33,3 %)</span></td>
+						</tr>
+						<tr>
+							<th scope="row"><a
+								href="#alert-type-3">Falta de cabecera Anti-Clickjacking</a></th>
+							<td class="risk-level">Medio</td>
+							<td><span>2</span><br> <span
+								class="additional-info-percentages">(16,7 %)</span></td>
+						</tr>
+						<tr>
+							<th scope="row"><a
+								href="#alert-type-4">Cookie Sin Flag HttpOnly</a></th>
+							<td class="risk-level">Bajo</td>
+							<td><span>4</span><br> <span
+								class="additional-info-percentages">(33,3 %)</span></td>
+						</tr>
+						<tr>
+							<th scope="row"><a
+								href="#alert-type-5">El servidor divulga información mediante un campo(s) de encabezado de respuesta HTTP &#39;&#39;&#39;&#39;X-Powered-By&#39;&#39;&#39;&#39;</a></th>
+							<td class="risk-level">Bajo</td>
+							<td><span>5</span><br> <span
+								class="additional-info-percentages">(41,7 %)</span></td>
+						</tr>
+						<tr>
+							<th scope="row"><a
+								href="#alert-type-6">Falta encabezado X-Content-Type-Options</a></th>
+							<td class="risk-level">Bajo</td>
+							<td><span>3</span><br> <span
+								class="additional-info-percentages">(25,0 %)</span></td>
+						</tr>
+						<tr>
+							<th scope="row"><a
+								href="#alert-type-7">Gran redirección detectada (posible fuga de información confidencial)</a></th>
+							<td class="risk-level">Bajo</td>
+							<td><span>3</span><br> <span
+								class="additional-info-percentages">(25,0 %)</span></td>
+						</tr>
+						<tr>
+							<th scope="row"><a
+								href="#alert-type-8">Inclusión de archivos fuente JavaScript entre dominios</a></th>
+							<td class="risk-level">Bajo</td>
+							<td><span>2</span><br> <span
+								class="additional-info-percentages">(16,7 %)</span></td>
+						</tr>
+						<tr>
+							<th scope="row"><a
+								href="#alert-type-9">Aplicación Web Moderna</a></th>
+							<td class="risk-level">Informativo</td>
+							<td><span>2</span><br> <span
+								class="additional-info-percentages">(16,7 %)</span></td>
+						</tr>
+						<tr>
+							<th scope="row"><a
+								href="#alert-type-10">Petición de Autenticación Identificada</a></th>
+							<td class="risk-level">Informativo</td>
+							<td><span>1</span><br> <span
+								class="additional-info-percentages">(8,3 %)</span></td>
+						</tr>
+						<tr>
+							<th scope="row"><a
+								href="#alert-type-11">Respuesta de Gestión de Sesión Identificada</a></th>
+							<td class="risk-level">Informativo</td>
+							<td><span>5</span><br> <span
+								class="additional-info-percentages">(41,7 %)</span></td>
+						</tr>
+					</tbody>
+					<tfoot>
+						<tr>
+							<th scope="row">Total</th>
+							<td></td>
+							<td>12</td>
+						</tr>
+					</tfoot>
+				</table>
+			</section>
+			
+			<section
+				id="insights">
+				<h3 class="left-header">Insights</h3>
+				
+				<table class="insights-table">
+						<caption>
+						<p>This table shows information that is likely to be very relevant to you, but which is not related to vulnerabilities, or potentially even related to the application in question.</p>
+					</caption>
+					<thead>
+					<tr>
+						<th scope="col">Level</th>
+						<th scope="col">Razón</th>
+						<th scope="col">Site</th>
+						<th scope="col">Descripción</th>
+						<th scope="col">Statistic</th>
+					</tr>
+					</thead>
+					<tbody>
+					
+						<tr>
+						<td class="risk-1">
+							<div>Bajo</div>
+						</td>
+						<td>
+							<div>Advertencia</div>
+						</td>
+						<td>
+							<div></div>
+						</td>
+						<td>
+							<div>ZAP warnings logged - see the zap.log file for details</div>
+						</td>
+						<td align="center">
+							<div>1   </div>
+						</td>
+						</tr>
+					
+						<tr>
+						<td class="risk-0">
+							<div>Información</div>
+						</td>
+						<td>
+							<div>Informativo</div>
+						</td>
+						<td>
+							<div>http://127.0.0.1:8000</div>
+						</td>
+						<td>
+							<div>Percentage of responses with status code 2xx</div>
+						</td>
+						<td align="center">
+							<div>61 %</div>
+						</td>
+						</tr>
+					
+						<tr>
+						<td class="risk-0">
+							<div>Información</div>
+						</td>
+						<td>
+							<div>Informativo</div>
+						</td>
+						<td>
+							<div>http://127.0.0.1:8000</div>
+						</td>
+						<td>
+							<div>Percentage of responses with status code 3xx</div>
+						</td>
+						<td align="center">
+							<div>38 %</div>
+						</td>
+						</tr>
+					
+						<tr>
+						<td class="risk-0">
+							<div>Información</div>
+						</td>
+						<td>
+							<div>Informativo</div>
+						</td>
+						<td>
+							<div>http://127.0.0.1:8000</div>
+						</td>
+						<td>
+							<div>Percentage of responses with status code 4xx</div>
+						</td>
+						<td align="center">
+							<div>1 %</div>
+						</td>
+						</tr>
+					
+						<tr>
+						<td class="risk-0">
+							<div>Información</div>
+						</td>
+						<td>
+							<div>Informativo</div>
+						</td>
+						<td>
+							<div>http://127.0.0.1:8000</div>
+						</td>
+						<td>
+							<div>Percentage of endpoints with content type text/html</div>
+						</td>
+						<td align="center">
+							<div>80 %</div>
+						</td>
+						</tr>
+					
+						<tr>
+						<td class="risk-0">
+							<div>Información</div>
+						</td>
+						<td>
+							<div>Informativo</div>
+						</td>
+						<td>
+							<div>http://127.0.0.1:8000</div>
+						</td>
+						<td>
+							<div>Percentage of endpoints with content type text/plain</div>
+						</td>
+						<td align="center">
+							<div>20 %</div>
+						</td>
+						</tr>
+					
+						<tr>
+						<td class="risk-0">
+							<div>Información</div>
+						</td>
+						<td>
+							<div>Informativo</div>
+						</td>
+						<td>
+							<div>http://127.0.0.1:8000</div>
+						</td>
+						<td>
+							<div>Percentage of endpoints with method GET</div>
+						</td>
+						<td align="center">
+							<div>80 %</div>
+						</td>
+						</tr>
+					
+						<tr>
+						<td class="risk-0">
+							<div>Información</div>
+						</td>
+						<td>
+							<div>Informativo</div>
+						</td>
+						<td>
+							<div>http://127.0.0.1:8000</div>
+						</td>
+						<td>
+							<div>Percentage of endpoints with method POST</div>
+						</td>
+						<td align="center">
+							<div>20 %</div>
+						</td>
+						</tr>
+					
+						<tr>
+						<td class="risk-0">
+							<div>Información</div>
+						</td>
+						<td>
+							<div>Informativo</div>
+						</td>
+						<td>
+							<div>http://127.0.0.1:8000</div>
+						</td>
+						<td>
+							<div>Count of total endpoints</div>
+						</td>
+						<td align="center">
+							<div>5   </div>
+						</td>
+						</tr>
+					
+						<tr>
+						<td class="risk-0">
+							<div>Información</div>
+						</td>
+						<td>
+							<div>Informativo</div>
+						</td>
+						<td>
+							<div>http://127.0.0.1:8000</div>
+						</td>
+						<td>
+							<div>Percentage of slow responses</div>
+						</td>
+						<td align="center">
+							<div>100 %</div>
+						</td>
+						</tr>
+					
+					</tbody>
+				</table>
+			</section>
+		</section>
+
+		<section id="alerts" class="alerts">
+			<h2>Alerts</h2>
+			<ol>
+				
+				 
+				
+				
+				
+				
+				<li id="alerts--risk-3-confidence-2">
+					<h3>
+						<span>Risk</span>=<span
+							class="risk-level">Alto</span>, <span>Confidence</span>=<span
+							class="confidence-level">Media</span> <span>(1)</span>
+					</h3>
+					<ol>
+						
+						<li class="alerts--site-li">
+							<h4>
+								<span class="site">http://127.0.0.1:8000</span> <span>(1)</span>
+							</h4>
+							<ol>
+								
+								<li>
+									<h5>
+										<a
+											href="#alert-type-0">PHP Version with Known Vulnerabilities</a> <span>(1)</span>
+									</h5>
+									<ol>
+										<li><details>
+												<summary>
+													<span class="request-method-n-url">GET http://127.0.0.1:8000/sitemap.xml</span>
+												</summary>
+												
+<table class="alerts-table">
+	<tr>
+		<th scope="row">Alert tags</th>
+		<td>
+			<ul class="alert-tags-list">
+				<li>
+					<span><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-7258">CVE-2026-7258</a></span> 
+				</li>
+				<li>
+					<span><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-7259">CVE-2026-7259</a></span> 
+				</li>
+				<li>
+					<span><a href="https://nvd.nist.gov/vuln/detail/CVE-2025-1220">CVE-2025-1220</a></span> 
+				</li>
+				<li>
+					<span><a href="https://owasp.org/Top10/2021/A06_2021-Vulnerable_and_Outdated_Components/">OWASP_2021_A06</a></span> 
+				</li>
+				<li>
+					<span><a href="https://nvd.nist.gov/vuln/detail/CVE-2025-1861">CVE-2025-1861</a></span> 
+				</li>
+				<li>
+					<span><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-17544">CVE-2026-17544</a></span> 
+				</li>
+				<li>
+					<span><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-17543">CVE-2026-17543</a></span> 
+				</li>
+				<li>
+					<span><a href="https://nvd.nist.gov/vuln/detail/CVE-2024-9026">CVE-2024-9026</a></span> 
+				</li>
+				<li>
+					<span><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-92842">CVE-2026-92842</a></span> 
+				</li>
+				<li>
+					<span><a href="https://nvd.nist.gov/vuln/detail/CVE-2024-8932">CVE-2024-8932</a></span> 
+				</li>
+				<li>
+					<span><a href="https://nvd.nist.gov/vuln/detail/CVE-2024-4577">CVE-2024-4577</a></span> 
+				</li>
+				<li>
+					 <span>POLICY_API = </span>
+				</li>
+				<li>
+					 <span>POLICY_PENTEST = </span>
+				</li>
+				<li>
+					<span><a href="https://nvd.nist.gov/vuln/detail/CVE-2024-2756">CVE-2024-2756</a></span> 
+				</li>
+				<li>
+					<span><a href="https://nvd.nist.gov/vuln/detail/CVE-2024-2757">CVE-2024-2757</a></span> 
+				</li>
+				<li>
+					<span><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-6722">CVE-2026-6722</a></span> 
+				</li>
+				<li>
+					<span><a href="https://nvd.nist.gov/vuln/detail/CVE-2025-14181">CVE-2025-14181</a></span> 
+				</li>
+				<li>
+					<span><a href="https://nvd.nist.gov/vuln/detail/CVE-2025-14180">CVE-2025-14180</a></span> 
+				</li>
+				<li>
+					<span><a href="https://owasp.org/www-project-web-security-testing-guide/v42/4-Web_Application_Security_Testing/01-Information_Gathering/08-Fingerprint_Web_Application_Framework">WSTG-v42-INFO-08</a></span> 
+				</li>
+				<li>
+					<span><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-7263">CVE-2026-7263</a></span> 
+				</li>
+				<li>
+					<span><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-93682">CVE-2026-93682</a></span> 
+				</li>
+				<li>
+					<span><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-109618">CVE-2026-109618</a></span> 
+				</li>
+				<li>
+					<span><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-7260">CVE-2026-7260</a></span> 
+				</li>
+				<li>
+					<span><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-7261">CVE-2026-7261</a></span> 
+				</li>
+				<li>
+					<span><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-7262">CVE-2026-7262</a></span> 
+				</li>
+				<li>
+					<span><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-109619">CVE-2026-109619</a></span> 
+				</li>
+				<li>
+					<span><a href="https://nvd.nist.gov/vuln/detail/CVE-2024-8926">CVE-2024-8926</a></span> 
+				</li>
+				<li>
+					 <span>POLICY_QA_FULL = </span>
+				</li>
+				<li>
+					 <span>POLICY_QA_STD = </span>
+				</li>
+				<li>
+					<span><a href="https://nvd.nist.gov/vuln/detail/CVE-2024-8925">CVE-2024-8925</a></span> 
+				</li>
+				<li>
+					<span><a href="https://nvd.nist.gov/vuln/detail/CVE-2024-5458">CVE-2024-5458</a></span> 
+				</li>
+				<li>
+					<span><a href="https://nvd.nist.gov/vuln/detail/CVE-2024-8929">CVE-2024-8929</a></span> 
+				</li>
+				<li>
+					<span><a href="https://nvd.nist.gov/vuln/detail/CVE-2024-8927">CVE-2024-8927</a></span> 
+				</li>
+				<li>
+					<span><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-6735">CVE-2026-6735</a></span> 
+				</li>
+				<li>
+					<span><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-6103">CVE-2026-6103</a></span> 
+				</li>
+				<li>
+					<span><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-6104">CVE-2026-6104</a></span> 
+				</li>
+				<li>
+					<span><a href="https://nvd.nist.gov/vuln/detail/CVE-2024-11233">CVE-2024-11233</a></span> 
+				</li>
+				<li>
+					<span><a href="https://nvd.nist.gov/vuln/detail/CVE-2024-11234">CVE-2024-11234</a></span> 
+				</li>
+				<li>
+					<span><a href="https://nvd.nist.gov/vuln/detail/CVE-2024-11235">CVE-2024-11235</a></span> 
+				</li>
+				<li>
+					<span><a href="https://cwe.mitre.org/data/definitions/1395.html">CWE-1395</a></span> 
+				</li>
+				<li>
+					<span><a href="https://nvd.nist.gov/vuln/detail/CVE-2024-11236">CVE-2024-11236</a></span> 
+				</li>
+				<li>
+					<span><a href="https://owasp.org/Top10/2025/A03_2025-Software_Supply_Chain_Failures/">OWASP_2025_A03</a></span> 
+				</li>
+				<li>
+					<span><a href="https://owasp.org/www-project-top-ten/2017/A9_2017-Using_Components_with_Known_Vulnerabilities.html">OWASP_2017_A09</a></span> 
+				</li>
+				<li>
+					<span><a href="https://nvd.nist.gov/vuln/detail/CVE-2025-6491">CVE-2025-6491</a></span> 
+				</li>
+				<li>
+					 <span>POLICY_QA_CICD = </span>
+				</li>
+				<li>
+					<span><a href="https://nvd.nist.gov/vuln/detail/CVE-2025-1217">CVE-2025-1217</a></span> 
+				</li>
+				<li>
+					<span><a href="https://nvd.nist.gov/vuln/detail/CVE-2025-1735">CVE-2025-1735</a></span> 
+				</li>
+				<li>
+					<span><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-12184">CVE-2026-12184</a></span> 
+				</li>
+				<li>
+					<span><a href="https://nvd.nist.gov/vuln/detail/CVE-2025-1734">CVE-2025-1734</a></span> 
+				</li>
+				<li>
+					<span><a href="https://nvd.nist.gov/vuln/detail/CVE-2024-3096">CVE-2024-3096</a></span> 
+				</li>
+				<li>
+					<span><a href="https://nvd.nist.gov/vuln/detail/CVE-2025-1218">CVE-2025-1218</a></span> 
+				</li>
+				<li>
+					<span><a href="https://nvd.nist.gov/vuln/detail/CVE-2025-1219">CVE-2025-1219</a></span> 
+				</li>
+				<li>
+					<span><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-91766">CVE-2026-91766</a></span> 
+				</li>
+				<li>
+					<span><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-91765">CVE-2026-91765</a></span> 
+				</li>
+				<li>
+					<span><a href="https://nvd.nist.gov/vuln/detail/CVE-2025-1736">CVE-2025-1736</a></span> 
+				</li>
+				<li>
+					<span><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-91768">CVE-2026-91768</a></span> 
+				</li>
+				<li>
+					<span><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-91767">CVE-2026-91767</a></span> 
+				</li>
+				<li>
+					<span><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-14355">CVE-2026-14355</a></span> 
+				</li>
+				<li>
+					<span><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-17545">CVE-2026-17545</a></span> 
+				</li>
+				<li>
+					<span><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-91769">CVE-2026-91769</a></span> 
+				</li>
+				<li>
+					<span><a href="https://nvd.nist.gov/vuln/detail/CVE-2025-14179">CVE-2025-14179</a></span> 
+				</li>
+				<li>
+					<span><a href="https://nvd.nist.gov/vuln/detail/CVE-2025-14178">CVE-2025-14178</a></span> 
+				</li>
+				<li>
+					<span><a href="https://nvd.nist.gov/vuln/detail/CVE-2024-1874">CVE-2024-1874</a></span> 
+				</li>
+				<li>
+					<span><a href="https://nvd.nist.gov/vuln/detail/CVE-2025-14177">CVE-2025-14177</a></span> 
+				</li>
+				<li>
+					<span><a href="https://nvd.nist.gov/vuln/detail/CVE-2024-2408">CVE-2024-2408</a></span> 
+				</li>
+				<li>
+					<span><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-7568">CVE-2026-7568</a></span> 
+				</li>
+			</ul>
+		</td>
+	</tr>
+	<tr>
+		<th scope="row">Alert description</th>
+		<td> 
+<p>The server disclosed the version of a server side technology it is running via an HTTP response header, and that version is affected by known vulnerabilities. The version, header and vulnerabilities, listed by severity, are given in the other info. See the references for the details of each.</p>
+
+<p>Note that some distributions backport security fixes without changing the version number, so check whether the fixes have actually been applied before reporting these as confirmed.</p>
+ </td>
+	</tr>
+	<tr>
+		<th scope="row">Other info</th>
+		<td> 
+<p>The server disclosed that it is running PHP version 8.2.12 via the &quot;X-Powered-By&quot; HTTP response header.</p>
+
+<p>56 known vulnerabilities: 3 critical, 10 high, 36 medium, 7 low.</p>
+
+<p>Critical: CVE-2024-1874, CVE-2026-109618, CVE-2026-109619</p>
+
+<p>High: CVE-2024-2757, CVE-2024-4577, CVE-2024-8929, CVE-2025-14179, CVE-2026-12184, CVE-2026-17543, CVE-2026-17544, CVE-2026-6722, CVE-2026-7263, CVE-2026-91765</p>
+
+<p>Medium: CVE-2024-11233, CVE-2024-11234, CVE-2024-11235, CVE-2024-11236, CVE-2024-2408, CVE-2024-2756, CVE-2024-5458, CVE-2024-8926, CVE-2024-8927, CVE-2024-8932, CVE-2025-1217, CVE-2025-1219, CVE-2025-14177, CVE-2025-14178, CVE-2025-14180, CVE-2025-14181, CVE-2025-1734, CVE-2025-1735, CVE-2025-1736, CVE-2025-1861, CVE-2025-6491, CVE-2026-14355, CVE-2026-17545, CVE-2026-6103, CVE-2026-6104, CVE-2026-6735, CVE-2026-7258, CVE-2026-7260, CVE-2026-7261, CVE-2026-7262, CVE-2026-91766, CVE-2026-91767, CVE-2026-91768, CVE-2026-91769, CVE-2026-92842, CVE-2026-93682</p>
+
+<p>Low: CVE-2024-3096, CVE-2024-8925, CVE-2024-9026, CVE-2025-1218, CVE-2025-1220, CVE-2026-7259, CVE-2026-7568</p>
+ </td>
+	</tr>
+	<tr>
+		<th scope="row">Request</th>
+		<td><details open="open">
+				<summary>Request line and header section (240 bytes)</summary>
+				
+				<pre><code>GET http://127.0.0.1:8000/sitemap.xml HTTP/1.1
+host: 127.0.0.1:8000
+user-agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.0.0 Safari/537.36
+pragma: no-cache
+cache-control: no-cache
+
+</code></pre>
+				
+				
+			</details> <details class="request-body" open="open">
+				<summary>Request body (0 bytes)</summary>
+				
+				<pre><code></code></pre>
+				
+				
+			</details></td>
+	</tr>
+	<tr>
+		<th scope="row">Response</th>
+		<td><details open="open">
+				<summary>Status line and header section (204 bytes)</summary>
+				
+				<pre><code>HTTP/1.1 404 Not Found
+Host: 127.0.0.1:8000
+Connection: close
+X-Powered-By: PHP/8.2.12
+Cache-Control: no-cache, private
+date: Mon, 30 Nov 2026 08:44:08 GMT
+Content-Type: text/html; charset=utf-8
+
+</code></pre>
+				
+				
+			</details> <details class="response-body">
+				<summary>Response body (6603 bytes)</summary>
+				
+				<pre><code>&lt;!DOCTYPE html&gt;
+&lt;html lang=&quot;en&quot;&gt;
+    &lt;head&gt;
+        &lt;meta charset=&quot;utf-8&quot;&gt;
+        &lt;meta name=&quot;viewport&quot; content=&quot;width=device-width, initial-scale=1&quot;&gt;
+
+        &lt;title&gt;Not Found&lt;/title&gt;
+
+        &lt;style&gt;
+            /*! normalize.css v8.0.1 | MIT License | github.com/necolas/normalize.css */html{line-height:1.15;-webkit-text-size-adjust:100%}body{margin:0}a{background-color:transparent}code{font-family:monospace,monospace;font-size:1em}[hidden]{display:none}html{font-family:system-ui,-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Helvetica Neue,Arial,Noto Sans,sans-serif,Apple Color Emoji,Segoe UI Emoji,Segoe UI Symbol,Noto Color Emoji;line-height:1.5}*,:after,:before{box-sizing:border-box;border:0 solid #e2e8f0}a{color:inherit;text-decoration:inherit}code{font-family:Menlo,Monaco,Consolas,Liberation Mono,Courier New,monospace}svg,video{display:block;vertical-align:middle}video{max-width:100%;height:auto}.bg-white{--bg-opacity:1;background-color:#fff;background-color:rgba(255,255,255,var(--bg-opacity))}.bg-gray-100{--bg-opacity:1;background-color:#f7fafc;background-color:rgba(247,250,252,var(--bg-opacity))}.border-gray-200{--border-opacity:1;border-color:#edf2f7;border-color:rgba(237,242,247,var(--border-opacity))}.border-gray-400{--border-opacity:1;border-color:#cbd5e0;border-color:rgba(203,213,224,var(--border-opacity))}.border-t{border-top-width:1px}.border-r{border-right-width:1px}.flex{display:flex}.grid{display:grid}.hidden{display:none}.items-center{align-items:center}.justify-center{justify-content:center}.font-semibold{font-weight:600}.h-5{height:1.25rem}.h-8{height:2rem}.h-16{height:4rem}.text-sm{font-size:.875rem}.text-lg{font-size:1.125rem}.leading-7{line-height:1.75rem}.mx-auto{margin-left:auto;margin-right:auto}.ml-1{margin-left:.25rem}.mt-2{margin-top:.5rem}.mr-2{margin-right:.5rem}.ml-2{margin-left:.5rem}.mt-4{margin-top:1rem}.ml-4{margin-left:1rem}.mt-8{margin-top:2rem}.ml-12{margin-left:3rem}.-mt-px{margin-top:-1px}.max-w-xl{max-width:36rem}.max-w-6xl{max-width:72rem}.min-h-screen{min-height:100vh}.overflow-hidden{overflow:hidden}.p-6{padding:1.5rem}.py-4{padding-top:1rem;padding-bottom:1rem}.px-4{padding-left:1rem;padding-right:1rem}.px-6{padding-left:1.5rem;padding-right:1.5rem}.pt-8{padding-top:2rem}.fixed{position:fixed}.relative{position:relative}.top-0{top:0}.right-0{right:0}.shadow{box-shadow:0 1px 3px 0 rgba(0,0,0,.1),0 1px 2px 0 rgba(0,0,0,.06)}.text-center{text-align:center}.text-gray-200{--text-opacity:1;color:#edf2f7;color:rgba(237,242,247,var(--text-opacity))}.text-gray-300{--text-opacity:1;color:#e2e8f0;color:rgba(226,232,240,var(--text-opacity))}.text-gray-400{--text-opacity:1;color:#cbd5e0;color:rgba(203,213,224,var(--text-opacity))}.text-gray-500{--text-opacity:1;color:#a0aec0;color:rgba(160,174,192,var(--text-opacity))}.text-gray-600{--text-opacity:1;color:#718096;color:rgba(113,128,150,var(--text-opacity))}.text-gray-700{--text-opacity:1;color:#4a5568;color:rgba(74,85,104,var(--text-opacity))}.text-gray-900{--text-opacity:1;color:#1a202c;color:rgba(26,32,44,var(--text-opacity))}.uppercase{text-transform:uppercase}.underline{text-decoration:underline}.antialiased{-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale}.tracking-wider{letter-spacing:.05em}.w-5{width:1.25rem}.w-8{width:2rem}.w-auto{width:auto}.grid-cols-1{grid-template-columns:repeat(1,minmax(0,1fr))}@-webkit-keyframes spin{0%{transform:rotate(0deg)}to{transform:rotate(1turn)}}@keyframes spin{0%{transform:rotate(0deg)}to{transform:rotate(1turn)}}@-webkit-keyframes ping{0%{transform:scale(1);opacity:1}75%,to{transform:scale(2);opacity:0}}@keyframes ping{0%{transform:scale(1);opacity:1}75%,to{transform:scale(2);opacity:0}}@-webkit-keyframes pulse{0%,to{opacity:1}50%{opacity:.5}}@keyframes pulse{0%,to{opacity:1}50%{opacity:.5}}@-webkit-keyframes bounce{0%,to{transform:translateY(-25%);-webkit-animation-timing-function:cubic-bezier(.8,0,1,1);animation-timing-function:cubic-bezier(.8,0,1,1)}50%{transform:translateY(0);-webkit-animation-timing-function:cubic-bezier(0,0,.2,1);animation-timing-function:cubic-bezier(0,0,.2,1)}}@keyframes bounce{0%,to{transform:translateY(-25%);-webkit-animation-timing-function:cubic-bezier(.8,0,1,1);animation-timing-function:cubic-bezier(.8,0,1,1)}50%{transform:translateY(0);-webkit-animation-timing-function:cubic-bezier(0,0,.2,1);animation-timing-function:cubic-bezier(0,0,.2,1)}}@media (min-width:640px){.sm\:rounded-lg{border-radius:.5rem}.sm\:block{display:block}.sm\:items-center{align-items:center}.sm\:justify-start{justify-content:flex-start}.sm\:justify-between{justify-content:space-between}.sm\:h-20{height:5rem}.sm\:ml-0{margin-left:0}.sm\:px-6{padding-left:1.5rem;padding-right:1.5rem}.sm\:pt-0{padding-top:0}.sm\:text-left{text-align:left}.sm\:text-right{text-align:right}}@media (min-width:768px){.md\:border-t-0{border-top-width:0}.md\:border-l{border-left-width:1px}.md\:grid-cols-2{grid-template-columns:repeat(2,minmax(0,1fr))}}@media (min-width:1024px){.lg\:px-8{padding-left:2rem;padding-right:2rem}}@media (prefers-color-scheme:dark){.dark\:bg-gray-800{--bg-opacity:1;background-color:#2d3748;background-color:rgba(45,55,72,var(--bg-opacity))}.dark\:bg-gray-900{--bg-opacity:1;background-color:#1a202c;background-color:rgba(26,32,44,var(--bg-opacity))}.dark\:border-gray-700{--border-opacity:1;border-color:#4a5568;border-color:rgba(74,85,104,var(--border-opacity))}.dark\:text-white{--text-opacity:1;color:#fff;color:rgba(255,255,255,var(--text-opacity))}.dark\:text-gray-400{--text-opacity:1;color:#cbd5e0;color:rgba(203,213,224,var(--text-opacity))}}
+        &lt;/style&gt;
+
+        &lt;style&gt;
+            body {
+                font-family: ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, Roboto, &quot;Helvetica Neue&quot;, Arial, &quot;Noto Sans&quot;, sans-serif, &quot;Apple Color Emoji&quot;, &quot;Segoe UI Emoji&quot;, &quot;Segoe UI Symbol&quot;, &quot;Noto Color Emoji&quot;;
+            }
+        &lt;/style&gt;
+    &lt;/head&gt;
+    &lt;body class=&quot;antialiased&quot;&gt;
+        &lt;div class=&quot;relative flex items-top justify-center min-h-screen bg-gray-100 dark:bg-gray-900 sm:items-center sm:pt-0&quot;&gt;
+            &lt;div class=&quot;max-w-xl mx-auto sm:px-6 lg:px-8&quot;&gt;
+                &lt;div class=&quot;flex items-center pt-8 sm:justify-start sm:pt-0&quot;&gt;
+                    &lt;div class=&quot;px-4 text-lg text-gray-500 border-r border-gray-400 tracking-wider&quot;&gt;
+                        404                    &lt;/div&gt;
+
+                    &lt;div class=&quot;ml-4 text-lg text-gray-500 uppercase tracking-wider&quot;&gt;
+                        Not Found                    &lt;/div&gt;
+                &lt;/div&gt;
+            &lt;/div&gt;
+        &lt;/div&gt;
+    &lt;/body&gt;
+&lt;/html&gt;
+</code></pre>
+				
+				
+			</details></td>
+	</tr>
+	
+	
+	<tr>
+		<th scope="row">Evidence</th>
+		<td><pre><code>PHP/8.2.12</code></pre></td>
+	</tr>
+	<tr>
+		<th scope="row">Solution</th>
+		<td> 
+<p>Upgrade PHP to a supported version which includes fixes for the listed vulnerabilities. Also configure the server not to disclose the PHP version, e.g. by setting &quot;expose_php = Off&quot; in php.ini and suppressing version details in the &quot;Server&quot; header.</p>
+ </td>
+	</tr>
+</table>
+
+											</details></li>
+									</ol>
+								</li>
+								
+							</ol>
+						</li>
+						
+					</ol>
+				</li>
+				
+				
+				  
+				 
+				
+				
+				<li id="alerts--risk-2-confidence-3">
+					<h3>
+						<span>Risk</span>=<span
+							class="risk-level">Medio</span>, <span>Confidence</span>=<span
+							class="confidence-level">Alta</span> <span>(2)</span>
+					</h3>
+					<ol>
+						
+						<li class="alerts--site-li">
+							<h4>
+								<span class="site">http://127.0.0.1:8000</span> <span>(2)</span>
+							</h4>
+							<ol>
+								
+								<li>
+									<h5>
+										<a
+											href="#alert-type-1">Cabecera Content Security Policy (CSP) no configurada</a> <span>(1)</span>
+									</h5>
+									<ol>
+										<li><details>
+												<summary>
+													<span class="request-method-n-url">GET http://127.0.0.1:8000/sitemap.xml</span>
+												</summary>
+												
+<table class="alerts-table">
+	<tr>
+		<th scope="row">Alert tags</th>
+		<td>
+			<ul class="alert-tags-list">
+				<li>
+					<span><a href="https://owasp.org/Top10/2021/A05_2021-Security_Misconfiguration/">OWASP_2021_A05</a></span> 
+				</li>
+				<li>
+					 <span>POLICY_QA_STD = </span>
+				</li>
+				<li>
+					 <span>POLICY_PENTEST = </span>
+				</li>
+				<li>
+					<span><a href="https://www.zaproxy.org/docs/desktop/addons/common-library/alerttags/#systemic">SYSTEMIC</a></span> 
+				</li>
+				<li>
+					<span><a href="https://cwe.mitre.org/data/definitions/693.html">CWE-693</a></span> 
+				</li>
+				<li>
+					<span><a href="https://owasp.org/www-project-top-ten/2017/A6_2017-Security_Misconfiguration.html">OWASP_2017_A06</a></span> 
+				</li>
+				<li>
+					<span><a href="https://owasp.org/Top10/2025/A02_2025-Security_Misconfiguration/">OWASP_2025_A02</a></span> 
+				</li>
+			</ul>
+		</td>
+	</tr>
+	<tr>
+		<th scope="row">Alert description</th>
+		<td> 
+<p>La Política de seguridad de contenido (CSP) es una capa adicional de seguridad que ayuda a detectar y mitigar ciertos tipos de ataques, incluidos Cross Site Scripting (XSS) y ataques de inyección de datos. Estos ataques se utilizan para todo, desde el robo de datos hasta la desfiguración del sitio o la distribución de malware. CSP proporciona un conjunto de encabezados HTTP estándar que permiten a los propietarios de sitios web declarar fuentes de contenido aprobadas que los navegadores deberían poder cargar en esa página; los tipos cubiertos son JavaScript, CSS, marcos HTML, fuentes, imágenes y objetos incrustados como applets de Java, ActiveX, archivos de audio y video.</p>
+ </td>
+	</tr>
+	
+	<tr>
+		<th scope="row">Request</th>
+		<td><details open="open">
+				<summary>Request line and header section (240 bytes)</summary>
+				
+				<pre><code>GET http://127.0.0.1:8000/sitemap.xml HTTP/1.1
+host: 127.0.0.1:8000
+user-agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.0.0 Safari/537.36
+pragma: no-cache
+cache-control: no-cache
+
+</code></pre>
+				
+				
+			</details> <details class="request-body" open="open">
+				<summary>Request body (0 bytes)</summary>
+				
+				<pre><code></code></pre>
+				
+				
+			</details></td>
+	</tr>
+	<tr>
+		<th scope="row">Response</th>
+		<td><details open="open">
+				<summary>Status line and header section (204 bytes)</summary>
+				
+				<pre><code>HTTP/1.1 404 Not Found
+Host: 127.0.0.1:8000
+Connection: close
+X-Powered-By: PHP/8.2.12
+Cache-Control: no-cache, private
+date: Mon, 30 Nov 2026 08:44:08 GMT
+Content-Type: text/html; charset=utf-8
+
+</code></pre>
+				
+				
+			</details> <details class="response-body">
+				<summary>Response body (6603 bytes)</summary>
+				
+				<pre><code>&lt;!DOCTYPE html&gt;
+&lt;html lang=&quot;en&quot;&gt;
+    &lt;head&gt;
+        &lt;meta charset=&quot;utf-8&quot;&gt;
+        &lt;meta name=&quot;viewport&quot; content=&quot;width=device-width, initial-scale=1&quot;&gt;
+
+        &lt;title&gt;Not Found&lt;/title&gt;
+
+        &lt;style&gt;
+            /*! normalize.css v8.0.1 | MIT License | github.com/necolas/normalize.css */html{line-height:1.15;-webkit-text-size-adjust:100%}body{margin:0}a{background-color:transparent}code{font-family:monospace,monospace;font-size:1em}[hidden]{display:none}html{font-family:system-ui,-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Helvetica Neue,Arial,Noto Sans,sans-serif,Apple Color Emoji,Segoe UI Emoji,Segoe UI Symbol,Noto Color Emoji;line-height:1.5}*,:after,:before{box-sizing:border-box;border:0 solid #e2e8f0}a{color:inherit;text-decoration:inherit}code{font-family:Menlo,Monaco,Consolas,Liberation Mono,Courier New,monospace}svg,video{display:block;vertical-align:middle}video{max-width:100%;height:auto}.bg-white{--bg-opacity:1;background-color:#fff;background-color:rgba(255,255,255,var(--bg-opacity))}.bg-gray-100{--bg-opacity:1;background-color:#f7fafc;background-color:rgba(247,250,252,var(--bg-opacity))}.border-gray-200{--border-opacity:1;border-color:#edf2f7;border-color:rgba(237,242,247,var(--border-opacity))}.border-gray-400{--border-opacity:1;border-color:#cbd5e0;border-color:rgba(203,213,224,var(--border-opacity))}.border-t{border-top-width:1px}.border-r{border-right-width:1px}.flex{display:flex}.grid{display:grid}.hidden{display:none}.items-center{align-items:center}.justify-center{justify-content:center}.font-semibold{font-weight:600}.h-5{height:1.25rem}.h-8{height:2rem}.h-16{height:4rem}.text-sm{font-size:.875rem}.text-lg{font-size:1.125rem}.leading-7{line-height:1.75rem}.mx-auto{margin-left:auto;margin-right:auto}.ml-1{margin-left:.25rem}.mt-2{margin-top:.5rem}.mr-2{margin-right:.5rem}.ml-2{margin-left:.5rem}.mt-4{margin-top:1rem}.ml-4{margin-left:1rem}.mt-8{margin-top:2rem}.ml-12{margin-left:3rem}.-mt-px{margin-top:-1px}.max-w-xl{max-width:36rem}.max-w-6xl{max-width:72rem}.min-h-screen{min-height:100vh}.overflow-hidden{overflow:hidden}.p-6{padding:1.5rem}.py-4{padding-top:1rem;padding-bottom:1rem}.px-4{padding-left:1rem;padding-right:1rem}.px-6{padding-left:1.5rem;padding-right:1.5rem}.pt-8{padding-top:2rem}.fixed{position:fixed}.relative{position:relative}.top-0{top:0}.right-0{right:0}.shadow{box-shadow:0 1px 3px 0 rgba(0,0,0,.1),0 1px 2px 0 rgba(0,0,0,.06)}.text-center{text-align:center}.text-gray-200{--text-opacity:1;color:#edf2f7;color:rgba(237,242,247,var(--text-opacity))}.text-gray-300{--text-opacity:1;color:#e2e8f0;color:rgba(226,232,240,var(--text-opacity))}.text-gray-400{--text-opacity:1;color:#cbd5e0;color:rgba(203,213,224,var(--text-opacity))}.text-gray-500{--text-opacity:1;color:#a0aec0;color:rgba(160,174,192,var(--text-opacity))}.text-gray-600{--text-opacity:1;color:#718096;color:rgba(113,128,150,var(--text-opacity))}.text-gray-700{--text-opacity:1;color:#4a5568;color:rgba(74,85,104,var(--text-opacity))}.text-gray-900{--text-opacity:1;color:#1a202c;color:rgba(26,32,44,var(--text-opacity))}.uppercase{text-transform:uppercase}.underline{text-decoration:underline}.antialiased{-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale}.tracking-wider{letter-spacing:.05em}.w-5{width:1.25rem}.w-8{width:2rem}.w-auto{width:auto}.grid-cols-1{grid-template-columns:repeat(1,minmax(0,1fr))}@-webkit-keyframes spin{0%{transform:rotate(0deg)}to{transform:rotate(1turn)}}@keyframes spin{0%{transform:rotate(0deg)}to{transform:rotate(1turn)}}@-webkit-keyframes ping{0%{transform:scale(1);opacity:1}75%,to{transform:scale(2);opacity:0}}@keyframes ping{0%{transform:scale(1);opacity:1}75%,to{transform:scale(2);opacity:0}}@-webkit-keyframes pulse{0%,to{opacity:1}50%{opacity:.5}}@keyframes pulse{0%,to{opacity:1}50%{opacity:.5}}@-webkit-keyframes bounce{0%,to{transform:translateY(-25%);-webkit-animation-timing-function:cubic-bezier(.8,0,1,1);animation-timing-function:cubic-bezier(.8,0,1,1)}50%{transform:translateY(0);-webkit-animation-timing-function:cubic-bezier(0,0,.2,1);animation-timing-function:cubic-bezier(0,0,.2,1)}}@keyframes bounce{0%,to{transform:translateY(-25%);-webkit-animation-timing-function:cubic-bezier(.8,0,1,1);animation-timing-function:cubic-bezier(.8,0,1,1)}50%{transform:translateY(0);-webkit-animation-timing-function:cubic-bezier(0,0,.2,1);animation-timing-function:cubic-bezier(0,0,.2,1)}}@media (min-width:640px){.sm\:rounded-lg{border-radius:.5rem}.sm\:block{display:block}.sm\:items-center{align-items:center}.sm\:justify-start{justify-content:flex-start}.sm\:justify-between{justify-content:space-between}.sm\:h-20{height:5rem}.sm\:ml-0{margin-left:0}.sm\:px-6{padding-left:1.5rem;padding-right:1.5rem}.sm\:pt-0{padding-top:0}.sm\:text-left{text-align:left}.sm\:text-right{text-align:right}}@media (min-width:768px){.md\:border-t-0{border-top-width:0}.md\:border-l{border-left-width:1px}.md\:grid-cols-2{grid-template-columns:repeat(2,minmax(0,1fr))}}@media (min-width:1024px){.lg\:px-8{padding-left:2rem;padding-right:2rem}}@media (prefers-color-scheme:dark){.dark\:bg-gray-800{--bg-opacity:1;background-color:#2d3748;background-color:rgba(45,55,72,var(--bg-opacity))}.dark\:bg-gray-900{--bg-opacity:1;background-color:#1a202c;background-color:rgba(26,32,44,var(--bg-opacity))}.dark\:border-gray-700{--border-opacity:1;border-color:#4a5568;border-color:rgba(74,85,104,var(--border-opacity))}.dark\:text-white{--text-opacity:1;color:#fff;color:rgba(255,255,255,var(--text-opacity))}.dark\:text-gray-400{--text-opacity:1;color:#cbd5e0;color:rgba(203,213,224,var(--text-opacity))}}
+        &lt;/style&gt;
+
+        &lt;style&gt;
+            body {
+                font-family: ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, Roboto, &quot;Helvetica Neue&quot;, Arial, &quot;Noto Sans&quot;, sans-serif, &quot;Apple Color Emoji&quot;, &quot;Segoe UI Emoji&quot;, &quot;Segoe UI Symbol&quot;, &quot;Noto Color Emoji&quot;;
+            }
+        &lt;/style&gt;
+    &lt;/head&gt;
+    &lt;body class=&quot;antialiased&quot;&gt;
+        &lt;div class=&quot;relative flex items-top justify-center min-h-screen bg-gray-100 dark:bg-gray-900 sm:items-center sm:pt-0&quot;&gt;
+            &lt;div class=&quot;max-w-xl mx-auto sm:px-6 lg:px-8&quot;&gt;
+                &lt;div class=&quot;flex items-center pt-8 sm:justify-start sm:pt-0&quot;&gt;
+                    &lt;div class=&quot;px-4 text-lg text-gray-500 border-r border-gray-400 tracking-wider&quot;&gt;
+                        404                    &lt;/div&gt;
+
+                    &lt;div class=&quot;ml-4 text-lg text-gray-500 uppercase tracking-wider&quot;&gt;
+                        Not Found                    &lt;/div&gt;
+                &lt;/div&gt;
+            &lt;/div&gt;
+        &lt;/div&gt;
+    &lt;/body&gt;
+&lt;/html&gt;
+</code></pre>
+				
+				
+			</details></td>
+	</tr>
+	
+	
+	
+	<tr>
+		<th scope="row">Solution</th>
+		<td> 
+<p>Asegúrese de que su servidor web, servidor de aplicaciones, balanceador de carga, etc. esté configurado para establecer la cabecera Content-Security-Policy.</p>
+ </td>
+	</tr>
+</table>
+
+											</details></li>
+									</ol>
+								</li>
+								
+								<li>
+									<h5>
+										<a
+											href="#alert-type-2">Falta atributo de integridad de recursos secundarios</a> <span>(1)</span>
+									</h5>
+									<ol>
+										<li><details>
+												<summary>
+													<span class="request-method-n-url">GET http://127.0.0.1:8000</span>
+												</summary>
+												
+<table class="alerts-table">
+	<tr>
+		<th scope="row">Alert tags</th>
+		<td>
+			<ul class="alert-tags-list">
+				<li>
+					<span><a href="https://cwe.mitre.org/data/definitions/345.html">CWE-345</a></span> 
+				</li>
+				<li>
+					<span><a href="https://owasp.org/Top10/2021/A05_2021-Security_Misconfiguration/">OWASP_2021_A05</a></span> 
+				</li>
+				<li>
+					 <span>POLICY_QA_STD = </span>
+				</li>
+				<li>
+					 <span>POLICY_PENTEST = </span>
+				</li>
+				<li>
+					<span><a href="https://www.zaproxy.org/docs/desktop/addons/common-library/alerttags/#systemic">SYSTEMIC</a></span> 
+				</li>
+				<li>
+					<span><a href="https://owasp.org/www-project-top-ten/2017/A6_2017-Security_Misconfiguration.html">OWASP_2017_A06</a></span> 
+				</li>
+				<li>
+					<span><a href="https://owasp.org/Top10/2025/A02_2025-Security_Misconfiguration/">OWASP_2025_A02</a></span> 
+				</li>
+				<li>
+					 <span>POLICY_DEV_STD = </span>
+				</li>
+			</ul>
+		</td>
+	</tr>
+	<tr>
+		<th scope="row">Alert description</th>
+		<td> 
+<p>Falta el atributo de integridad en una etiqueta de script o enlace servida por un servidor externo. La etiqueta de integridad evita que un atacante que haya obtenido acceso a este servidor inyecte un contenido malicioso.</p>
+ </td>
+	</tr>
+	
+	<tr>
+		<th scope="row">Request</th>
+		<td><details open="open">
+				<summary>Request line and header section (228 bytes)</summary>
+				
+				<pre><code>GET http://127.0.0.1:8000 HTTP/1.1
+host: 127.0.0.1:8000
+user-agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.0.0 Safari/537.36
+pragma: no-cache
+cache-control: no-cache
+
+</code></pre>
+				
+				
+			</details> <details class="request-body" open="open">
+				<summary>Request body (0 bytes)</summary>
+				
+				<pre><code></code></pre>
+				
+				
+			</details></td>
+	</tr>
+	<tr>
+		<th scope="row">Response</th>
+		<td><details open="open">
+				<summary>Status line and header section (1099 bytes)</summary>
+				
+				<pre><code>HTTP/1.1 200 OK
+Host: 127.0.0.1:8000
+Connection: close
+X-Powered-By: PHP/8.2.12
+Content-Type: text/html; charset=utf-8
+Cache-Control: no-cache, private
+Date: Mon, 30 Nov 2026 08:44:07 GMT
+Set-Cookie: XSRF-TOKEN=eyJpdiI6InZCWmVVUkpSK0tQRmxKeWpRWDB4Tmc9PSIsInZhbHVlIjoiM1Zmbzd3TlorWHVZaFM2TlplcTlCakdhVW56bzk2eTlEK0ZuTmptaXZMaXlYYkdOQlBYa0VYS2dJMlZMOHNsVldWQVZqaTZSK2MyK3k1STU3TFRNM1ZHSzlwTHFLM2Y5RCtQa3FiQmY4dWE2aTRqclpOdCtzS25WY2VmTEJGSUEiLCJtYWMiOiI2OWQ3ODQ5ODRiNGJlMjZhZjMyN2M0NjU5NTk2NTU1ZTQ5YTdmZGQzNmI4M2MwODNkNmZjYTQ0MThmZDQ5ZjdiIiwidGFnIjoiIn0%3D; expires=Mon, 30 Nov 2026 10:44:07 GMT; Max-Age=7200; path=/; samesite=lax
+Set-Cookie: farmatrace_session=eyJpdiI6IkFadm9RWm1NYm1PV25VVm5odmNCVnc9PSIsInZhbHVlIjoibHVTQXN6TC9UczlrV3ZGcDV0ZGVabHNYMVNpcUhRM0pYY3gxUGl0V1kwTVUxWDBzN2lqcmZsYWFodVhqblZHZlVXakt1em9OdVd4RE1mc21XZDQwUHlwVUtHS2tkcGZhOC9LQm1Sc24zTkQxZlNJMDZtbytSMUpZK1RiTGFlRU4iLCJtYWMiOiJmMTM1YjVmNjBmMWJiMzQyY2FiMzkxZmM1MDQ0NmEwOTcwYjE3ZGM0OTJhNWY4MDU1M2Q3M2M0N2VmYjcxNDRkIiwidGFnIjoiIn0%3D; expires=Mon, 30 Nov 2026 10:44:07 GMT; Max-Age=7200; path=/; httponly; samesite=lax
+
+</code></pre>
+				
+				
+			</details> <details class="response-body">
+				<summary>Response body (6500 bytes)</summary>
+				
+				<pre><code>&lt;!DOCTYPE html&gt;
+&lt;html lang=&quot;es&quot; class=&quot;h-full&quot;&gt;
+&lt;head&gt;
+    &lt;meta charset=&quot;utf-8&quot;&gt;
+    &lt;meta name=&quot;viewport&quot; content=&quot;width=device-width, initial-scale=1&quot;&gt;
+    &lt;meta name=&quot;csrf-token&quot; content=&quot;U4GhfdLm7uG0ORnr2zNinw6agbmQREAFjQCwHJOi&quot;&gt;
+    &lt;title&gt;Iniciar sesión · FarmaTrace&lt;/title&gt;
+    &lt;script src=&quot;https://cdn.tailwindcss.com&quot;&gt;&lt;/script&gt;
+    &lt;script&gt;
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        brand: {
+                            50:&#39;#ecfdf5&#39;,100:&#39;#d1fae5&#39;,400:&#39;#34d399&#39;,500:&#39;#10b981&#39;,
+                            600:&#39;#059669&#39;,700:&#39;#047857&#39;,800:&#39;#065f46&#39;,900:&#39;#064e3b&#39;
+                        }
+                    }
+                }
+            }
+        }
+    &lt;/script&gt;
+    &lt;link rel=&quot;preconnect&quot; href=&quot;https://fonts.googleapis.com&quot;&gt;
+    &lt;link href=&quot;https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;display=swap&quot; rel=&quot;stylesheet&quot;&gt;
+    &lt;style&gt;body{font-family:&#39;Inter&#39;,ui-sans-serif,system-ui,sans-serif}&lt;/style&gt;
+&lt;/head&gt;
+&lt;body class=&quot;h-full bg-slate-100&quot;&gt;
+    &lt;div class=&quot;min-h-full flex&quot;&gt;
+        
+        &lt;div class=&quot;hidden lg:flex lg:w-1/2 relative bg-gradient-to-br from-slate-900 via-slate-800 to-brand-800 text-white p-12 flex-col justify-between overflow-hidden&quot;&gt;
+            &lt;div class=&quot;absolute -top-24 -right-24 w-96 h-96 bg-brand-500/20 rounded-full blur-3xl&quot;&gt;&lt;/div&gt;
+            &lt;div class=&quot;absolute -bottom-32 -left-16 w-96 h-96 bg-brand-400/10 rounded-full blur-3xl&quot;&gt;&lt;/div&gt;
+            &lt;div class=&quot;relative z-10 flex items-center gap-3&quot;&gt;
+                &lt;div class=&quot;w-11 h-11 rounded-xl bg-brand-500 flex items-center justify-center shadow-lg&quot;&gt;
+                    &lt;svg class=&quot;w-7 h-7 text-white&quot; fill=&quot;none&quot; viewBox=&quot;0 0 24 24&quot; stroke=&quot;currentColor&quot; stroke-width=&quot;2&quot;&gt;
+                        &lt;path stroke-linecap=&quot;round&quot; stroke-linejoin=&quot;round&quot; d=&quot;M12 6v12m6-6H6&quot;/&gt;
+                    &lt;/svg&gt;
+                &lt;/div&gt;
+                &lt;span class=&quot;text-2xl font-extrabold tracking-tight&quot;&gt;Mi Botica&lt;/span&gt;
+            &lt;/div&gt;
+            &lt;div class=&quot;relative z-10&quot;&gt;
+                &lt;h1 class=&quot;text-4xl font-extrabold leading-tight&quot;&gt;Sistema de gestión&lt;br&gt;para tu farmacia&lt;/h1&gt;
+                &lt;p class=&quot;mt-4 text-slate-300 max-w-md&quot;&gt;Ventas, inventario, vencimientos, compras, clientes y reportes. Todo en un solo lugar, con control en tiempo real.&lt;/p&gt;
+                &lt;div class=&quot;mt-8 grid grid-cols-2 gap-4 max-w-md&quot;&gt;
+                    &lt;div class=&quot;bg-white/10 backdrop-blur rounded-xl p-4 border border-white/10&quot;&gt;
+                        &lt;p class=&quot;text-2xl font-bold&quot;&gt;POS&lt;/p&gt;
+                        &lt;p class=&quot;text-sm text-slate-300&quot;&gt;Punto de venta ágil&lt;/p&gt;
+                    &lt;/div&gt;
+                    &lt;div class=&quot;bg-white/10 backdrop-blur rounded-xl p-4 border border-white/10&quot;&gt;
+                        &lt;p class=&quot;text-2xl font-bold&quot;&gt;Stock&lt;/p&gt;
+                        &lt;p class=&quot;text-sm text-slate-300&quot;&gt;Lotes y vencimientos&lt;/p&gt;
+                    &lt;/div&gt;
+                &lt;/div&gt;
+            &lt;/div&gt;
+            &lt;p class=&quot;relative z-10 text-xs text-slate-400&quot;&gt;© 2026 Mi Botica · Todos los derechos reservados&lt;/p&gt;
+        &lt;/div&gt;
+
+        
+        &lt;div class=&quot;flex-1 flex items-center justify-center p-6 sm:p-12&quot;&gt;
+            &lt;div class=&quot;w-full max-w-md&quot;&gt;
+                &lt;div class=&quot;lg:hidden flex items-center gap-3 mb-8 justify-center&quot;&gt;
+                    &lt;div class=&quot;w-10 h-10 rounded-xl bg-brand-500 flex items-center justify-center&quot;&gt;
+                        &lt;svg class=&quot;w-6 h-6 text-white&quot; fill=&quot;none&quot; viewBox=&quot;0 0 24 24&quot; stroke=&quot;currentColor&quot; stroke-width=&quot;2&quot;&gt;
+                            &lt;path stroke-linecap=&quot;round&quot; stroke-linejoin=&quot;round&quot; d=&quot;M12 6v12m6-6H6&quot;/&gt;
+                        &lt;/svg&gt;
+                    &lt;/div&gt;
+                    &lt;span class=&quot;text-xl font-extrabold text-slate-800&quot;&gt;Mi Botica&lt;/span&gt;
+                &lt;/div&gt;
+
+                &lt;h2 class=&quot;text-2xl font-bold text-slate-800&quot;&gt;Bienvenido de nuevo&lt;/h2&gt;
+                &lt;p class=&quot;mt-1 text-sm text-slate-500&quot;&gt;Ingresa tus credenciales para acceder al sistema.&lt;/p&gt;
+
+                
+                &lt;form method=&quot;POST&quot; action=&quot;http://127.0.0.1:8000/login&quot; class=&quot;mt-8 space-y-5&quot;&gt;
+                    &lt;input type=&quot;hidden&quot; name=&quot;_token&quot; value=&quot;U4GhfdLm7uG0ORnr2zNinw6agbmQREAFjQCwHJOi&quot; autocomplete=&quot;off&quot;&gt;                    &lt;div&gt;
+                        &lt;label for=&quot;email&quot; class=&quot;block text-sm font-medium text-slate-700&quot;&gt;Correo electrónico&lt;/label&gt;
+                        &lt;input id=&quot;email&quot; name=&quot;email&quot; type=&quot;email&quot; value=&quot;&quot; required autofocus
+                               class=&quot;mt-1 block w-full rounded-lg border-slate-300 border px-3 py-2.5 text-slate-800 shadow-sm focus:border-brand-500 focus:ring-2 focus:ring-brand-500/30 focus:outline-none&quot;
+                               placeholder=&quot;admin@mibotica.test&quot;&gt;
+                    &lt;/div&gt;
+                    &lt;div&gt;
+                        &lt;label for=&quot;password&quot; class=&quot;block text-sm font-medium text-slate-700&quot;&gt;Contraseña&lt;/label&gt;
+                        &lt;input id=&quot;password&quot; name=&quot;password&quot; type=&quot;password&quot; required
+                               class=&quot;mt-1 block w-full rounded-lg border-slate-300 border px-3 py-2.5 text-slate-800 shadow-sm focus:border-brand-500 focus:ring-2 focus:ring-brand-500/30 focus:outline-none&quot;
+                               placeholder=&quot;••••••••&quot;&gt;
+                    &lt;/div&gt;
+                    &lt;div class=&quot;flex items-center justify-between&quot;&gt;
+                        &lt;label class=&quot;flex items-center gap-2 text-sm text-slate-600&quot;&gt;
+                            &lt;input type=&quot;checkbox&quot; name=&quot;remember&quot; class=&quot;rounded border-slate-300 text-brand-600 focus:ring-brand-500&quot;&gt;
+                            Recordarme
+                        &lt;/label&gt;
+                    &lt;/div&gt;
+                    &lt;button type=&quot;submit&quot;
+                            class=&quot;w-full rounded-lg bg-brand-600 px-4 py-2.5 text-white font-semibold shadow-sm hover:bg-brand-700 focus:outline-none focus:ring-2 focus:ring-brand-500/40 transition&quot;&gt;
+                        Iniciar sesión
+                    &lt;/button&gt;
+                &lt;/form&gt;
+
+                &lt;div class=&quot;mt-8 rounded-lg bg-slate-50 border border-slate-200 px-4 py-3 text-xs text-slate-500&quot;&gt;
+                    &lt;span class=&quot;font-semibold text-slate-600&quot;&gt;Credenciales de prueba:&lt;/span&gt;&lt;br&gt;
+                    admin@mibotica.test · contraseña: &lt;span class=&quot;font-mono&quot;&gt;password&lt;/span&gt;
+                &lt;/div&gt;
+            &lt;/div&gt;
+        &lt;/div&gt;
+    &lt;/div&gt;
+&lt;/body&gt;
+&lt;/html&gt;
+</code></pre>
+				
+				
+			</details></td>
+	</tr>
+	
+	
+	<tr>
+		<th scope="row">Evidence</th>
+		<td><pre><code>&lt;script src=&quot;https://cdn.tailwindcss.com&quot;&gt;&lt;/script&gt;</code></pre></td>
+	</tr>
+	<tr>
+		<th scope="row">Solution</th>
+		<td> 
+<p>Proporcionar un atributo de integridad válido a la etiqueta.</p>
+ </td>
+	</tr>
+</table>
+
+											</details></li>
+									</ol>
+								</li>
+								
+							</ol>
+						</li>
+						
+					</ol>
+				</li>
+				
+				<li id="alerts--risk-2-confidence-2">
+					<h3>
+						<span>Risk</span>=<span
+							class="risk-level">Medio</span>, <span>Confidence</span>=<span
+							class="confidence-level">Media</span> <span>(1)</span>
+					</h3>
+					<ol>
+						
+						<li class="alerts--site-li">
+							<h4>
+								<span class="site">http://127.0.0.1:8000</span> <span>(1)</span>
+							</h4>
+							<ol>
+								
+								<li>
+									<h5>
+										<a
+											href="#alert-type-3">Falta de cabecera Anti-Clickjacking</a> <span>(1)</span>
+									</h5>
+									<ol>
+										<li><details>
+												<summary>
+													<span class="request-method-n-url">GET http://127.0.0.1:8000</span>
+												</summary>
+												
+<table class="alerts-table">
+	<tr>
+		<th scope="row">Alert tags</th>
+		<td>
+			<ul class="alert-tags-list">
+				<li>
+					<span><a href="https://owasp.org/Top10/2021/A05_2021-Security_Misconfiguration/">OWASP_2021_A05</a></span> 
+				</li>
+				<li>
+					 <span>POLICY_QA_STD = </span>
+				</li>
+				<li>
+					 <span>POLICY_PENTEST = </span>
+				</li>
+				<li>
+					<span><a href="https://cwe.mitre.org/data/definitions/1021.html">CWE-1021</a></span> 
+				</li>
+				<li>
+					<span><a href="https://www.zaproxy.org/docs/desktop/addons/common-library/alerttags/#systemic">SYSTEMIC</a></span> 
+				</li>
+				<li>
+					<span><a href="https://owasp.org/www-project-web-security-testing-guide/v42/4-Web_Application_Security_Testing/11-Client-side_Testing/09-Testing_for_Clickjacking">WSTG-v42-CLNT-09</a></span> 
+				</li>
+				<li>
+					<span><a href="https://owasp.org/www-project-top-ten/2017/A6_2017-Security_Misconfiguration.html">OWASP_2017_A06</a></span> 
+				</li>
+				<li>
+					<span><a href="https://owasp.org/Top10/2025/A02_2025-Security_Misconfiguration/">OWASP_2025_A02</a></span> 
+				</li>
+			</ul>
+		</td>
+	</tr>
+	<tr>
+		<th scope="row">Alert description</th>
+		<td> 
+<p>La respuesta no protege contra ataques de &quot;ClickJacking&quot;. Debes incluir Content-Security-Policy con la directiva &quot;frame-ancestors&quot; o X-Frame-Options.</p>
+ </td>
+	</tr>
+	
+	<tr>
+		<th scope="row">Request</th>
+		<td><details open="open">
+				<summary>Request line and header section (228 bytes)</summary>
+				
+				<pre><code>GET http://127.0.0.1:8000 HTTP/1.1
+host: 127.0.0.1:8000
+user-agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.0.0 Safari/537.36
+pragma: no-cache
+cache-control: no-cache
+
+</code></pre>
+				
+				
+			</details> <details class="request-body" open="open">
+				<summary>Request body (0 bytes)</summary>
+				
+				<pre><code></code></pre>
+				
+				
+			</details></td>
+	</tr>
+	<tr>
+		<th scope="row">Response</th>
+		<td><details open="open">
+				<summary>Status line and header section (1099 bytes)</summary>
+				
+				<pre><code>HTTP/1.1 200 OK
+Host: 127.0.0.1:8000
+Connection: close
+X-Powered-By: PHP/8.2.12
+Content-Type: text/html; charset=utf-8
+Cache-Control: no-cache, private
+Date: Mon, 30 Nov 2026 08:44:07 GMT
+Set-Cookie: XSRF-TOKEN=eyJpdiI6InZCWmVVUkpSK0tQRmxKeWpRWDB4Tmc9PSIsInZhbHVlIjoiM1Zmbzd3TlorWHVZaFM2TlplcTlCakdhVW56bzk2eTlEK0ZuTmptaXZMaXlYYkdOQlBYa0VYS2dJMlZMOHNsVldWQVZqaTZSK2MyK3k1STU3TFRNM1ZHSzlwTHFLM2Y5RCtQa3FiQmY4dWE2aTRqclpOdCtzS25WY2VmTEJGSUEiLCJtYWMiOiI2OWQ3ODQ5ODRiNGJlMjZhZjMyN2M0NjU5NTk2NTU1ZTQ5YTdmZGQzNmI4M2MwODNkNmZjYTQ0MThmZDQ5ZjdiIiwidGFnIjoiIn0%3D; expires=Mon, 30 Nov 2026 10:44:07 GMT; Max-Age=7200; path=/; samesite=lax
+Set-Cookie: farmatrace_session=eyJpdiI6IkFadm9RWm1NYm1PV25VVm5odmNCVnc9PSIsInZhbHVlIjoibHVTQXN6TC9UczlrV3ZGcDV0ZGVabHNYMVNpcUhRM0pYY3gxUGl0V1kwTVUxWDBzN2lqcmZsYWFodVhqblZHZlVXakt1em9OdVd4RE1mc21XZDQwUHlwVUtHS2tkcGZhOC9LQm1Sc24zTkQxZlNJMDZtbytSMUpZK1RiTGFlRU4iLCJtYWMiOiJmMTM1YjVmNjBmMWJiMzQyY2FiMzkxZmM1MDQ0NmEwOTcwYjE3ZGM0OTJhNWY4MDU1M2Q3M2M0N2VmYjcxNDRkIiwidGFnIjoiIn0%3D; expires=Mon, 30 Nov 2026 10:44:07 GMT; Max-Age=7200; path=/; httponly; samesite=lax
+
+</code></pre>
+				
+				
+			</details> <details class="response-body">
+				<summary>Response body (6500 bytes)</summary>
+				
+				<pre><code>&lt;!DOCTYPE html&gt;
+&lt;html lang=&quot;es&quot; class=&quot;h-full&quot;&gt;
+&lt;head&gt;
+    &lt;meta charset=&quot;utf-8&quot;&gt;
+    &lt;meta name=&quot;viewport&quot; content=&quot;width=device-width, initial-scale=1&quot;&gt;
+    &lt;meta name=&quot;csrf-token&quot; content=&quot;U4GhfdLm7uG0ORnr2zNinw6agbmQREAFjQCwHJOi&quot;&gt;
+    &lt;title&gt;Iniciar sesión · FarmaTrace&lt;/title&gt;
+    &lt;script src=&quot;https://cdn.tailwindcss.com&quot;&gt;&lt;/script&gt;
+    &lt;script&gt;
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        brand: {
+                            50:&#39;#ecfdf5&#39;,100:&#39;#d1fae5&#39;,400:&#39;#34d399&#39;,500:&#39;#10b981&#39;,
+                            600:&#39;#059669&#39;,700:&#39;#047857&#39;,800:&#39;#065f46&#39;,900:&#39;#064e3b&#39;
+                        }
+                    }
+                }
+            }
+        }
+    &lt;/script&gt;
+    &lt;link rel=&quot;preconnect&quot; href=&quot;https://fonts.googleapis.com&quot;&gt;
+    &lt;link href=&quot;https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;display=swap&quot; rel=&quot;stylesheet&quot;&gt;
+    &lt;style&gt;body{font-family:&#39;Inter&#39;,ui-sans-serif,system-ui,sans-serif}&lt;/style&gt;
+&lt;/head&gt;
+&lt;body class=&quot;h-full bg-slate-100&quot;&gt;
+    &lt;div class=&quot;min-h-full flex&quot;&gt;
+        
+        &lt;div class=&quot;hidden lg:flex lg:w-1/2 relative bg-gradient-to-br from-slate-900 via-slate-800 to-brand-800 text-white p-12 flex-col justify-between overflow-hidden&quot;&gt;
+            &lt;div class=&quot;absolute -top-24 -right-24 w-96 h-96 bg-brand-500/20 rounded-full blur-3xl&quot;&gt;&lt;/div&gt;
+            &lt;div class=&quot;absolute -bottom-32 -left-16 w-96 h-96 bg-brand-400/10 rounded-full blur-3xl&quot;&gt;&lt;/div&gt;
+            &lt;div class=&quot;relative z-10 flex items-center gap-3&quot;&gt;
+                &lt;div class=&quot;w-11 h-11 rounded-xl bg-brand-500 flex items-center justify-center shadow-lg&quot;&gt;
+                    &lt;svg class=&quot;w-7 h-7 text-white&quot; fill=&quot;none&quot; viewBox=&quot;0 0 24 24&quot; stroke=&quot;currentColor&quot; stroke-width=&quot;2&quot;&gt;
+                        &lt;path stroke-linecap=&quot;round&quot; stroke-linejoin=&quot;round&quot; d=&quot;M12 6v12m6-6H6&quot;/&gt;
+                    &lt;/svg&gt;
+                &lt;/div&gt;
+                &lt;span class=&quot;text-2xl font-extrabold tracking-tight&quot;&gt;Mi Botica&lt;/span&gt;
+            &lt;/div&gt;
+            &lt;div class=&quot;relative z-10&quot;&gt;
+                &lt;h1 class=&quot;text-4xl font-extrabold leading-tight&quot;&gt;Sistema de gestión&lt;br&gt;para tu farmacia&lt;/h1&gt;
+                &lt;p class=&quot;mt-4 text-slate-300 max-w-md&quot;&gt;Ventas, inventario, vencimientos, compras, clientes y reportes. Todo en un solo lugar, con control en tiempo real.&lt;/p&gt;
+                &lt;div class=&quot;mt-8 grid grid-cols-2 gap-4 max-w-md&quot;&gt;
+                    &lt;div class=&quot;bg-white/10 backdrop-blur rounded-xl p-4 border border-white/10&quot;&gt;
+                        &lt;p class=&quot;text-2xl font-bold&quot;&gt;POS&lt;/p&gt;
+                        &lt;p class=&quot;text-sm text-slate-300&quot;&gt;Punto de venta ágil&lt;/p&gt;
+                    &lt;/div&gt;
+                    &lt;div class=&quot;bg-white/10 backdrop-blur rounded-xl p-4 border border-white/10&quot;&gt;
+                        &lt;p class=&quot;text-2xl font-bold&quot;&gt;Stock&lt;/p&gt;
+                        &lt;p class=&quot;text-sm text-slate-300&quot;&gt;Lotes y vencimientos&lt;/p&gt;
+                    &lt;/div&gt;
+                &lt;/div&gt;
+            &lt;/div&gt;
+            &lt;p class=&quot;relative z-10 text-xs text-slate-400&quot;&gt;© 2026 Mi Botica · Todos los derechos reservados&lt;/p&gt;
+        &lt;/div&gt;
+
+        
+        &lt;div class=&quot;flex-1 flex items-center justify-center p-6 sm:p-12&quot;&gt;
+            &lt;div class=&quot;w-full max-w-md&quot;&gt;
+                &lt;div class=&quot;lg:hidden flex items-center gap-3 mb-8 justify-center&quot;&gt;
+                    &lt;div class=&quot;w-10 h-10 rounded-xl bg-brand-500 flex items-center justify-center&quot;&gt;
+                        &lt;svg class=&quot;w-6 h-6 text-white&quot; fill=&quot;none&quot; viewBox=&quot;0 0 24 24&quot; stroke=&quot;currentColor&quot; stroke-width=&quot;2&quot;&gt;
+                            &lt;path stroke-linecap=&quot;round&quot; stroke-linejoin=&quot;round&quot; d=&quot;M12 6v12m6-6H6&quot;/&gt;
+                        &lt;/svg&gt;
+                    &lt;/div&gt;
+                    &lt;span class=&quot;text-xl font-extrabold text-slate-800&quot;&gt;Mi Botica&lt;/span&gt;
+                &lt;/div&gt;
+
+                &lt;h2 class=&quot;text-2xl font-bold text-slate-800&quot;&gt;Bienvenido de nuevo&lt;/h2&gt;
+                &lt;p class=&quot;mt-1 text-sm text-slate-500&quot;&gt;Ingresa tus credenciales para acceder al sistema.&lt;/p&gt;
+
+                
+                &lt;form method=&quot;POST&quot; action=&quot;http://127.0.0.1:8000/login&quot; class=&quot;mt-8 space-y-5&quot;&gt;
+                    &lt;input type=&quot;hidden&quot; name=&quot;_token&quot; value=&quot;U4GhfdLm7uG0ORnr2zNinw6agbmQREAFjQCwHJOi&quot; autocomplete=&quot;off&quot;&gt;                    &lt;div&gt;
+                        &lt;label for=&quot;email&quot; class=&quot;block text-sm font-medium text-slate-700&quot;&gt;Correo electrónico&lt;/label&gt;
+                        &lt;input id=&quot;email&quot; name=&quot;email&quot; type=&quot;email&quot; value=&quot;&quot; required autofocus
+                               class=&quot;mt-1 block w-full rounded-lg border-slate-300 border px-3 py-2.5 text-slate-800 shadow-sm focus:border-brand-500 focus:ring-2 focus:ring-brand-500/30 focus:outline-none&quot;
+                               placeholder=&quot;admin@mibotica.test&quot;&gt;
+                    &lt;/div&gt;
+                    &lt;div&gt;
+                        &lt;label for=&quot;password&quot; class=&quot;block text-sm font-medium text-slate-700&quot;&gt;Contraseña&lt;/label&gt;
+                        &lt;input id=&quot;password&quot; name=&quot;password&quot; type=&quot;password&quot; required
+                               class=&quot;mt-1 block w-full rounded-lg border-slate-300 border px-3 py-2.5 text-slate-800 shadow-sm focus:border-brand-500 focus:ring-2 focus:ring-brand-500/30 focus:outline-none&quot;
+                               placeholder=&quot;••••••••&quot;&gt;
+                    &lt;/div&gt;
+                    &lt;div class=&quot;flex items-center justify-between&quot;&gt;
+                        &lt;label class=&quot;flex items-center gap-2 text-sm text-slate-600&quot;&gt;
+                            &lt;input type=&quot;checkbox&quot; name=&quot;remember&quot; class=&quot;rounded border-slate-300 text-brand-600 focus:ring-brand-500&quot;&gt;
+                            Recordarme
+                        &lt;/label&gt;
+                    &lt;/div&gt;
+                    &lt;button type=&quot;submit&quot;
+                            class=&quot;w-full rounded-lg bg-brand-600 px-4 py-2.5 text-white font-semibold shadow-sm hover:bg-brand-700 focus:outline-none focus:ring-2 focus:ring-brand-500/40 transition&quot;&gt;
+                        Iniciar sesión
+                    &lt;/button&gt;
+                &lt;/form&gt;
+
+                &lt;div class=&quot;mt-8 rounded-lg bg-slate-50 border border-slate-200 px-4 py-3 text-xs text-slate-500&quot;&gt;
+                    &lt;span class=&quot;font-semibold text-slate-600&quot;&gt;Credenciales de prueba:&lt;/span&gt;&lt;br&gt;
+                    admin@mibotica.test · contraseña: &lt;span class=&quot;font-mono&quot;&gt;password&lt;/span&gt;
+                &lt;/div&gt;
+            &lt;/div&gt;
+        &lt;/div&gt;
+    &lt;/div&gt;
+&lt;/body&gt;
+&lt;/html&gt;
+</code></pre>
+				
+				
+			</details></td>
+	</tr>
+	<tr>
+		<th scope="row">Parameter</th>
+		<td><pre><code>x-frame-options</code></pre></td>
+	</tr>
+	
+	
+	<tr>
+		<th scope="row">Solution</th>
+		<td> 
+<p>Los navegadores web modernos admiten las cabeceras HTTP Content-Security-Policy y X-Frame-Options. Asegúrese de que una de ellas está configurada en todas las páginas web devueltas por su sitio/aplicación.</p>
+
+<p>Si espera que la página esté enmarcada solo por páginas en su servidor (por ejemplo, si forma parte de un FRAMESET), utilice SAMEORIGIN; de lo contrario, si no espera que la página esté enmarcada, utilice DENY. Alternativamente, considere implementar la directiva &quot;frame-ancestors&quot; de la Política de Seguridad de Contenidos.</p>
+ </td>
+	</tr>
+</table>
+
+											</details></li>
+									</ol>
+								</li>
+								
+							</ol>
+						</li>
+						
+					</ol>
+				</li>
+				
+				
+				  
+				 
+				
+				
+				
+				
+				<li id="alerts--risk-1-confidence-2">
+					<h3>
+						<span>Risk</span>=<span
+							class="risk-level">Bajo</span>, <span>Confidence</span>=<span
+							class="confidence-level">Media</span> <span>(5)</span>
+					</h3>
+					<ol>
+						
+						<li class="alerts--site-li">
+							<h4>
+								<span class="site">http://127.0.0.1:8000</span> <span>(5)</span>
+							</h4>
+							<ol>
+								
+								<li>
+									<h5>
+										<a
+											href="#alert-type-4">Cookie Sin Flag HttpOnly</a> <span>(1)</span>
+									</h5>
+									<ol>
+										<li><details>
+												<summary>
+													<span class="request-method-n-url">GET http://127.0.0.1:8000</span>
+												</summary>
+												
+<table class="alerts-table">
+	<tr>
+		<th scope="row">Alert tags</th>
+		<td>
+			<ul class="alert-tags-list">
+				<li>
+					<span><a href="https://cwe.mitre.org/data/definitions/1004.html">CWE-1004</a></span> 
+				</li>
+				<li>
+					<span><a href="https://owasp.org/Top10/2021/A05_2021-Security_Misconfiguration/">OWASP_2021_A05</a></span> 
+				</li>
+				<li>
+					 <span>POLICY_QA_STD = </span>
+				</li>
+				<li>
+					<span><a href="https://owasp.org/www-project-web-security-testing-guide/v42/4-Web_Application_Security_Testing/06-Session_Management_Testing/02-Testing_for_Cookies_Attributes">WSTG-v42-SESS-02</a></span> 
+				</li>
+				<li>
+					 <span>POLICY_PENTEST = </span>
+				</li>
+				<li>
+					<span><a href="https://www.zaproxy.org/docs/desktop/addons/common-library/alerttags/#systemic">SYSTEMIC</a></span> 
+				</li>
+				<li>
+					<span><a href="https://owasp.org/www-project-top-ten/2017/A6_2017-Security_Misconfiguration.html">OWASP_2017_A06</a></span> 
+				</li>
+				<li>
+					<span><a href="https://owasp.org/Top10/2025/A02_2025-Security_Misconfiguration/">OWASP_2025_A02</a></span> 
+				</li>
+				<li>
+					 <span>POLICY_DEV_STD = </span>
+				</li>
+			</ul>
+		</td>
+	</tr>
+	<tr>
+		<th scope="row">Alert description</th>
+		<td> 
+<p>Se ha establecido una cookie sin el flag HttpOnly, lo que significa que JavaScript puede acceder a la cookie. Si un script malicioso puede ser ejecutado en esta página, entonces la cookie será accesible y puede ser transmitida a otro sitio. Si se trata de una cookie de sesión, el secuestro de sesión puede ser posible.</p>
+ </td>
+	</tr>
+	
+	<tr>
+		<th scope="row">Request</th>
+		<td><details open="open">
+				<summary>Request line and header section (228 bytes)</summary>
+				
+				<pre><code>GET http://127.0.0.1:8000 HTTP/1.1
+host: 127.0.0.1:8000
+user-agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.0.0 Safari/537.36
+pragma: no-cache
+cache-control: no-cache
+
+</code></pre>
+				
+				
+			</details> <details class="request-body" open="open">
+				<summary>Request body (0 bytes)</summary>
+				
+				<pre><code></code></pre>
+				
+				
+			</details></td>
+	</tr>
+	<tr>
+		<th scope="row">Response</th>
+		<td><details open="open">
+				<summary>Status line and header section (1145 bytes)</summary>
+				
+				<pre><code>HTTP/1.1 302 Found
+Host: 127.0.0.1:8000
+Connection: close
+X-Powered-By: PHP/8.2.12
+Cache-Control: no-cache, private
+Date: Mon, 30 Nov 2026 08:44:07 GMT
+Location: http://127.0.0.1:8000/dashboard
+Content-Type: text/html; charset=utf-8
+Set-Cookie: XSRF-TOKEN=eyJpdiI6ImR4elltVit1TnVkeWd6VUZoNjdFbEE9PSIsInZhbHVlIjoid2d4akJCZW1OVTNPY1hXY2ZkeTlSMjF4WFVCeUFRc3RMVUp1M1RNWXVweWVuT2UxNzdHYXBTT2daR1lqSEsxL1ZUWmFRTEpULzBpbVZuQmFiOW5pTWR1RDZTNHNsT2NsdEg1b2U1Nk5Jc3hCYmROTTNxSlgrTEd3WWFZSkMvSFQiLCJtYWMiOiIyODUyZGU1NmU4M2U5YzQwYWZhOGE2YmVkMDA2ODFmZDg5OGExMzc5ZjkxOGUyNDE4ZjE5MzIwZmU1NWQyMTgxIiwidGFnIjoiIn0%3D; expires=Mon, 30 Nov 2026 10:44:07 GMT; Max-Age=7200; path=/; samesite=lax
+Set-Cookie: farmatrace_session=eyJpdiI6InVWelNTVU91MzVKbmtabEtZVUlPelE9PSIsInZhbHVlIjoiUmx3eTcwRnlLOEFDdkRwWEhnejZkZTZXNTVwV2JuUUtVT3kwT1RZbzVGMys3V3g0eHk5cFRheWpoNnd1dWJseHBDdFNNRXkwVW8vZm8rNEIvbExyRENjTEdzbndOdzVqWFB5S3QzelpkVmtqUjBOMmh3NlBxdmJLdjJvMUNjZGciLCJtYWMiOiIyOGU2NjZjN2I1MmM5ZjU2ODE1NDRkOWJlYWUxOWE0NWQ1MDQwOTZhYjYyYmVlOTg4YTBmOWFmYjJlMTM3OTg3IiwidGFnIjoiIn0%3D; expires=Mon, 30 Nov 2026 10:44:07 GMT; Max-Age=7200; path=/; httponly; samesite=lax
+
+</code></pre>
+				
+				
+			</details> <details class="response-body" open="open">
+				<summary>Response body (370 bytes)</summary>
+				
+				<pre><code>&lt;!DOCTYPE html&gt;
+&lt;html&gt;
+    &lt;head&gt;
+        &lt;meta charset=&quot;UTF-8&quot; /&gt;
+        &lt;meta http-equiv=&quot;refresh&quot; content=&quot;0;url=&#39;http://127.0.0.1:8000/dashboard&#39;&quot; /&gt;
+
+        &lt;title&gt;Redirecting to http://127.0.0.1:8000/dashboard&lt;/title&gt;
+    &lt;/head&gt;
+    &lt;body&gt;
+        Redirecting to &lt;a href=&quot;http://127.0.0.1:8000/dashboard&quot;&gt;http://127.0.0.1:8000/dashboard&lt;/a&gt;.
+    &lt;/body&gt;
+&lt;/html&gt;</code></pre>
+				
+				
+			</details></td>
+	</tr>
+	<tr>
+		<th scope="row">Parameter</th>
+		<td><pre><code>XSRF-TOKEN</code></pre></td>
+	</tr>
+	
+	<tr>
+		<th scope="row">Evidence</th>
+		<td><pre><code>Set-Cookie: XSRF-TOKEN</code></pre></td>
+	</tr>
+	<tr>
+		<th scope="row">Solution</th>
+		<td> 
+<p>Asegúrese de que la flag HttpOnly está establecida para todas las cookies.</p>
+ </td>
+	</tr>
+</table>
+
+											</details></li>
+									</ol>
+								</li>
+								
+								<li>
+									<h5>
+										<a
+											href="#alert-type-5">El servidor divulga información mediante un campo(s) de encabezado de respuesta HTTP &#39;&#39;&#39;&#39;X-Powered-By&#39;&#39;&#39;&#39;</a> <span>(1)</span>
+									</h5>
+									<ol>
+										<li><details>
+												<summary>
+													<span class="request-method-n-url">GET http://127.0.0.1:8000</span>
+												</summary>
+												
+<table class="alerts-table">
+	<tr>
+		<th scope="row">Alert tags</th>
+		<td>
+			<ul class="alert-tags-list">
+				<li>
+					<span><a href="https://owasp.org/Top10/2021/A01_2021-Broken_Access_Control/">OWASP_2021_A01</a></span> 
+				</li>
+				<li>
+					<span><a href="https://owasp.org/www-project-web-security-testing-guide/v42/4-Web_Application_Security_Testing/01-Information_Gathering/08-Fingerprint_Web_Application_Framework">WSTG-v42-INFO-08</a></span> 
+				</li>
+				<li>
+					 <span>POLICY_QA_STD = </span>
+				</li>
+				<li>
+					 <span>POLICY_PENTEST = </span>
+				</li>
+				<li>
+					<span><a href="https://www.zaproxy.org/docs/desktop/addons/common-library/alerttags/#systemic">SYSTEMIC</a></span> 
+				</li>
+				<li>
+					<span><a href="https://owasp.org/www-project-top-ten/2017/A3_2017-Sensitive_Data_Exposure.html">OWASP_2017_A03</a></span> 
+				</li>
+				<li>
+					<span><a href="https://owasp.org/Top10/2025/A01_2025-Broken_Access_Control/">OWASP_2025_A01</a></span> 
+				</li>
+				<li>
+					<span><a href="https://cwe.mitre.org/data/definitions/497.html">CWE-497</a></span> 
+				</li>
+			</ul>
+		</td>
+	</tr>
+	<tr>
+		<th scope="row">Alert description</th>
+		<td> 
+<p>El servidor de la web/aplicación está divulgando información mediante uno o más encabezados de respuesta HTTP &#39;&#39;&#39;&#39;X-Powered-By&#39;&#39;&#39;&#39;. El acceso a tal información podría facilitarle a los atacantes la identificación de otros marcos/componentes de los que su aplicación web depende y las vulnerabilidades a las que pueden estar sujetos tales componentes.</p>
+ </td>
+	</tr>
+	
+	<tr>
+		<th scope="row">Request</th>
+		<td><details open="open">
+				<summary>Request line and header section (228 bytes)</summary>
+				
+				<pre><code>GET http://127.0.0.1:8000 HTTP/1.1
+host: 127.0.0.1:8000
+user-agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.0.0 Safari/537.36
+pragma: no-cache
+cache-control: no-cache
+
+</code></pre>
+				
+				
+			</details> <details class="request-body" open="open">
+				<summary>Request body (0 bytes)</summary>
+				
+				<pre><code></code></pre>
+				
+				
+			</details></td>
+	</tr>
+	<tr>
+		<th scope="row">Response</th>
+		<td><details open="open">
+				<summary>Status line and header section (1145 bytes)</summary>
+				
+				<pre><code>HTTP/1.1 302 Found
+Host: 127.0.0.1:8000
+Connection: close
+X-Powered-By: PHP/8.2.12
+Cache-Control: no-cache, private
+Date: Mon, 30 Nov 2026 08:44:07 GMT
+Location: http://127.0.0.1:8000/dashboard
+Content-Type: text/html; charset=utf-8
+Set-Cookie: XSRF-TOKEN=eyJpdiI6ImR4elltVit1TnVkeWd6VUZoNjdFbEE9PSIsInZhbHVlIjoid2d4akJCZW1OVTNPY1hXY2ZkeTlSMjF4WFVCeUFRc3RMVUp1M1RNWXVweWVuT2UxNzdHYXBTT2daR1lqSEsxL1ZUWmFRTEpULzBpbVZuQmFiOW5pTWR1RDZTNHNsT2NsdEg1b2U1Nk5Jc3hCYmROTTNxSlgrTEd3WWFZSkMvSFQiLCJtYWMiOiIyODUyZGU1NmU4M2U5YzQwYWZhOGE2YmVkMDA2ODFmZDg5OGExMzc5ZjkxOGUyNDE4ZjE5MzIwZmU1NWQyMTgxIiwidGFnIjoiIn0%3D; expires=Mon, 30 Nov 2026 10:44:07 GMT; Max-Age=7200; path=/; samesite=lax
+Set-Cookie: farmatrace_session=eyJpdiI6InVWelNTVU91MzVKbmtabEtZVUlPelE9PSIsInZhbHVlIjoiUmx3eTcwRnlLOEFDdkRwWEhnejZkZTZXNTVwV2JuUUtVT3kwT1RZbzVGMys3V3g0eHk5cFRheWpoNnd1dWJseHBDdFNNRXkwVW8vZm8rNEIvbExyRENjTEdzbndOdzVqWFB5S3QzelpkVmtqUjBOMmh3NlBxdmJLdjJvMUNjZGciLCJtYWMiOiIyOGU2NjZjN2I1MmM5ZjU2ODE1NDRkOWJlYWUxOWE0NWQ1MDQwOTZhYjYyYmVlOTg4YTBmOWFmYjJlMTM3OTg3IiwidGFnIjoiIn0%3D; expires=Mon, 30 Nov 2026 10:44:07 GMT; Max-Age=7200; path=/; httponly; samesite=lax
+
+</code></pre>
+				
+				
+			</details> <details class="response-body" open="open">
+				<summary>Response body (370 bytes)</summary>
+				
+				<pre><code>&lt;!DOCTYPE html&gt;
+&lt;html&gt;
+    &lt;head&gt;
+        &lt;meta charset=&quot;UTF-8&quot; /&gt;
+        &lt;meta http-equiv=&quot;refresh&quot; content=&quot;0;url=&#39;http://127.0.0.1:8000/dashboard&#39;&quot; /&gt;
+
+        &lt;title&gt;Redirecting to http://127.0.0.1:8000/dashboard&lt;/title&gt;
+    &lt;/head&gt;
+    &lt;body&gt;
+        Redirecting to &lt;a href=&quot;http://127.0.0.1:8000/dashboard&quot;&gt;http://127.0.0.1:8000/dashboard&lt;/a&gt;.
+    &lt;/body&gt;
+&lt;/html&gt;</code></pre>
+				
+				
+			</details></td>
+	</tr>
+	
+	
+	<tr>
+		<th scope="row">Evidence</th>
+		<td><pre><code>X-Powered-By: PHP/8.2.12</code></pre></td>
+	</tr>
+	<tr>
+		<th scope="row">Solution</th>
+		<td> 
+<p>Asegúrese de que su servidor web, servidor de aplicaciones, balanceador de carga, etc. está configurado para suprimir las cabeceras &quot;X-Powered-By&quot;.</p>
+ </td>
+	</tr>
+</table>
+
+											</details></li>
+									</ol>
+								</li>
+								
+								<li>
+									<h5>
+										<a
+											href="#alert-type-6">Falta encabezado X-Content-Type-Options</a> <span>(1)</span>
+									</h5>
+									<ol>
+										<li><details>
+												<summary>
+													<span class="request-method-n-url">GET http://127.0.0.1:8000/robots.txt</span>
+												</summary>
+												
+<table class="alerts-table">
+	<tr>
+		<th scope="row">Alert tags</th>
+		<td>
+			<ul class="alert-tags-list">
+				<li>
+					<span><a href="https://owasp.org/Top10/2021/A05_2021-Security_Misconfiguration/">OWASP_2021_A05</a></span> 
+				</li>
+				<li>
+					 <span>POLICY_QA_STD = </span>
+				</li>
+				<li>
+					 <span>POLICY_PENTEST = </span>
+				</li>
+				<li>
+					<span><a href="https://www.zaproxy.org/docs/desktop/addons/common-library/alerttags/#systemic">SYSTEMIC</a></span> 
+				</li>
+				<li>
+					<span><a href="https://cwe.mitre.org/data/definitions/693.html">CWE-693</a></span> 
+				</li>
+				<li>
+					<span><a href="https://owasp.org/www-project-top-ten/2017/A6_2017-Security_Misconfiguration.html">OWASP_2017_A06</a></span> 
+				</li>
+				<li>
+					<span><a href="https://owasp.org/Top10/2025/A02_2025-Security_Misconfiguration/">OWASP_2025_A02</a></span> 
+				</li>
+			</ul>
+		</td>
+	</tr>
+	<tr>
+		<th scope="row">Alert description</th>
+		<td> 
+<p>La cabecera Anti-MIME-Sniffing X-Content-Type-Options no se ha establecido en &#39;nosniff&#39;. Esto permite que las versiones anteriores de Internet Explorer y Chrome realicen MIME-sniffing en el cuerpo de la respuesta, lo que puede provocar que el cuerpo dé la respuesta se interprete y se muestre como un tipo de contenido distinto del tipo de contenido declarado. Las versiones actuales (principios de 2014) y heredadas de Firefox utilizarán el tipo de contenido declarado (si se establece uno), en lugar de realizar MIME-sniffing.</p>
+ </td>
+	</tr>
+	<tr>
+		<th scope="row">Other info</th>
+		<td> 
+<p>Este problema aún se aplica a las páginas de tipo error (401, 403, 500, etc.), ya que esas páginas a menudo se ven afectadas por problemas de inyección, en cuyo caso aún existe la preocupación de que los navegadores husmeen las páginas lejos de su tipo de contenido real.</p>
+
+<p>En el umbral «Alto» esta regla de análisis no alertará sobre respuestas de error del cliente o servidor.</p>
+ </td>
+	</tr>
+	<tr>
+		<th scope="row">Request</th>
+		<td><details open="open">
+				<summary>Request line and header section (239 bytes)</summary>
+				
+				<pre><code>GET http://127.0.0.1:8000/robots.txt HTTP/1.1
+host: 127.0.0.1:8000
+user-agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.0.0 Safari/537.36
+pragma: no-cache
+cache-control: no-cache
+
+</code></pre>
+				
+				
+			</details> <details class="request-body" open="open">
+				<summary>Request body (0 bytes)</summary>
+				
+				<pre><code></code></pre>
+				
+				
+			</details></td>
+	</tr>
+	<tr>
+		<th scope="row">Response</th>
+		<td><details open="open">
+				<summary>Status line and header section (158 bytes)</summary>
+				
+				<pre><code>HTTP/1.1 200 OK
+Host: 127.0.0.1:8000
+Date: Mon, 30 Nov 2026 08:44:07 GMT
+Connection: close
+Content-Type: text/plain; charset=UTF-8
+Content-Length: 24
+
+</code></pre>
+				
+				
+			</details> <details class="response-body" open="open">
+				<summary>Response body (24 bytes)</summary>
+				
+				<pre><code>User-agent: *
+Disallow:
+</code></pre>
+				
+				
+			</details></td>
+	</tr>
+	<tr>
+		<th scope="row">Parameter</th>
+		<td><pre><code>x-content-type-options</code></pre></td>
+	</tr>
+	
+	
+	<tr>
+		<th scope="row">Solution</th>
+		<td> 
+<p>Asegúrese de que la aplicación/servidor web establece el encabezado Content-Type adecuadamente, y que establece el encabezado X-Content-Type-Options a &#39;nosniff&#39; para todas las páginas web.</p>
+
+<p>Si es posible, asegúrese de que el usuario final utiliza un navegador web moderno y compatible con los estándares que no realiza MIME-sniffing en absoluto, o que puede ser dirigido por la aplicación web/servidor web para que no realice MIME-sniffing.</p>
+ </td>
+	</tr>
+</table>
+
+											</details></li>
+									</ol>
+								</li>
+								
+								<li>
+									<h5>
+										<a
+											href="#alert-type-7">Gran redirección detectada (posible fuga de información confidencial)</a> <span>(1)</span>
+									</h5>
+									<ol>
+										<li><details>
+												<summary>
+													<span class="request-method-n-url">GET http://127.0.0.1:8000</span>
+												</summary>
+												
+<table class="alerts-table">
+	<tr>
+		<th scope="row">Alert tags</th>
+		<td>
+			<ul class="alert-tags-list">
+				<li>
+					<span><a href="https://owasp.org/www-project-web-security-testing-guide/v42/4-Web_Application_Security_Testing/01-Information_Gathering/05-Review_Webpage_Content_for_Information_Leakage">WSTG-v42-INFO-05</a></span> 
+				</li>
+				<li>
+					<span><a href="https://owasp.org/www-project-top-ten/2017/A3_2017-Sensitive_Data_Exposure.html">OWASP_2017_A03</a></span> 
+				</li>
+				<li>
+					<span><a href="https://owasp.org/Top10/2025/A06_2025-Insecure_Design/">OWASP_2025_A06</a></span> 
+				</li>
+				<li>
+					<span><a href="https://owasp.org/Top10/2021/A04_2021-Insecure_Design/">OWASP_2021_A04</a></span> 
+				</li>
+				<li>
+					 <span>POLICY_PENTEST = </span>
+				</li>
+				<li>
+					<span><a href="https://cwe.mitre.org/data/definitions/201.html">CWE-201</a></span> 
+				</li>
+			</ul>
+		</td>
+	</tr>
+	<tr>
+		<th scope="row">Alert description</th>
+		<td> 
+<p>El servidor ha respondido con una redirección que parece proporcionar una respuesta larga. Esto puede indicar que aunque el servidor envió una redirección, también respondió con el contenido del cuerpo (que puede incluir detalles confidenciales, PII, etc.).</p>
+ </td>
+	</tr>
+	<tr>
+		<th scope="row">Other info</th>
+		<td> 
+<p>Longitud URI de la cabecera de ubicación: 31 [http://127.0.0.1:8000/dashboard].</p>
+
+<p>Tamaño previsto de la respuesta: 331.</p>
+
+<p>Longitud del cuerpo de la respuesta: 370.</p>
+ </td>
+	</tr>
+	<tr>
+		<th scope="row">Request</th>
+		<td><details open="open">
+				<summary>Request line and header section (228 bytes)</summary>
+				
+				<pre><code>GET http://127.0.0.1:8000 HTTP/1.1
+host: 127.0.0.1:8000
+user-agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.0.0 Safari/537.36
+pragma: no-cache
+cache-control: no-cache
+
+</code></pre>
+				
+				
+			</details> <details class="request-body" open="open">
+				<summary>Request body (0 bytes)</summary>
+				
+				<pre><code></code></pre>
+				
+				
+			</details></td>
+	</tr>
+	<tr>
+		<th scope="row">Response</th>
+		<td><details open="open">
+				<summary>Status line and header section (1145 bytes)</summary>
+				
+				<pre><code>HTTP/1.1 302 Found
+Host: 127.0.0.1:8000
+Connection: close
+X-Powered-By: PHP/8.2.12
+Cache-Control: no-cache, private
+Date: Mon, 30 Nov 2026 08:44:07 GMT
+Location: http://127.0.0.1:8000/dashboard
+Content-Type: text/html; charset=utf-8
+Set-Cookie: XSRF-TOKEN=eyJpdiI6ImR4elltVit1TnVkeWd6VUZoNjdFbEE9PSIsInZhbHVlIjoid2d4akJCZW1OVTNPY1hXY2ZkeTlSMjF4WFVCeUFRc3RMVUp1M1RNWXVweWVuT2UxNzdHYXBTT2daR1lqSEsxL1ZUWmFRTEpULzBpbVZuQmFiOW5pTWR1RDZTNHNsT2NsdEg1b2U1Nk5Jc3hCYmROTTNxSlgrTEd3WWFZSkMvSFQiLCJtYWMiOiIyODUyZGU1NmU4M2U5YzQwYWZhOGE2YmVkMDA2ODFmZDg5OGExMzc5ZjkxOGUyNDE4ZjE5MzIwZmU1NWQyMTgxIiwidGFnIjoiIn0%3D; expires=Mon, 30 Nov 2026 10:44:07 GMT; Max-Age=7200; path=/; samesite=lax
+Set-Cookie: farmatrace_session=eyJpdiI6InVWelNTVU91MzVKbmtabEtZVUlPelE9PSIsInZhbHVlIjoiUmx3eTcwRnlLOEFDdkRwWEhnejZkZTZXNTVwV2JuUUtVT3kwT1RZbzVGMys3V3g0eHk5cFRheWpoNnd1dWJseHBDdFNNRXkwVW8vZm8rNEIvbExyRENjTEdzbndOdzVqWFB5S3QzelpkVmtqUjBOMmh3NlBxdmJLdjJvMUNjZGciLCJtYWMiOiIyOGU2NjZjN2I1MmM5ZjU2ODE1NDRkOWJlYWUxOWE0NWQ1MDQwOTZhYjYyYmVlOTg4YTBmOWFmYjJlMTM3OTg3IiwidGFnIjoiIn0%3D; expires=Mon, 30 Nov 2026 10:44:07 GMT; Max-Age=7200; path=/; httponly; samesite=lax
+
+</code></pre>
+				
+				
+			</details> <details class="response-body" open="open">
+				<summary>Response body (370 bytes)</summary>
+				
+				<pre><code>&lt;!DOCTYPE html&gt;
+&lt;html&gt;
+    &lt;head&gt;
+        &lt;meta charset=&quot;UTF-8&quot; /&gt;
+        &lt;meta http-equiv=&quot;refresh&quot; content=&quot;0;url=&#39;http://127.0.0.1:8000/dashboard&#39;&quot; /&gt;
+
+        &lt;title&gt;Redirecting to http://127.0.0.1:8000/dashboard&lt;/title&gt;
+    &lt;/head&gt;
+    &lt;body&gt;
+        Redirecting to &lt;a href=&quot;http://127.0.0.1:8000/dashboard&quot;&gt;http://127.0.0.1:8000/dashboard&lt;/a&gt;.
+    &lt;/body&gt;
+&lt;/html&gt;</code></pre>
+				
+				
+			</details></td>
+	</tr>
+	
+	
+	
+	<tr>
+		<th scope="row">Solution</th>
+		<td> 
+<p>Asegúrese de que no se filtre información confidencial a través de las respuestas de redirección. Las respuestas de redireccionamiento casi no deben tener contenido.</p>
+ </td>
+	</tr>
+</table>
+
+											</details></li>
+									</ol>
+								</li>
+								
+								<li>
+									<h5>
+										<a
+											href="#alert-type-8">Inclusión de archivos fuente JavaScript entre dominios</a> <span>(1)</span>
+									</h5>
+									<ol>
+										<li><details>
+												<summary>
+													<span class="request-method-n-url">GET http://127.0.0.1:8000</span>
+												</summary>
+												
+<table class="alerts-table">
+	<tr>
+		<th scope="row">Alert tags</th>
+		<td>
+			<ul class="alert-tags-list">
+				<li>
+					<span><a href="https://owasp.org/Top10/2025/A08_2025-Software_or_Data_Integrity_Failures/">OWASP_2025_A08</a></span> 
+				</li>
+				<li>
+					 <span>POLICY_QA_STD = </span>
+				</li>
+				<li>
+					 <span>POLICY_PENTEST = </span>
+				</li>
+				<li>
+					<span><a href="https://www.zaproxy.org/docs/desktop/addons/common-library/alerttags/#systemic">SYSTEMIC</a></span> 
+				</li>
+				<li>
+					<span><a href="https://owasp.org/Top10/2021/A08_2021-Software_and_Data_Integrity_Failures/">OWASP_2021_A08</a></span> 
+				</li>
+				<li>
+					<span><a href="https://cwe.mitre.org/data/definitions/829.html">CWE-829</a></span> 
+				</li>
+				<li>
+					 <span>POLICY_DEV_STD = </span>
+				</li>
+			</ul>
+		</td>
+	</tr>
+	<tr>
+		<th scope="row">Alert description</th>
+		<td> 
+<p>La página incluye uno o más archivos de script de un dominio de terceros.</p>
+ </td>
+	</tr>
+	
+	<tr>
+		<th scope="row">Request</th>
+		<td><details open="open">
+				<summary>Request line and header section (228 bytes)</summary>
+				
+				<pre><code>GET http://127.0.0.1:8000 HTTP/1.1
+host: 127.0.0.1:8000
+user-agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.0.0 Safari/537.36
+pragma: no-cache
+cache-control: no-cache
+
+</code></pre>
+				
+				
+			</details> <details class="request-body" open="open">
+				<summary>Request body (0 bytes)</summary>
+				
+				<pre><code></code></pre>
+				
+				
+			</details></td>
+	</tr>
+	<tr>
+		<th scope="row">Response</th>
+		<td><details open="open">
+				<summary>Status line and header section (1099 bytes)</summary>
+				
+				<pre><code>HTTP/1.1 200 OK
+Host: 127.0.0.1:8000
+Connection: close
+X-Powered-By: PHP/8.2.12
+Content-Type: text/html; charset=utf-8
+Cache-Control: no-cache, private
+Date: Mon, 30 Nov 2026 08:44:07 GMT
+Set-Cookie: XSRF-TOKEN=eyJpdiI6InZCWmVVUkpSK0tQRmxKeWpRWDB4Tmc9PSIsInZhbHVlIjoiM1Zmbzd3TlorWHVZaFM2TlplcTlCakdhVW56bzk2eTlEK0ZuTmptaXZMaXlYYkdOQlBYa0VYS2dJMlZMOHNsVldWQVZqaTZSK2MyK3k1STU3TFRNM1ZHSzlwTHFLM2Y5RCtQa3FiQmY4dWE2aTRqclpOdCtzS25WY2VmTEJGSUEiLCJtYWMiOiI2OWQ3ODQ5ODRiNGJlMjZhZjMyN2M0NjU5NTk2NTU1ZTQ5YTdmZGQzNmI4M2MwODNkNmZjYTQ0MThmZDQ5ZjdiIiwidGFnIjoiIn0%3D; expires=Mon, 30 Nov 2026 10:44:07 GMT; Max-Age=7200; path=/; samesite=lax
+Set-Cookie: farmatrace_session=eyJpdiI6IkFadm9RWm1NYm1PV25VVm5odmNCVnc9PSIsInZhbHVlIjoibHVTQXN6TC9UczlrV3ZGcDV0ZGVabHNYMVNpcUhRM0pYY3gxUGl0V1kwTVUxWDBzN2lqcmZsYWFodVhqblZHZlVXakt1em9OdVd4RE1mc21XZDQwUHlwVUtHS2tkcGZhOC9LQm1Sc24zTkQxZlNJMDZtbytSMUpZK1RiTGFlRU4iLCJtYWMiOiJmMTM1YjVmNjBmMWJiMzQyY2FiMzkxZmM1MDQ0NmEwOTcwYjE3ZGM0OTJhNWY4MDU1M2Q3M2M0N2VmYjcxNDRkIiwidGFnIjoiIn0%3D; expires=Mon, 30 Nov 2026 10:44:07 GMT; Max-Age=7200; path=/; httponly; samesite=lax
+
+</code></pre>
+				
+				
+			</details> <details class="response-body">
+				<summary>Response body (6500 bytes)</summary>
+				
+				<pre><code>&lt;!DOCTYPE html&gt;
+&lt;html lang=&quot;es&quot; class=&quot;h-full&quot;&gt;
+&lt;head&gt;
+    &lt;meta charset=&quot;utf-8&quot;&gt;
+    &lt;meta name=&quot;viewport&quot; content=&quot;width=device-width, initial-scale=1&quot;&gt;
+    &lt;meta name=&quot;csrf-token&quot; content=&quot;U4GhfdLm7uG0ORnr2zNinw6agbmQREAFjQCwHJOi&quot;&gt;
+    &lt;title&gt;Iniciar sesión · FarmaTrace&lt;/title&gt;
+    &lt;script src=&quot;https://cdn.tailwindcss.com&quot;&gt;&lt;/script&gt;
+    &lt;script&gt;
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        brand: {
+                            50:&#39;#ecfdf5&#39;,100:&#39;#d1fae5&#39;,400:&#39;#34d399&#39;,500:&#39;#10b981&#39;,
+                            600:&#39;#059669&#39;,700:&#39;#047857&#39;,800:&#39;#065f46&#39;,900:&#39;#064e3b&#39;
+                        }
+                    }
+                }
+            }
+        }
+    &lt;/script&gt;
+    &lt;link rel=&quot;preconnect&quot; href=&quot;https://fonts.googleapis.com&quot;&gt;
+    &lt;link href=&quot;https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;display=swap&quot; rel=&quot;stylesheet&quot;&gt;
+    &lt;style&gt;body{font-family:&#39;Inter&#39;,ui-sans-serif,system-ui,sans-serif}&lt;/style&gt;
+&lt;/head&gt;
+&lt;body class=&quot;h-full bg-slate-100&quot;&gt;
+    &lt;div class=&quot;min-h-full flex&quot;&gt;
+        
+        &lt;div class=&quot;hidden lg:flex lg:w-1/2 relative bg-gradient-to-br from-slate-900 via-slate-800 to-brand-800 text-white p-12 flex-col justify-between overflow-hidden&quot;&gt;
+            &lt;div class=&quot;absolute -top-24 -right-24 w-96 h-96 bg-brand-500/20 rounded-full blur-3xl&quot;&gt;&lt;/div&gt;
+            &lt;div class=&quot;absolute -bottom-32 -left-16 w-96 h-96 bg-brand-400/10 rounded-full blur-3xl&quot;&gt;&lt;/div&gt;
+            &lt;div class=&quot;relative z-10 flex items-center gap-3&quot;&gt;
+                &lt;div class=&quot;w-11 h-11 rounded-xl bg-brand-500 flex items-center justify-center shadow-lg&quot;&gt;
+                    &lt;svg class=&quot;w-7 h-7 text-white&quot; fill=&quot;none&quot; viewBox=&quot;0 0 24 24&quot; stroke=&quot;currentColor&quot; stroke-width=&quot;2&quot;&gt;
+                        &lt;path stroke-linecap=&quot;round&quot; stroke-linejoin=&quot;round&quot; d=&quot;M12 6v12m6-6H6&quot;/&gt;
+                    &lt;/svg&gt;
+                &lt;/div&gt;
+                &lt;span class=&quot;text-2xl font-extrabold tracking-tight&quot;&gt;Mi Botica&lt;/span&gt;
+            &lt;/div&gt;
+            &lt;div class=&quot;relative z-10&quot;&gt;
+                &lt;h1 class=&quot;text-4xl font-extrabold leading-tight&quot;&gt;Sistema de gestión&lt;br&gt;para tu farmacia&lt;/h1&gt;
+                &lt;p class=&quot;mt-4 text-slate-300 max-w-md&quot;&gt;Ventas, inventario, vencimientos, compras, clientes y reportes. Todo en un solo lugar, con control en tiempo real.&lt;/p&gt;
+                &lt;div class=&quot;mt-8 grid grid-cols-2 gap-4 max-w-md&quot;&gt;
+                    &lt;div class=&quot;bg-white/10 backdrop-blur rounded-xl p-4 border border-white/10&quot;&gt;
+                        &lt;p class=&quot;text-2xl font-bold&quot;&gt;POS&lt;/p&gt;
+                        &lt;p class=&quot;text-sm text-slate-300&quot;&gt;Punto de venta ágil&lt;/p&gt;
+                    &lt;/div&gt;
+                    &lt;div class=&quot;bg-white/10 backdrop-blur rounded-xl p-4 border border-white/10&quot;&gt;
+                        &lt;p class=&quot;text-2xl font-bold&quot;&gt;Stock&lt;/p&gt;
+                        &lt;p class=&quot;text-sm text-slate-300&quot;&gt;Lotes y vencimientos&lt;/p&gt;
+                    &lt;/div&gt;
+                &lt;/div&gt;
+            &lt;/div&gt;
+            &lt;p class=&quot;relative z-10 text-xs text-slate-400&quot;&gt;© 2026 Mi Botica · Todos los derechos reservados&lt;/p&gt;
+        &lt;/div&gt;
+
+        
+        &lt;div class=&quot;flex-1 flex items-center justify-center p-6 sm:p-12&quot;&gt;
+            &lt;div class=&quot;w-full max-w-md&quot;&gt;
+                &lt;div class=&quot;lg:hidden flex items-center gap-3 mb-8 justify-center&quot;&gt;
+                    &lt;div class=&quot;w-10 h-10 rounded-xl bg-brand-500 flex items-center justify-center&quot;&gt;
+                        &lt;svg class=&quot;w-6 h-6 text-white&quot; fill=&quot;none&quot; viewBox=&quot;0 0 24 24&quot; stroke=&quot;currentColor&quot; stroke-width=&quot;2&quot;&gt;
+                            &lt;path stroke-linecap=&quot;round&quot; stroke-linejoin=&quot;round&quot; d=&quot;M12 6v12m6-6H6&quot;/&gt;
+                        &lt;/svg&gt;
+                    &lt;/div&gt;
+                    &lt;span class=&quot;text-xl font-extrabold text-slate-800&quot;&gt;Mi Botica&lt;/span&gt;
+                &lt;/div&gt;
+
+                &lt;h2 class=&quot;text-2xl font-bold text-slate-800&quot;&gt;Bienvenido de nuevo&lt;/h2&gt;
+                &lt;p class=&quot;mt-1 text-sm text-slate-500&quot;&gt;Ingresa tus credenciales para acceder al sistema.&lt;/p&gt;
+
+                
+                &lt;form method=&quot;POST&quot; action=&quot;http://127.0.0.1:8000/login&quot; class=&quot;mt-8 space-y-5&quot;&gt;
+                    &lt;input type=&quot;hidden&quot; name=&quot;_token&quot; value=&quot;U4GhfdLm7uG0ORnr2zNinw6agbmQREAFjQCwHJOi&quot; autocomplete=&quot;off&quot;&gt;                    &lt;div&gt;
+                        &lt;label for=&quot;email&quot; class=&quot;block text-sm font-medium text-slate-700&quot;&gt;Correo electrónico&lt;/label&gt;
+                        &lt;input id=&quot;email&quot; name=&quot;email&quot; type=&quot;email&quot; value=&quot;&quot; required autofocus
+                               class=&quot;mt-1 block w-full rounded-lg border-slate-300 border px-3 py-2.5 text-slate-800 shadow-sm focus:border-brand-500 focus:ring-2 focus:ring-brand-500/30 focus:outline-none&quot;
+                               placeholder=&quot;admin@mibotica.test&quot;&gt;
+                    &lt;/div&gt;
+                    &lt;div&gt;
+                        &lt;label for=&quot;password&quot; class=&quot;block text-sm font-medium text-slate-700&quot;&gt;Contraseña&lt;/label&gt;
+                        &lt;input id=&quot;password&quot; name=&quot;password&quot; type=&quot;password&quot; required
+                               class=&quot;mt-1 block w-full rounded-lg border-slate-300 border px-3 py-2.5 text-slate-800 shadow-sm focus:border-brand-500 focus:ring-2 focus:ring-brand-500/30 focus:outline-none&quot;
+                               placeholder=&quot;••••••••&quot;&gt;
+                    &lt;/div&gt;
+                    &lt;div class=&quot;flex items-center justify-between&quot;&gt;
+                        &lt;label class=&quot;flex items-center gap-2 text-sm text-slate-600&quot;&gt;
+                            &lt;input type=&quot;checkbox&quot; name=&quot;remember&quot; class=&quot;rounded border-slate-300 text-brand-600 focus:ring-brand-500&quot;&gt;
+                            Recordarme
+                        &lt;/label&gt;
+                    &lt;/div&gt;
+                    &lt;button type=&quot;submit&quot;
+                            class=&quot;w-full rounded-lg bg-brand-600 px-4 py-2.5 text-white font-semibold shadow-sm hover:bg-brand-700 focus:outline-none focus:ring-2 focus:ring-brand-500/40 transition&quot;&gt;
+                        Iniciar sesión
+                    &lt;/button&gt;
+                &lt;/form&gt;
+
+                &lt;div class=&quot;mt-8 rounded-lg bg-slate-50 border border-slate-200 px-4 py-3 text-xs text-slate-500&quot;&gt;
+                    &lt;span class=&quot;font-semibold text-slate-600&quot;&gt;Credenciales de prueba:&lt;/span&gt;&lt;br&gt;
+                    admin@mibotica.test · contraseña: &lt;span class=&quot;font-mono&quot;&gt;password&lt;/span&gt;
+                &lt;/div&gt;
+            &lt;/div&gt;
+        &lt;/div&gt;
+    &lt;/div&gt;
+&lt;/body&gt;
+&lt;/html&gt;
+</code></pre>
+				
+				
+			</details></td>
+	</tr>
+	<tr>
+		<th scope="row">Parameter</th>
+		<td><pre><code>https://cdn.tailwindcss.com</code></pre></td>
+	</tr>
+	
+	<tr>
+		<th scope="row">Evidence</th>
+		<td><pre><code>&lt;script src=&quot;https://cdn.tailwindcss.com&quot;&gt;&lt;/script&gt;</code></pre></td>
+	</tr>
+	<tr>
+		<th scope="row">Solution</th>
+		<td> 
+<p>Asegúrese de que los archivos fuente JavaScript se cargan solo desde fuentes de confianza, y que las fuentes no pueden ser controladas por los usuarios finales de la aplicación.</p>
+ </td>
+	</tr>
+</table>
+
+											</details></li>
+									</ol>
+								</li>
+								
+							</ol>
+						</li>
+						
+					</ol>
+				</li>
+				
+				
+				  
+				 
+				
+				
+				<li id="alerts--risk-0-confidence-3">
+					<h3>
+						<span>Risk</span>=<span
+							class="risk-level">Informativo</span>, <span>Confidence</span>=<span
+							class="confidence-level">Alta</span> <span>(1)</span>
+					</h3>
+					<ol>
+						
+						<li class="alerts--site-li">
+							<h4>
+								<span class="site">http://127.0.0.1:8000</span> <span>(1)</span>
+							</h4>
+							<ol>
+								
+								<li>
+									<h5>
+										<a
+											href="#alert-type-10">Petición de Autenticación Identificada</a> <span>(1)</span>
+									</h5>
+									<ol>
+										<li><details>
+												<summary>
+													<span class="request-method-n-url">POST http://127.0.0.1:8000/login</span>
+												</summary>
+												
+<table class="alerts-table">
+	<tr>
+		<th scope="row">Alert tags</th>
+		<td>
+			<ul class="alert-tags-list">
+				
+			</ul>
+		</td>
+	</tr>
+	<tr>
+		<th scope="row">Alert description</th>
+		<td> 
+<p>La petición en cuestión se ha identificado como una petición de autenticación. El campo &quot;Otra información&quot; contiene un conjunto de líneas key=vvalue que identifican cualquier campo relevante. Si la solicitud está en un contexto que tiene un método de autenticación configurado como &quot;Detección automática&quot;, esta regla cambiará la autenticación para que coincida con la petición identificada.</p>
+ </td>
+	</tr>
+	<tr>
+		<th scope="row">Other info</th>
+		<td> 
+<p>userParam=email</p>
+
+<p>userValue=zaproxy@example.com</p>
+
+<p>passwordParam=password</p>
+
+<p>referer=http://127.0.0.1:8000/login</p>
+
+<p>csrfToken=_token</p>
+ </td>
+	</tr>
+	<tr>
+		<th scope="row">Request</th>
+		<td><details open="open">
+				<summary>Request line and header section (1069 bytes)</summary>
+				
+				<pre><code>POST http://127.0.0.1:8000/login HTTP/1.1
+host: 127.0.0.1:8000
+user-agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.0.0 Safari/537.36
+pragma: no-cache
+cache-control: no-cache
+content-type: application/x-www-form-urlencoded
+referer: http://127.0.0.1:8000/login
+content-length: 100
+Cookie: XSRF-TOKEN=eyJpdiI6IkI0MUVqK3E0NEdReUMrY0pIcW1rWHc9PSIsInZhbHVlIjoiSGpsRFdLbWhQdmZDNndIOWNmY1BZeUNvaEdKRmFNeE5ua2JVc2NXd2pMV3NzcXZYcmxwTGE5YlJMbUVJU0gweHZsZ1EyMlNFQVBNSnpicmR5SEJMM3NPMDZaNkxhbTRxZXoyUVpjamFQYkExVmxSdU8zZDZFeHpEWkdpZXcxNGMiLCJtYWMiOiI5NmI1M2EyMmQ5YWRkMzEyYjJhNzYwZDM0NjgxOTk4ODM1NzhiYWZiODE5MDBiNmE3MmM5ZWViNzNmZGRlYTg4IiwidGFnIjoiIn0%3D; farmatrace_session=eyJpdiI6IlZkVmowK0lSUVZNU1l0RVJpcE1yR2c9PSIsInZhbHVlIjoia0xqVWhMci9QUDZUSXlIWnBNSEROeXB5ZjVZUXI1L0Z6M3F3STQ4U1lHTmd5MGRzbkhjTTRoQk9FMGZuUGNOSi9yems2WWVUdXhlcWtDTU1lM05mU2lERFk3TVQ0Zy9rTXpTK0FtcVphOVRodUZ4YkVuZlliYmw4Z1BSRFpLaVIiLCJtYWMiOiI4NmQzZDVlYWZiMzNkMmZhZTA0YzdmOTI4NTM4NWQ4YjA2ZDRiNzgyMDE3Nzk2YzZjNDQ4MzM5MTMzMmNhYzU4IiwidGFnIjoiIn0%3D
+
+</code></pre>
+				
+				
+			</details> <details class="request-body" open="open">
+				<summary>Request body (100 bytes)</summary>
+				
+				<pre><code>_token=J8IQbbVoFlgAAHEvxxbru9lkQhrYHkCUPzK8Z3GZ&amp;email=zaproxy%40example.com&amp;password=ZAP&amp;remember=on</code></pre>
+				
+				
+			</details></td>
+	</tr>
+	<tr>
+		<th scope="row">Response</th>
+		<td><details open="open">
+				<summary>Status line and header section (1141 bytes)</summary>
+				
+				<pre><code>HTTP/1.1 302 Found
+Host: 127.0.0.1:8000
+Connection: close
+X-Powered-By: PHP/8.2.12
+Cache-Control: no-cache, private
+Date: Mon, 30 Nov 2026 08:44:09 GMT
+Location: http://127.0.0.1:8000/login
+Content-Type: text/html; charset=utf-8
+Set-Cookie: XSRF-TOKEN=eyJpdiI6InNtS2EvM09JTDZlNlFVUHFPWlA2enc9PSIsInZhbHVlIjoiYlJwOENpeW13K3cwTU1QdTBiSzM1VEJRZ2JaSHorcy9OcXVWN2Y5ek8wT2JVeldJTkpXSlE1dStuay9FYmQ2UW5WK2I0bnMzYWdlUmNpeHltOWN5dERycjlyKzU1d3lwOUtUaEFoTFM4ZDNBZjlwSnFWY2lCa0hwSkFncUovVkgiLCJtYWMiOiJhYzkwZGI1NDFhMGJlMzYyOThlNzIwOWYxMGVmMWViNWYxNDVlOGEyOTAxMWM1ZGNkNDNjMDc2ZDFlYWIxNjRiIiwidGFnIjoiIn0%3D; expires=Mon, 30 Nov 2026 10:44:09 GMT; Max-Age=7200; path=/; samesite=lax
+Set-Cookie: farmatrace_session=eyJpdiI6Im9CZmYzMS9JQ2pTRktHcTAzVlBHY2c9PSIsInZhbHVlIjoibHRmU29EVUlGaTArREFXdkFrWDJjeDVud0VzNGUzelNKTTRhN2N5aVlJY1dzc0FxcTMwM1dDOE42a0dsMHhKNGkyZmVxQXU2aTgvdFU2MiszNzZhTWFDWWhyaTl4Sm9KY3dUUFNwM3l6VkxYeEJqL3Y5VldsWnVpdmorRExDcmsiLCJtYWMiOiI3ODA4ZjMxOWIzOWY3Yjg1MTM0NzJhY2MyMzdjYjNmNmZlOWY2NWJkMDM4NmJlZDQyZGVhYTc2YmMzZjMyZDYwIiwidGFnIjoiIn0%3D; expires=Mon, 30 Nov 2026 10:44:09 GMT; Max-Age=7200; path=/; httponly; samesite=lax
+
+</code></pre>
+				
+				
+			</details> <details class="response-body" open="open">
+				<summary>Response body (354 bytes)</summary>
+				
+				<pre><code>&lt;!DOCTYPE html&gt;
+&lt;html&gt;
+    &lt;head&gt;
+        &lt;meta charset=&quot;UTF-8&quot; /&gt;
+        &lt;meta http-equiv=&quot;refresh&quot; content=&quot;0;url=&#39;http://127.0.0.1:8000/login&#39;&quot; /&gt;
+
+        &lt;title&gt;Redirecting to http://127.0.0.1:8000/login&lt;/title&gt;
+    &lt;/head&gt;
+    &lt;body&gt;
+        Redirecting to &lt;a href=&quot;http://127.0.0.1:8000/login&quot;&gt;http://127.0.0.1:8000/login&lt;/a&gt;.
+    &lt;/body&gt;
+&lt;/html&gt;</code></pre>
+				
+				
+			</details></td>
+	</tr>
+	<tr>
+		<th scope="row">Parameter</th>
+		<td><pre><code>email</code></pre></td>
+	</tr>
+	
+	<tr>
+		<th scope="row">Evidence</th>
+		<td><pre><code>password</code></pre></td>
+	</tr>
+	<tr>
+		<th scope="row">Solution</th>
+		<td> 
+<p>Se trata de una alerta informativa y no de una vulnerabilidad, por lo que no hay nada que corregir.</p>
+ </td>
+	</tr>
+</table>
+
+											</details></li>
+									</ol>
+								</li>
+								
+							</ol>
+						</li>
+						
+					</ol>
+				</li>
+				
+				<li id="alerts--risk-0-confidence-2">
+					<h3>
+						<span>Risk</span>=<span
+							class="risk-level">Informativo</span>, <span>Confidence</span>=<span
+							class="confidence-level">Media</span> <span>(2)</span>
+					</h3>
+					<ol>
+						
+						<li class="alerts--site-li">
+							<h4>
+								<span class="site">http://127.0.0.1:8000</span> <span>(2)</span>
+							</h4>
+							<ol>
+								
+								<li>
+									<h5>
+										<a
+											href="#alert-type-9">Aplicación Web Moderna</a> <span>(1)</span>
+									</h5>
+									<ol>
+										<li><details>
+												<summary>
+													<span class="request-method-n-url">GET http://127.0.0.1:8000</span>
+												</summary>
+												
+<table class="alerts-table">
+	<tr>
+		<th scope="row">Alert tags</th>
+		<td>
+			<ul class="alert-tags-list">
+				<li>
+					 <span>POLICY_QA_STD = </span>
+				</li>
+				<li>
+					 <span>POLICY_PENTEST = </span>
+				</li>
+				<li>
+					<span><a href="https://www.zaproxy.org/docs/desktop/addons/common-library/alerttags/#systemic">SYSTEMIC</a></span> 
+				</li>
+				<li>
+					 <span>POLICY_DEV_STD = </span>
+				</li>
+			</ul>
+		</td>
+	</tr>
+	<tr>
+		<th scope="row">Alert description</th>
+		<td> 
+<p>The application appears to be a modern web application. If you need to explore it automatically then the Client Spider may well be more effective than the standard one.</p>
+ </td>
+	</tr>
+	<tr>
+		<th scope="row">Other info</th>
+		<td> 
+<p>No se han encontrado enlaces aunque sí scripts, lo que indica que se trata de una aplicación web moderna.</p>
+ </td>
+	</tr>
+	<tr>
+		<th scope="row">Request</th>
+		<td><details open="open">
+				<summary>Request line and header section (228 bytes)</summary>
+				
+				<pre><code>GET http://127.0.0.1:8000 HTTP/1.1
+host: 127.0.0.1:8000
+user-agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.0.0 Safari/537.36
+pragma: no-cache
+cache-control: no-cache
+
+</code></pre>
+				
+				
+			</details> <details class="request-body" open="open">
+				<summary>Request body (0 bytes)</summary>
+				
+				<pre><code></code></pre>
+				
+				
+			</details></td>
+	</tr>
+	<tr>
+		<th scope="row">Response</th>
+		<td><details open="open">
+				<summary>Status line and header section (1099 bytes)</summary>
+				
+				<pre><code>HTTP/1.1 200 OK
+Host: 127.0.0.1:8000
+Connection: close
+X-Powered-By: PHP/8.2.12
+Content-Type: text/html; charset=utf-8
+Cache-Control: no-cache, private
+Date: Mon, 30 Nov 2026 08:44:07 GMT
+Set-Cookie: XSRF-TOKEN=eyJpdiI6InZCWmVVUkpSK0tQRmxKeWpRWDB4Tmc9PSIsInZhbHVlIjoiM1Zmbzd3TlorWHVZaFM2TlplcTlCakdhVW56bzk2eTlEK0ZuTmptaXZMaXlYYkdOQlBYa0VYS2dJMlZMOHNsVldWQVZqaTZSK2MyK3k1STU3TFRNM1ZHSzlwTHFLM2Y5RCtQa3FiQmY4dWE2aTRqclpOdCtzS25WY2VmTEJGSUEiLCJtYWMiOiI2OWQ3ODQ5ODRiNGJlMjZhZjMyN2M0NjU5NTk2NTU1ZTQ5YTdmZGQzNmI4M2MwODNkNmZjYTQ0MThmZDQ5ZjdiIiwidGFnIjoiIn0%3D; expires=Mon, 30 Nov 2026 10:44:07 GMT; Max-Age=7200; path=/; samesite=lax
+Set-Cookie: farmatrace_session=eyJpdiI6IkFadm9RWm1NYm1PV25VVm5odmNCVnc9PSIsInZhbHVlIjoibHVTQXN6TC9UczlrV3ZGcDV0ZGVabHNYMVNpcUhRM0pYY3gxUGl0V1kwTVUxWDBzN2lqcmZsYWFodVhqblZHZlVXakt1em9OdVd4RE1mc21XZDQwUHlwVUtHS2tkcGZhOC9LQm1Sc24zTkQxZlNJMDZtbytSMUpZK1RiTGFlRU4iLCJtYWMiOiJmMTM1YjVmNjBmMWJiMzQyY2FiMzkxZmM1MDQ0NmEwOTcwYjE3ZGM0OTJhNWY4MDU1M2Q3M2M0N2VmYjcxNDRkIiwidGFnIjoiIn0%3D; expires=Mon, 30 Nov 2026 10:44:07 GMT; Max-Age=7200; path=/; httponly; samesite=lax
+
+</code></pre>
+				
+				
+			</details> <details class="response-body">
+				<summary>Response body (6500 bytes)</summary>
+				
+				<pre><code>&lt;!DOCTYPE html&gt;
+&lt;html lang=&quot;es&quot; class=&quot;h-full&quot;&gt;
+&lt;head&gt;
+    &lt;meta charset=&quot;utf-8&quot;&gt;
+    &lt;meta name=&quot;viewport&quot; content=&quot;width=device-width, initial-scale=1&quot;&gt;
+    &lt;meta name=&quot;csrf-token&quot; content=&quot;U4GhfdLm7uG0ORnr2zNinw6agbmQREAFjQCwHJOi&quot;&gt;
+    &lt;title&gt;Iniciar sesión · FarmaTrace&lt;/title&gt;
+    &lt;script src=&quot;https://cdn.tailwindcss.com&quot;&gt;&lt;/script&gt;
+    &lt;script&gt;
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        brand: {
+                            50:&#39;#ecfdf5&#39;,100:&#39;#d1fae5&#39;,400:&#39;#34d399&#39;,500:&#39;#10b981&#39;,
+                            600:&#39;#059669&#39;,700:&#39;#047857&#39;,800:&#39;#065f46&#39;,900:&#39;#064e3b&#39;
+                        }
+                    }
+                }
+            }
+        }
+    &lt;/script&gt;
+    &lt;link rel=&quot;preconnect&quot; href=&quot;https://fonts.googleapis.com&quot;&gt;
+    &lt;link href=&quot;https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;display=swap&quot; rel=&quot;stylesheet&quot;&gt;
+    &lt;style&gt;body{font-family:&#39;Inter&#39;,ui-sans-serif,system-ui,sans-serif}&lt;/style&gt;
+&lt;/head&gt;
+&lt;body class=&quot;h-full bg-slate-100&quot;&gt;
+    &lt;div class=&quot;min-h-full flex&quot;&gt;
+        
+        &lt;div class=&quot;hidden lg:flex lg:w-1/2 relative bg-gradient-to-br from-slate-900 via-slate-800 to-brand-800 text-white p-12 flex-col justify-between overflow-hidden&quot;&gt;
+            &lt;div class=&quot;absolute -top-24 -right-24 w-96 h-96 bg-brand-500/20 rounded-full blur-3xl&quot;&gt;&lt;/div&gt;
+            &lt;div class=&quot;absolute -bottom-32 -left-16 w-96 h-96 bg-brand-400/10 rounded-full blur-3xl&quot;&gt;&lt;/div&gt;
+            &lt;div class=&quot;relative z-10 flex items-center gap-3&quot;&gt;
+                &lt;div class=&quot;w-11 h-11 rounded-xl bg-brand-500 flex items-center justify-center shadow-lg&quot;&gt;
+                    &lt;svg class=&quot;w-7 h-7 text-white&quot; fill=&quot;none&quot; viewBox=&quot;0 0 24 24&quot; stroke=&quot;currentColor&quot; stroke-width=&quot;2&quot;&gt;
+                        &lt;path stroke-linecap=&quot;round&quot; stroke-linejoin=&quot;round&quot; d=&quot;M12 6v12m6-6H6&quot;/&gt;
+                    &lt;/svg&gt;
+                &lt;/div&gt;
+                &lt;span class=&quot;text-2xl font-extrabold tracking-tight&quot;&gt;Mi Botica&lt;/span&gt;
+            &lt;/div&gt;
+            &lt;div class=&quot;relative z-10&quot;&gt;
+                &lt;h1 class=&quot;text-4xl font-extrabold leading-tight&quot;&gt;Sistema de gestión&lt;br&gt;para tu farmacia&lt;/h1&gt;
+                &lt;p class=&quot;mt-4 text-slate-300 max-w-md&quot;&gt;Ventas, inventario, vencimientos, compras, clientes y reportes. Todo en un solo lugar, con control en tiempo real.&lt;/p&gt;
+                &lt;div class=&quot;mt-8 grid grid-cols-2 gap-4 max-w-md&quot;&gt;
+                    &lt;div class=&quot;bg-white/10 backdrop-blur rounded-xl p-4 border border-white/10&quot;&gt;
+                        &lt;p class=&quot;text-2xl font-bold&quot;&gt;POS&lt;/p&gt;
+                        &lt;p class=&quot;text-sm text-slate-300&quot;&gt;Punto de venta ágil&lt;/p&gt;
+                    &lt;/div&gt;
+                    &lt;div class=&quot;bg-white/10 backdrop-blur rounded-xl p-4 border border-white/10&quot;&gt;
+                        &lt;p class=&quot;text-2xl font-bold&quot;&gt;Stock&lt;/p&gt;
+                        &lt;p class=&quot;text-sm text-slate-300&quot;&gt;Lotes y vencimientos&lt;/p&gt;
+                    &lt;/div&gt;
+                &lt;/div&gt;
+            &lt;/div&gt;
+            &lt;p class=&quot;relative z-10 text-xs text-slate-400&quot;&gt;© 2026 Mi Botica · Todos los derechos reservados&lt;/p&gt;
+        &lt;/div&gt;
+
+        
+        &lt;div class=&quot;flex-1 flex items-center justify-center p-6 sm:p-12&quot;&gt;
+            &lt;div class=&quot;w-full max-w-md&quot;&gt;
+                &lt;div class=&quot;lg:hidden flex items-center gap-3 mb-8 justify-center&quot;&gt;
+                    &lt;div class=&quot;w-10 h-10 rounded-xl bg-brand-500 flex items-center justify-center&quot;&gt;
+                        &lt;svg class=&quot;w-6 h-6 text-white&quot; fill=&quot;none&quot; viewBox=&quot;0 0 24 24&quot; stroke=&quot;currentColor&quot; stroke-width=&quot;2&quot;&gt;
+                            &lt;path stroke-linecap=&quot;round&quot; stroke-linejoin=&quot;round&quot; d=&quot;M12 6v12m6-6H6&quot;/&gt;
+                        &lt;/svg&gt;
+                    &lt;/div&gt;
+                    &lt;span class=&quot;text-xl font-extrabold text-slate-800&quot;&gt;Mi Botica&lt;/span&gt;
+                &lt;/div&gt;
+
+                &lt;h2 class=&quot;text-2xl font-bold text-slate-800&quot;&gt;Bienvenido de nuevo&lt;/h2&gt;
+                &lt;p class=&quot;mt-1 text-sm text-slate-500&quot;&gt;Ingresa tus credenciales para acceder al sistema.&lt;/p&gt;
+
+                
+                &lt;form method=&quot;POST&quot; action=&quot;http://127.0.0.1:8000/login&quot; class=&quot;mt-8 space-y-5&quot;&gt;
+                    &lt;input type=&quot;hidden&quot; name=&quot;_token&quot; value=&quot;U4GhfdLm7uG0ORnr2zNinw6agbmQREAFjQCwHJOi&quot; autocomplete=&quot;off&quot;&gt;                    &lt;div&gt;
+                        &lt;label for=&quot;email&quot; class=&quot;block text-sm font-medium text-slate-700&quot;&gt;Correo electrónico&lt;/label&gt;
+                        &lt;input id=&quot;email&quot; name=&quot;email&quot; type=&quot;email&quot; value=&quot;&quot; required autofocus
+                               class=&quot;mt-1 block w-full rounded-lg border-slate-300 border px-3 py-2.5 text-slate-800 shadow-sm focus:border-brand-500 focus:ring-2 focus:ring-brand-500/30 focus:outline-none&quot;
+                               placeholder=&quot;admin@mibotica.test&quot;&gt;
+                    &lt;/div&gt;
+                    &lt;div&gt;
+                        &lt;label for=&quot;password&quot; class=&quot;block text-sm font-medium text-slate-700&quot;&gt;Contraseña&lt;/label&gt;
+                        &lt;input id=&quot;password&quot; name=&quot;password&quot; type=&quot;password&quot; required
+                               class=&quot;mt-1 block w-full rounded-lg border-slate-300 border px-3 py-2.5 text-slate-800 shadow-sm focus:border-brand-500 focus:ring-2 focus:ring-brand-500/30 focus:outline-none&quot;
+                               placeholder=&quot;••••••••&quot;&gt;
+                    &lt;/div&gt;
+                    &lt;div class=&quot;flex items-center justify-between&quot;&gt;
+                        &lt;label class=&quot;flex items-center gap-2 text-sm text-slate-600&quot;&gt;
+                            &lt;input type=&quot;checkbox&quot; name=&quot;remember&quot; class=&quot;rounded border-slate-300 text-brand-600 focus:ring-brand-500&quot;&gt;
+                            Recordarme
+                        &lt;/label&gt;
+                    &lt;/div&gt;
+                    &lt;button type=&quot;submit&quot;
+                            class=&quot;w-full rounded-lg bg-brand-600 px-4 py-2.5 text-white font-semibold shadow-sm hover:bg-brand-700 focus:outline-none focus:ring-2 focus:ring-brand-500/40 transition&quot;&gt;
+                        Iniciar sesión
+                    &lt;/button&gt;
+                &lt;/form&gt;
+
+                &lt;div class=&quot;mt-8 rounded-lg bg-slate-50 border border-slate-200 px-4 py-3 text-xs text-slate-500&quot;&gt;
+                    &lt;span class=&quot;font-semibold text-slate-600&quot;&gt;Credenciales de prueba:&lt;/span&gt;&lt;br&gt;
+                    admin@mibotica.test · contraseña: &lt;span class=&quot;font-mono&quot;&gt;password&lt;/span&gt;
+                &lt;/div&gt;
+            &lt;/div&gt;
+        &lt;/div&gt;
+    &lt;/div&gt;
+&lt;/body&gt;
+&lt;/html&gt;
+</code></pre>
+				
+				
+			</details></td>
+	</tr>
+	
+	
+	<tr>
+		<th scope="row">Evidence</th>
+		<td><pre><code>&lt;script src=&quot;https://cdn.tailwindcss.com&quot;&gt;&lt;/script&gt;</code></pre></td>
+	</tr>
+	<tr>
+		<th scope="row">Solution</th>
+		<td> 
+<p>Se trata de una alerta informativa, por lo que no es necesario realizar ningún cambio.</p>
+ </td>
+	</tr>
+</table>
+
+											</details></li>
+									</ol>
+								</li>
+								
+								<li>
+									<h5>
+										<a
+											href="#alert-type-11">Respuesta de Gestión de Sesión Identificada</a> <span>(1)</span>
+									</h5>
+									<ol>
+										<li><details>
+												<summary>
+													<span class="request-method-n-url">GET http://127.0.0.1:8000</span>
+												</summary>
+												
+<table class="alerts-table">
+	<tr>
+		<th scope="row">Alert tags</th>
+		<td>
+			<ul class="alert-tags-list">
+				
+			</ul>
+		</td>
+	</tr>
+	<tr>
+		<th scope="row">Alert description</th>
+		<td> 
+<p>Se ha identificado que la respuesta dada contiene un token de gestión de sesión. El campo &#39;Other Info&#39; contiene un conjunto de tokens de cabecera que pueden utilizarse en el método Header Based Session Management (gestión de sesión basado en cabecera). Si la petición se encuentra en un contexto que tiene un método Session Management establecido en &quot;Auto-Detect&quot;, esta regla cambiará la gestión de sesión para utilizar los tokens identificados.</p>
+ </td>
+	</tr>
+	<tr>
+		<th scope="row">Other info</th>
+		<td> 
+<p>cookie:farmatrace_session</p>
+
+<p>cookie:XSRF-TOKEN</p>
+ </td>
+	</tr>
+	<tr>
+		<th scope="row">Request</th>
+		<td><details open="open">
+				<summary>Request line and header section (228 bytes)</summary>
+				
+				<pre><code>GET http://127.0.0.1:8000 HTTP/1.1
+host: 127.0.0.1:8000
+user-agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.0.0 Safari/537.36
+pragma: no-cache
+cache-control: no-cache
+
+</code></pre>
+				
+				
+			</details> <details class="request-body" open="open">
+				<summary>Request body (0 bytes)</summary>
+				
+				<pre><code></code></pre>
+				
+				
+			</details></td>
+	</tr>
+	<tr>
+		<th scope="row">Response</th>
+		<td><details open="open">
+				<summary>Status line and header section (1099 bytes)</summary>
+				
+				<pre><code>HTTP/1.1 200 OK
+Host: 127.0.0.1:8000
+Connection: close
+X-Powered-By: PHP/8.2.12
+Content-Type: text/html; charset=utf-8
+Cache-Control: no-cache, private
+Date: Mon, 30 Nov 2026 08:44:07 GMT
+Set-Cookie: XSRF-TOKEN=eyJpdiI6InZCWmVVUkpSK0tQRmxKeWpRWDB4Tmc9PSIsInZhbHVlIjoiM1Zmbzd3TlorWHVZaFM2TlplcTlCakdhVW56bzk2eTlEK0ZuTmptaXZMaXlYYkdOQlBYa0VYS2dJMlZMOHNsVldWQVZqaTZSK2MyK3k1STU3TFRNM1ZHSzlwTHFLM2Y5RCtQa3FiQmY4dWE2aTRqclpOdCtzS25WY2VmTEJGSUEiLCJtYWMiOiI2OWQ3ODQ5ODRiNGJlMjZhZjMyN2M0NjU5NTk2NTU1ZTQ5YTdmZGQzNmI4M2MwODNkNmZjYTQ0MThmZDQ5ZjdiIiwidGFnIjoiIn0%3D; expires=Mon, 30 Nov 2026 10:44:07 GMT; Max-Age=7200; path=/; samesite=lax
+Set-Cookie: farmatrace_session=eyJpdiI6IkFadm9RWm1NYm1PV25VVm5odmNCVnc9PSIsInZhbHVlIjoibHVTQXN6TC9UczlrV3ZGcDV0ZGVabHNYMVNpcUhRM0pYY3gxUGl0V1kwTVUxWDBzN2lqcmZsYWFodVhqblZHZlVXakt1em9OdVd4RE1mc21XZDQwUHlwVUtHS2tkcGZhOC9LQm1Sc24zTkQxZlNJMDZtbytSMUpZK1RiTGFlRU4iLCJtYWMiOiJmMTM1YjVmNjBmMWJiMzQyY2FiMzkxZmM1MDQ0NmEwOTcwYjE3ZGM0OTJhNWY4MDU1M2Q3M2M0N2VmYjcxNDRkIiwidGFnIjoiIn0%3D; expires=Mon, 30 Nov 2026 10:44:07 GMT; Max-Age=7200; path=/; httponly; samesite=lax
+
+</code></pre>
+				
+				
+			</details> <details class="response-body">
+				<summary>Response body (6500 bytes)</summary>
+				
+				<pre><code>&lt;!DOCTYPE html&gt;
+&lt;html lang=&quot;es&quot; class=&quot;h-full&quot;&gt;
+&lt;head&gt;
+    &lt;meta charset=&quot;utf-8&quot;&gt;
+    &lt;meta name=&quot;viewport&quot; content=&quot;width=device-width, initial-scale=1&quot;&gt;
+    &lt;meta name=&quot;csrf-token&quot; content=&quot;U4GhfdLm7uG0ORnr2zNinw6agbmQREAFjQCwHJOi&quot;&gt;
+    &lt;title&gt;Iniciar sesión · FarmaTrace&lt;/title&gt;
+    &lt;script src=&quot;https://cdn.tailwindcss.com&quot;&gt;&lt;/script&gt;
+    &lt;script&gt;
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        brand: {
+                            50:&#39;#ecfdf5&#39;,100:&#39;#d1fae5&#39;,400:&#39;#34d399&#39;,500:&#39;#10b981&#39;,
+                            600:&#39;#059669&#39;,700:&#39;#047857&#39;,800:&#39;#065f46&#39;,900:&#39;#064e3b&#39;
+                        }
+                    }
+                }
+            }
+        }
+    &lt;/script&gt;
+    &lt;link rel=&quot;preconnect&quot; href=&quot;https://fonts.googleapis.com&quot;&gt;
+    &lt;link href=&quot;https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;display=swap&quot; rel=&quot;stylesheet&quot;&gt;
+    &lt;style&gt;body{font-family:&#39;Inter&#39;,ui-sans-serif,system-ui,sans-serif}&lt;/style&gt;
+&lt;/head&gt;
+&lt;body class=&quot;h-full bg-slate-100&quot;&gt;
+    &lt;div class=&quot;min-h-full flex&quot;&gt;
+        
+        &lt;div class=&quot;hidden lg:flex lg:w-1/2 relative bg-gradient-to-br from-slate-900 via-slate-800 to-brand-800 text-white p-12 flex-col justify-between overflow-hidden&quot;&gt;
+            &lt;div class=&quot;absolute -top-24 -right-24 w-96 h-96 bg-brand-500/20 rounded-full blur-3xl&quot;&gt;&lt;/div&gt;
+            &lt;div class=&quot;absolute -bottom-32 -left-16 w-96 h-96 bg-brand-400/10 rounded-full blur-3xl&quot;&gt;&lt;/div&gt;
+            &lt;div class=&quot;relative z-10 flex items-center gap-3&quot;&gt;
+                &lt;div class=&quot;w-11 h-11 rounded-xl bg-brand-500 flex items-center justify-center shadow-lg&quot;&gt;
+                    &lt;svg class=&quot;w-7 h-7 text-white&quot; fill=&quot;none&quot; viewBox=&quot;0 0 24 24&quot; stroke=&quot;currentColor&quot; stroke-width=&quot;2&quot;&gt;
+                        &lt;path stroke-linecap=&quot;round&quot; stroke-linejoin=&quot;round&quot; d=&quot;M12 6v12m6-6H6&quot;/&gt;
+                    &lt;/svg&gt;
+                &lt;/div&gt;
+                &lt;span class=&quot;text-2xl font-extrabold tracking-tight&quot;&gt;Mi Botica&lt;/span&gt;
+            &lt;/div&gt;
+            &lt;div class=&quot;relative z-10&quot;&gt;
+                &lt;h1 class=&quot;text-4xl font-extrabold leading-tight&quot;&gt;Sistema de gestión&lt;br&gt;para tu farmacia&lt;/h1&gt;
+                &lt;p class=&quot;mt-4 text-slate-300 max-w-md&quot;&gt;Ventas, inventario, vencimientos, compras, clientes y reportes. Todo en un solo lugar, con control en tiempo real.&lt;/p&gt;
+                &lt;div class=&quot;mt-8 grid grid-cols-2 gap-4 max-w-md&quot;&gt;
+                    &lt;div class=&quot;bg-white/10 backdrop-blur rounded-xl p-4 border border-white/10&quot;&gt;
+                        &lt;p class=&quot;text-2xl font-bold&quot;&gt;POS&lt;/p&gt;
+                        &lt;p class=&quot;text-sm text-slate-300&quot;&gt;Punto de venta ágil&lt;/p&gt;
+                    &lt;/div&gt;
+                    &lt;div class=&quot;bg-white/10 backdrop-blur rounded-xl p-4 border border-white/10&quot;&gt;
+                        &lt;p class=&quot;text-2xl font-bold&quot;&gt;Stock&lt;/p&gt;
+                        &lt;p class=&quot;text-sm text-slate-300&quot;&gt;Lotes y vencimientos&lt;/p&gt;
+                    &lt;/div&gt;
+                &lt;/div&gt;
+            &lt;/div&gt;
+            &lt;p class=&quot;relative z-10 text-xs text-slate-400&quot;&gt;© 2026 Mi Botica · Todos los derechos reservados&lt;/p&gt;
+        &lt;/div&gt;
+
+        
+        &lt;div class=&quot;flex-1 flex items-center justify-center p-6 sm:p-12&quot;&gt;
+            &lt;div class=&quot;w-full max-w-md&quot;&gt;
+                &lt;div class=&quot;lg:hidden flex items-center gap-3 mb-8 justify-center&quot;&gt;
+                    &lt;div class=&quot;w-10 h-10 rounded-xl bg-brand-500 flex items-center justify-center&quot;&gt;
+                        &lt;svg class=&quot;w-6 h-6 text-white&quot; fill=&quot;none&quot; viewBox=&quot;0 0 24 24&quot; stroke=&quot;currentColor&quot; stroke-width=&quot;2&quot;&gt;
+                            &lt;path stroke-linecap=&quot;round&quot; stroke-linejoin=&quot;round&quot; d=&quot;M12 6v12m6-6H6&quot;/&gt;
+                        &lt;/svg&gt;
+                    &lt;/div&gt;
+                    &lt;span class=&quot;text-xl font-extrabold text-slate-800&quot;&gt;Mi Botica&lt;/span&gt;
+                &lt;/div&gt;
+
+                &lt;h2 class=&quot;text-2xl font-bold text-slate-800&quot;&gt;Bienvenido de nuevo&lt;/h2&gt;
+                &lt;p class=&quot;mt-1 text-sm text-slate-500&quot;&gt;Ingresa tus credenciales para acceder al sistema.&lt;/p&gt;
+
+                
+                &lt;form method=&quot;POST&quot; action=&quot;http://127.0.0.1:8000/login&quot; class=&quot;mt-8 space-y-5&quot;&gt;
+                    &lt;input type=&quot;hidden&quot; name=&quot;_token&quot; value=&quot;U4GhfdLm7uG0ORnr2zNinw6agbmQREAFjQCwHJOi&quot; autocomplete=&quot;off&quot;&gt;                    &lt;div&gt;
+                        &lt;label for=&quot;email&quot; class=&quot;block text-sm font-medium text-slate-700&quot;&gt;Correo electrónico&lt;/label&gt;
+                        &lt;input id=&quot;email&quot; name=&quot;email&quot; type=&quot;email&quot; value=&quot;&quot; required autofocus
+                               class=&quot;mt-1 block w-full rounded-lg border-slate-300 border px-3 py-2.5 text-slate-800 shadow-sm focus:border-brand-500 focus:ring-2 focus:ring-brand-500/30 focus:outline-none&quot;
+                               placeholder=&quot;admin@mibotica.test&quot;&gt;
+                    &lt;/div&gt;
+                    &lt;div&gt;
+                        &lt;label for=&quot;password&quot; class=&quot;block text-sm font-medium text-slate-700&quot;&gt;Contraseña&lt;/label&gt;
+                        &lt;input id=&quot;password&quot; name=&quot;password&quot; type=&quot;password&quot; required
+                               class=&quot;mt-1 block w-full rounded-lg border-slate-300 border px-3 py-2.5 text-slate-800 shadow-sm focus:border-brand-500 focus:ring-2 focus:ring-brand-500/30 focus:outline-none&quot;
+                               placeholder=&quot;••••••••&quot;&gt;
+                    &lt;/div&gt;
+                    &lt;div class=&quot;flex items-center justify-between&quot;&gt;
+                        &lt;label class=&quot;flex items-center gap-2 text-sm text-slate-600&quot;&gt;
+                            &lt;input type=&quot;checkbox&quot; name=&quot;remember&quot; class=&quot;rounded border-slate-300 text-brand-600 focus:ring-brand-500&quot;&gt;
+                            Recordarme
+                        &lt;/label&gt;
+                    &lt;/div&gt;
+                    &lt;button type=&quot;submit&quot;
+                            class=&quot;w-full rounded-lg bg-brand-600 px-4 py-2.5 text-white font-semibold shadow-sm hover:bg-brand-700 focus:outline-none focus:ring-2 focus:ring-brand-500/40 transition&quot;&gt;
+                        Iniciar sesión
+                    &lt;/button&gt;
+                &lt;/form&gt;
+
+                &lt;div class=&quot;mt-8 rounded-lg bg-slate-50 border border-slate-200 px-4 py-3 text-xs text-slate-500&quot;&gt;
+                    &lt;span class=&quot;font-semibold text-slate-600&quot;&gt;Credenciales de prueba:&lt;/span&gt;&lt;br&gt;
+                    admin@mibotica.test · contraseña: &lt;span class=&quot;font-mono&quot;&gt;password&lt;/span&gt;
+                &lt;/div&gt;
+            &lt;/div&gt;
+        &lt;/div&gt;
+    &lt;/div&gt;
+&lt;/body&gt;
+&lt;/html&gt;
+</code></pre>
+				
+				
+			</details></td>
+	</tr>
+	<tr>
+		<th scope="row">Parameter</th>
+		<td><pre><code>farmatrace_session</code></pre></td>
+	</tr>
+	
+	<tr>
+		<th scope="row">Evidence</th>
+		<td><pre><code>farmatrace_session</code></pre></td>
+	</tr>
+	<tr>
+		<th scope="row">Solution</th>
+		<td> 
+<p>Se trata de una alerta informativa y no de una vulnerabilidad, por lo que no hay nada que corregir.</p>
+ </td>
+	</tr>
+</table>
+
+											</details></li>
+									</ol>
+								</li>
+								
+							</ol>
+						</li>
+						
+					</ol>
+				</li>
+				
+				
+				  
+			</ol>
+		</section>
+
+		<section id="appendix" class="appendix">
+			<h2>Appendix</h2>
+
+			<section id="alert-types" class="alert-types">
+				<h3>Alert Types</h3>
+				<p class="alert-types-intro">This section contains additional information on the types of alerts in the report.</p>
+				<ol>
+					<li
+						id="alert-type-0">
+						<h4>PHP Version with Known Vulnerabilities</h4>
+						<table class="alert-types-table">
+							<tr>
+								<th scope="row">Source</th>
+								<td>
+									
+									   <span>raised by a passive scanner</span> <span>(<a
+										href="https://www.zaproxy.org/docs/alerts/20020/">Server Side Technology Version with Known Vulnerabilities</a>)
+									</span>   
+								</td>
+							</tr>
+							<tr>
+								<th scope="row">CWE ID</th>
+								<td><a
+									href="https://cwe.mitre.org/data/definitions/1395.html">1395</a></td>
+							</tr>
+							<tr>
+								<th scope="row">WASC ID</th>
+								<td>13</td>
+							</tr>
+							<tr>
+								<th scope="row">Reference</th>
+								<td>
+									<ol>
+										<li><a
+											href="https://www.php.net/supported-versions.php">https://www.php.net/supported-versions.php</a></li>
+										<li><a
+											href="https://github.com/php/php-src/security/advisories">https://github.com/php/php-src/security/advisories</a></li>
+										<li><a
+											href="https://www.zaproxy.org/docs/desktop/addons/passive-scan-rules/php-known-vulnerabilities/#cve-2024-1874">https://www.zaproxy.org/docs/desktop/addons/passive-scan-rules/php-known-vulnerabilities/#cve-2024-1874</a></li>
+										<li><a
+											href="https://www.zaproxy.org/docs/desktop/addons/passive-scan-rules/php-known-vulnerabilities/#cve-2026-109618">https://www.zaproxy.org/docs/desktop/addons/passive-scan-rules/php-known-vulnerabilities/#cve-2026-109618</a></li>
+										<li><a
+											href="https://www.zaproxy.org/docs/desktop/addons/passive-scan-rules/php-known-vulnerabilities/#cve-2026-109619">https://www.zaproxy.org/docs/desktop/addons/passive-scan-rules/php-known-vulnerabilities/#cve-2026-109619</a></li>
+										<li><a
+											href="https://www.zaproxy.org/docs/desktop/addons/passive-scan-rules/php-known-vulnerabilities/#cve-2024-2757">https://www.zaproxy.org/docs/desktop/addons/passive-scan-rules/php-known-vulnerabilities/#cve-2024-2757</a></li>
+										<li><a
+											href="https://www.zaproxy.org/docs/desktop/addons/passive-scan-rules/php-known-vulnerabilities/#cve-2024-4577">https://www.zaproxy.org/docs/desktop/addons/passive-scan-rules/php-known-vulnerabilities/#cve-2024-4577</a></li>
+										<li><a
+											href="https://www.zaproxy.org/docs/desktop/addons/passive-scan-rules/php-known-vulnerabilities/#cve-2024-8929">https://www.zaproxy.org/docs/desktop/addons/passive-scan-rules/php-known-vulnerabilities/#cve-2024-8929</a></li>
+										<li><a
+											href="https://www.zaproxy.org/docs/desktop/addons/passive-scan-rules/php-known-vulnerabilities/#cve-2025-14179">https://www.zaproxy.org/docs/desktop/addons/passive-scan-rules/php-known-vulnerabilities/#cve-2025-14179</a></li>
+										<li><a
+											href="https://www.zaproxy.org/docs/desktop/addons/passive-scan-rules/php-known-vulnerabilities/#cve-2026-12184">https://www.zaproxy.org/docs/desktop/addons/passive-scan-rules/php-known-vulnerabilities/#cve-2026-12184</a></li>
+										<li><a
+											href="https://www.zaproxy.org/docs/desktop/addons/passive-scan-rules/php-known-vulnerabilities/#cve-2026-17543">https://www.zaproxy.org/docs/desktop/addons/passive-scan-rules/php-known-vulnerabilities/#cve-2026-17543</a></li>
+										<li><a
+											href="https://www.zaproxy.org/docs/desktop/addons/passive-scan-rules/php-known-vulnerabilities/#cve-2026-17544">https://www.zaproxy.org/docs/desktop/addons/passive-scan-rules/php-known-vulnerabilities/#cve-2026-17544</a></li>
+										<li><a
+											href="https://www.zaproxy.org/docs/desktop/addons/passive-scan-rules/php-known-vulnerabilities/#cve-2026-6722">https://www.zaproxy.org/docs/desktop/addons/passive-scan-rules/php-known-vulnerabilities/#cve-2026-6722</a></li>
+										<li><a
+											href="https://www.zaproxy.org/docs/desktop/addons/passive-scan-rules/php-known-vulnerabilities/#cve-2026-7263">https://www.zaproxy.org/docs/desktop/addons/passive-scan-rules/php-known-vulnerabilities/#cve-2026-7263</a></li>
+										<li><a
+											href="https://www.zaproxy.org/docs/desktop/addons/passive-scan-rules/php-known-vulnerabilities/#cve-2026-91765">https://www.zaproxy.org/docs/desktop/addons/passive-scan-rules/php-known-vulnerabilities/#cve-2026-91765</a></li>
+										<li><a
+											href="https://www.zaproxy.org/docs/desktop/addons/passive-scan-rules/php-known-vulnerabilities/#cve-2024-11233">https://www.zaproxy.org/docs/desktop/addons/passive-scan-rules/php-known-vulnerabilities/#cve-2024-11233</a></li>
+										<li><a
+											href="https://www.zaproxy.org/docs/desktop/addons/passive-scan-rules/php-known-vulnerabilities/#cve-2024-11234">https://www.zaproxy.org/docs/desktop/addons/passive-scan-rules/php-known-vulnerabilities/#cve-2024-11234</a></li>
+										<li><a
+											href="https://www.zaproxy.org/docs/desktop/addons/passive-scan-rules/php-known-vulnerabilities/#cve-2024-11235">https://www.zaproxy.org/docs/desktop/addons/passive-scan-rules/php-known-vulnerabilities/#cve-2024-11235</a></li>
+										<li><a
+											href="https://www.zaproxy.org/docs/desktop/addons/passive-scan-rules/php-known-vulnerabilities/#cve-2024-11236">https://www.zaproxy.org/docs/desktop/addons/passive-scan-rules/php-known-vulnerabilities/#cve-2024-11236</a></li>
+										<li><a
+											href="https://www.zaproxy.org/docs/desktop/addons/passive-scan-rules/php-known-vulnerabilities/#cve-2024-2408">https://www.zaproxy.org/docs/desktop/addons/passive-scan-rules/php-known-vulnerabilities/#cve-2024-2408</a></li>
+										<li><a
+											href="https://www.zaproxy.org/docs/desktop/addons/passive-scan-rules/php-known-vulnerabilities/#cve-2024-2756">https://www.zaproxy.org/docs/desktop/addons/passive-scan-rules/php-known-vulnerabilities/#cve-2024-2756</a></li>
+										<li><a
+											href="https://www.zaproxy.org/docs/desktop/addons/passive-scan-rules/php-known-vulnerabilities/#cve-2024-5458">https://www.zaproxy.org/docs/desktop/addons/passive-scan-rules/php-known-vulnerabilities/#cve-2024-5458</a></li>
+										<li><a
+											href="https://www.zaproxy.org/docs/desktop/addons/passive-scan-rules/php-known-vulnerabilities/#cve-2024-8926">https://www.zaproxy.org/docs/desktop/addons/passive-scan-rules/php-known-vulnerabilities/#cve-2024-8926</a></li>
+										<li><a
+											href="https://www.zaproxy.org/docs/desktop/addons/passive-scan-rules/php-known-vulnerabilities/#cve-2024-8927">https://www.zaproxy.org/docs/desktop/addons/passive-scan-rules/php-known-vulnerabilities/#cve-2024-8927</a></li>
+										<li><a
+											href="https://www.zaproxy.org/docs/desktop/addons/passive-scan-rules/php-known-vulnerabilities/#cve-2024-8932">https://www.zaproxy.org/docs/desktop/addons/passive-scan-rules/php-known-vulnerabilities/#cve-2024-8932</a></li>
+										<li><a
+											href="https://www.zaproxy.org/docs/desktop/addons/passive-scan-rules/php-known-vulnerabilities/#cve-2025-1217">https://www.zaproxy.org/docs/desktop/addons/passive-scan-rules/php-known-vulnerabilities/#cve-2025-1217</a></li>
+										<li><a
+											href="https://www.zaproxy.org/docs/desktop/addons/passive-scan-rules/php-known-vulnerabilities/#cve-2025-1219">https://www.zaproxy.org/docs/desktop/addons/passive-scan-rules/php-known-vulnerabilities/#cve-2025-1219</a></li>
+										<li><a
+											href="https://www.zaproxy.org/docs/desktop/addons/passive-scan-rules/php-known-vulnerabilities/#cve-2025-14177">https://www.zaproxy.org/docs/desktop/addons/passive-scan-rules/php-known-vulnerabilities/#cve-2025-14177</a></li>
+										<li><a
+											href="https://www.zaproxy.org/docs/desktop/addons/passive-scan-rules/php-known-vulnerabilities/#cve-2025-14178">https://www.zaproxy.org/docs/desktop/addons/passive-scan-rules/php-known-vulnerabilities/#cve-2025-14178</a></li>
+										<li><a
+											href="https://www.zaproxy.org/docs/desktop/addons/passive-scan-rules/php-known-vulnerabilities/#cve-2025-14180">https://www.zaproxy.org/docs/desktop/addons/passive-scan-rules/php-known-vulnerabilities/#cve-2025-14180</a></li>
+										<li><a
+											href="https://www.zaproxy.org/docs/desktop/addons/passive-scan-rules/php-known-vulnerabilities/#cve-2025-14181">https://www.zaproxy.org/docs/desktop/addons/passive-scan-rules/php-known-vulnerabilities/#cve-2025-14181</a></li>
+										<li><a
+											href="https://www.zaproxy.org/docs/desktop/addons/passive-scan-rules/php-known-vulnerabilities/#cve-2025-1734">https://www.zaproxy.org/docs/desktop/addons/passive-scan-rules/php-known-vulnerabilities/#cve-2025-1734</a></li>
+										<li><a
+											href="https://www.zaproxy.org/docs/desktop/addons/passive-scan-rules/php-known-vulnerabilities/#cve-2025-1735">https://www.zaproxy.org/docs/desktop/addons/passive-scan-rules/php-known-vulnerabilities/#cve-2025-1735</a></li>
+										<li><a
+											href="https://www.zaproxy.org/docs/desktop/addons/passive-scan-rules/php-known-vulnerabilities/#cve-2025-1736">https://www.zaproxy.org/docs/desktop/addons/passive-scan-rules/php-known-vulnerabilities/#cve-2025-1736</a></li>
+										<li><a
+											href="https://www.zaproxy.org/docs/desktop/addons/passive-scan-rules/php-known-vulnerabilities/#cve-2025-1861">https://www.zaproxy.org/docs/desktop/addons/passive-scan-rules/php-known-vulnerabilities/#cve-2025-1861</a></li>
+										<li><a
+											href="https://www.zaproxy.org/docs/desktop/addons/passive-scan-rules/php-known-vulnerabilities/#cve-2025-6491">https://www.zaproxy.org/docs/desktop/addons/passive-scan-rules/php-known-vulnerabilities/#cve-2025-6491</a></li>
+										<li><a
+											href="https://www.zaproxy.org/docs/desktop/addons/passive-scan-rules/php-known-vulnerabilities/#cve-2026-14355">https://www.zaproxy.org/docs/desktop/addons/passive-scan-rules/php-known-vulnerabilities/#cve-2026-14355</a></li>
+										<li><a
+											href="https://www.zaproxy.org/docs/desktop/addons/passive-scan-rules/php-known-vulnerabilities/#cve-2026-17545">https://www.zaproxy.org/docs/desktop/addons/passive-scan-rules/php-known-vulnerabilities/#cve-2026-17545</a></li>
+										<li><a
+											href="https://www.zaproxy.org/docs/desktop/addons/passive-scan-rules/php-known-vulnerabilities/#cve-2026-6103">https://www.zaproxy.org/docs/desktop/addons/passive-scan-rules/php-known-vulnerabilities/#cve-2026-6103</a></li>
+										<li><a
+											href="https://www.zaproxy.org/docs/desktop/addons/passive-scan-rules/php-known-vulnerabilities/#cve-2026-6104">https://www.zaproxy.org/docs/desktop/addons/passive-scan-rules/php-known-vulnerabilities/#cve-2026-6104</a></li>
+										<li><a
+											href="https://www.zaproxy.org/docs/desktop/addons/passive-scan-rules/php-known-vulnerabilities/#cve-2026-6735">https://www.zaproxy.org/docs/desktop/addons/passive-scan-rules/php-known-vulnerabilities/#cve-2026-6735</a></li>
+										<li><a
+											href="https://www.zaproxy.org/docs/desktop/addons/passive-scan-rules/php-known-vulnerabilities/#cve-2026-7258">https://www.zaproxy.org/docs/desktop/addons/passive-scan-rules/php-known-vulnerabilities/#cve-2026-7258</a></li>
+										<li><a
+											href="https://www.zaproxy.org/docs/desktop/addons/passive-scan-rules/php-known-vulnerabilities/#cve-2026-7260">https://www.zaproxy.org/docs/desktop/addons/passive-scan-rules/php-known-vulnerabilities/#cve-2026-7260</a></li>
+										<li><a
+											href="https://www.zaproxy.org/docs/desktop/addons/passive-scan-rules/php-known-vulnerabilities/#cve-2026-7261">https://www.zaproxy.org/docs/desktop/addons/passive-scan-rules/php-known-vulnerabilities/#cve-2026-7261</a></li>
+										<li><a
+											href="https://www.zaproxy.org/docs/desktop/addons/passive-scan-rules/php-known-vulnerabilities/#cve-2026-7262">https://www.zaproxy.org/docs/desktop/addons/passive-scan-rules/php-known-vulnerabilities/#cve-2026-7262</a></li>
+										<li><a
+											href="https://www.zaproxy.org/docs/desktop/addons/passive-scan-rules/php-known-vulnerabilities/#cve-2026-91766">https://www.zaproxy.org/docs/desktop/addons/passive-scan-rules/php-known-vulnerabilities/#cve-2026-91766</a></li>
+										<li><a
+											href="https://www.zaproxy.org/docs/desktop/addons/passive-scan-rules/php-known-vulnerabilities/#cve-2026-91767">https://www.zaproxy.org/docs/desktop/addons/passive-scan-rules/php-known-vulnerabilities/#cve-2026-91767</a></li>
+										<li><a
+											href="https://www.zaproxy.org/docs/desktop/addons/passive-scan-rules/php-known-vulnerabilities/#cve-2026-91768">https://www.zaproxy.org/docs/desktop/addons/passive-scan-rules/php-known-vulnerabilities/#cve-2026-91768</a></li>
+										<li><a
+											href="https://www.zaproxy.org/docs/desktop/addons/passive-scan-rules/php-known-vulnerabilities/#cve-2026-91769">https://www.zaproxy.org/docs/desktop/addons/passive-scan-rules/php-known-vulnerabilities/#cve-2026-91769</a></li>
+										<li><a
+											href="https://www.zaproxy.org/docs/desktop/addons/passive-scan-rules/php-known-vulnerabilities/#cve-2026-92842">https://www.zaproxy.org/docs/desktop/addons/passive-scan-rules/php-known-vulnerabilities/#cve-2026-92842</a></li>
+										<li><a
+											href="https://www.zaproxy.org/docs/desktop/addons/passive-scan-rules/php-known-vulnerabilities/#cve-2026-93682">https://www.zaproxy.org/docs/desktop/addons/passive-scan-rules/php-known-vulnerabilities/#cve-2026-93682</a></li>
+										<li><a
+											href="https://www.zaproxy.org/docs/desktop/addons/passive-scan-rules/php-known-vulnerabilities/#cve-2024-3096">https://www.zaproxy.org/docs/desktop/addons/passive-scan-rules/php-known-vulnerabilities/#cve-2024-3096</a></li>
+										<li><a
+											href="https://www.zaproxy.org/docs/desktop/addons/passive-scan-rules/php-known-vulnerabilities/#cve-2024-8925">https://www.zaproxy.org/docs/desktop/addons/passive-scan-rules/php-known-vulnerabilities/#cve-2024-8925</a></li>
+										<li><a
+											href="https://www.zaproxy.org/docs/desktop/addons/passive-scan-rules/php-known-vulnerabilities/#cve-2024-9026">https://www.zaproxy.org/docs/desktop/addons/passive-scan-rules/php-known-vulnerabilities/#cve-2024-9026</a></li>
+										<li><a
+											href="https://www.zaproxy.org/docs/desktop/addons/passive-scan-rules/php-known-vulnerabilities/#cve-2025-1218">https://www.zaproxy.org/docs/desktop/addons/passive-scan-rules/php-known-vulnerabilities/#cve-2025-1218</a></li>
+										<li><a
+											href="https://www.zaproxy.org/docs/desktop/addons/passive-scan-rules/php-known-vulnerabilities/#cve-2025-1220">https://www.zaproxy.org/docs/desktop/addons/passive-scan-rules/php-known-vulnerabilities/#cve-2025-1220</a></li>
+										<li><a
+											href="https://www.zaproxy.org/docs/desktop/addons/passive-scan-rules/php-known-vulnerabilities/#cve-2026-7259">https://www.zaproxy.org/docs/desktop/addons/passive-scan-rules/php-known-vulnerabilities/#cve-2026-7259</a></li>
+										<li><a
+											href="https://www.zaproxy.org/docs/desktop/addons/passive-scan-rules/php-known-vulnerabilities/#cve-2026-7568">https://www.zaproxy.org/docs/desktop/addons/passive-scan-rules/php-known-vulnerabilities/#cve-2026-7568</a></li>
+									</ol>
+								</td>
+							</tr>
+						</table>
+					</li>
+					<li
+						id="alert-type-1">
+						<h4>Cabecera Content Security Policy (CSP) no configurada</h4>
+						<table class="alert-types-table">
+							<tr>
+								<th scope="row">Source</th>
+								<td>
+									
+									   <span>raised by a passive scanner</span> <span>(<a
+										href="https://www.zaproxy.org/docs/alerts/10038/">Cabecera Content Security Policy (CSP) no configurada</a>)
+									</span>   
+								</td>
+							</tr>
+							<tr>
+								<th scope="row">CWE ID</th>
+								<td><a
+									href="https://cwe.mitre.org/data/definitions/693.html">693</a></td>
+							</tr>
+							<tr>
+								<th scope="row">WASC ID</th>
+								<td>15</td>
+							</tr>
+							<tr>
+								<th scope="row">Reference</th>
+								<td>
+									<ol>
+										<li><a
+											href="https://developer.mozilla.org/en-US/docs/Web/HTTP/Guides/CSP">https://developer.mozilla.org/en-US/docs/Web/HTTP/Guides/CSP</a></li>
+										<li><a
+											href="https://cheatsheetseries.owasp.org/cheatsheets/Content_Security_Policy_Cheat_Sheet.html">https://cheatsheetseries.owasp.org/cheatsheets/Content_Security_Policy_Cheat_Sheet.html</a></li>
+										<li><a
+											href="https://www.w3.org/TR/CSP/">https://www.w3.org/TR/CSP/</a></li>
+										<li><a
+											href="https://w3c.github.io/webappsec-csp/">https://w3c.github.io/webappsec-csp/</a></li>
+										<li><a
+											href="https://web.dev/articles/csp">https://web.dev/articles/csp</a></li>
+										<li><a
+											href="https://caniuse.com/#feat=contentsecuritypolicy">https://caniuse.com/#feat=contentsecuritypolicy</a></li>
+										<li><a
+											href="https://content-security-policy.com/">https://content-security-policy.com/</a></li>
+									</ol>
+								</td>
+							</tr>
+						</table>
+					</li>
+					<li
+						id="alert-type-2">
+						<h4>Falta atributo de integridad de recursos secundarios</h4>
+						<table class="alert-types-table">
+							<tr>
+								<th scope="row">Source</th>
+								<td>
+									
+									   <span>raised by a passive scanner</span> <span>(<a
+										href="https://www.zaproxy.org/docs/alerts/90003/">Falta atributo de integridad de recursos secundarios</a>)
+									</span>   
+								</td>
+							</tr>
+							<tr>
+								<th scope="row">CWE ID</th>
+								<td><a
+									href="https://cwe.mitre.org/data/definitions/345.html">345</a></td>
+							</tr>
+							<tr>
+								<th scope="row">WASC ID</th>
+								<td>15</td>
+							</tr>
+							<tr>
+								<th scope="row">Reference</th>
+								<td>
+									<ol>
+										<li><a
+											href="https://developer.mozilla.org/en-US/docs/Web/Security/Defenses/Subresource_Integrity">https://developer.mozilla.org/en-US/docs/Web/Security/Defenses/Subresource_Integrity</a></li>
+									</ol>
+								</td>
+							</tr>
+						</table>
+					</li>
+					<li
+						id="alert-type-3">
+						<h4>Falta de cabecera Anti-Clickjacking</h4>
+						<table class="alert-types-table">
+							<tr>
+								<th scope="row">Source</th>
+								<td>
+									
+									   <span>raised by a passive scanner</span> <span>(<a
+										href="https://www.zaproxy.org/docs/alerts/10020/">Cabecera Anti-Clickjacking</a>)
+									</span>   
+								</td>
+							</tr>
+							<tr>
+								<th scope="row">CWE ID</th>
+								<td><a
+									href="https://cwe.mitre.org/data/definitions/1021.html">1021</a></td>
+							</tr>
+							<tr>
+								<th scope="row">WASC ID</th>
+								<td>15</td>
+							</tr>
+							<tr>
+								<th scope="row">Reference</th>
+								<td>
+									<ol>
+										<li><a
+											href="https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Headers/X-Frame-Options">https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Headers/X-Frame-Options</a></li>
+									</ol>
+								</td>
+							</tr>
+						</table>
+					</li>
+					<li
+						id="alert-type-4">
+						<h4>Cookie Sin Flag HttpOnly</h4>
+						<table class="alert-types-table">
+							<tr>
+								<th scope="row">Source</th>
+								<td>
+									
+									   <span>raised by a passive scanner</span> <span>(<a
+										href="https://www.zaproxy.org/docs/alerts/10010/">Cookie Sin Flag HttpOnly</a>)
+									</span>   
+								</td>
+							</tr>
+							<tr>
+								<th scope="row">CWE ID</th>
+								<td><a
+									href="https://cwe.mitre.org/data/definitions/1004.html">1004</a></td>
+							</tr>
+							<tr>
+								<th scope="row">WASC ID</th>
+								<td>13</td>
+							</tr>
+							<tr>
+								<th scope="row">Reference</th>
+								<td>
+									<ol>
+										<li><a
+											href="https://owasp.org/www-community/HttpOnly">https://owasp.org/www-community/HttpOnly</a></li>
+									</ol>
+								</td>
+							</tr>
+						</table>
+					</li>
+					<li
+						id="alert-type-5">
+						<h4>El servidor divulga información mediante un campo(s) de encabezado de respuesta HTTP &#39;&#39;&#39;&#39;X-Powered-By&#39;&#39;&#39;&#39;</h4>
+						<table class="alert-types-table">
+							<tr>
+								<th scope="row">Source</th>
+								<td>
+									
+									   <span>raised by a passive scanner</span> <span>(<a
+										href="https://www.zaproxy.org/docs/alerts/10037/">El servidor divulga información mediante un campo(s) de encabezado de respuesta HTTP &#39;&#39;&#39;&#39;X-Powered-By&#39;&#39;&#39;&#39;</a>)
+									</span>   
+								</td>
+							</tr>
+							<tr>
+								<th scope="row">CWE ID</th>
+								<td><a
+									href="https://cwe.mitre.org/data/definitions/497.html">497</a></td>
+							</tr>
+							<tr>
+								<th scope="row">WASC ID</th>
+								<td>13</td>
+							</tr>
+							<tr>
+								<th scope="row">Reference</th>
+								<td>
+									<ol>
+										<li><a
+											href="https://owasp.org/www-project-web-security-testing-guide/v42/4-Web_Application_Security_Testing/01-Information_Gathering/08-Fingerprint_Web_Application_Framework">https://owasp.org/www-project-web-security-testing-guide/v42/4-Web_Application_Security_Testing/01-Information_Gathering/08-Fingerprint_Web_Application_Framework</a></li>
+										<li><a
+											href="https://www.troyhunt.com/shhh-dont-let-your-response-headers/">https://www.troyhunt.com/shhh-dont-let-your-response-headers/</a></li>
+									</ol>
+								</td>
+							</tr>
+						</table>
+					</li>
+					<li
+						id="alert-type-6">
+						<h4>Falta encabezado X-Content-Type-Options</h4>
+						<table class="alert-types-table">
+							<tr>
+								<th scope="row">Source</th>
+								<td>
+									
+									   <span>raised by a passive scanner</span> <span>(<a
+										href="https://www.zaproxy.org/docs/alerts/10021/">Falta encabezado X-Content-Type-Options</a>)
+									</span>   
+								</td>
+							</tr>
+							<tr>
+								<th scope="row">CWE ID</th>
+								<td><a
+									href="https://cwe.mitre.org/data/definitions/693.html">693</a></td>
+							</tr>
+							<tr>
+								<th scope="row">WASC ID</th>
+								<td>15</td>
+							</tr>
+							<tr>
+								<th scope="row">Reference</th>
+								<td>
+									<ol>
+										<li><a
+											href="https://learn.microsoft.com/en-us/previous-versions/windows/internet-explorer/ie-developer/compatibility/gg622941(v=vs.85)">https://learn.microsoft.com/en-us/previous-versions/windows/internet-explorer/ie-developer/compatibility/gg622941(v=vs.85)</a></li>
+										<li><a
+											href="https://owasp.org/www-community/Security_Headers">https://owasp.org/www-community/Security_Headers</a></li>
+									</ol>
+								</td>
+							</tr>
+						</table>
+					</li>
+					<li
+						id="alert-type-7">
+						<h4>Gran redirección detectada (posible fuga de información confidencial)</h4>
+						<table class="alert-types-table">
+							<tr>
+								<th scope="row">Source</th>
+								<td>
+									
+									   <span>raised by a passive scanner</span> <span>(<a
+										href="https://www.zaproxy.org/docs/alerts/10044/">Gran redirección detectada (posible fuga de información confidencial)</a>)
+									</span>   
+								</td>
+							</tr>
+							<tr>
+								<th scope="row">CWE ID</th>
+								<td><a
+									href="https://cwe.mitre.org/data/definitions/201.html">201</a></td>
+							</tr>
+							<tr>
+								<th scope="row">WASC ID</th>
+								<td>13</td>
+							</tr>
+							
+						</table>
+					</li>
+					<li
+						id="alert-type-8">
+						<h4>Inclusión de archivos fuente JavaScript entre dominios</h4>
+						<table class="alert-types-table">
+							<tr>
+								<th scope="row">Source</th>
+								<td>
+									
+									   <span>raised by a passive scanner</span> <span>(<a
+										href="https://www.zaproxy.org/docs/alerts/10017/">Inclusión de archivos fuente JavaScript entre dominios</a>)
+									</span>   
+								</td>
+							</tr>
+							<tr>
+								<th scope="row">CWE ID</th>
+								<td><a
+									href="https://cwe.mitre.org/data/definitions/829.html">829</a></td>
+							</tr>
+							<tr>
+								<th scope="row">WASC ID</th>
+								<td>15</td>
+							</tr>
+							
+						</table>
+					</li>
+					<li
+						id="alert-type-9">
+						<h4>Aplicación Web Moderna</h4>
+						<table class="alert-types-table">
+							<tr>
+								<th scope="row">Source</th>
+								<td>
+									
+									   <span>raised by a passive scanner</span> <span>(<a
+										href="https://www.zaproxy.org/docs/alerts/10109/">Aplicación Web Moderna</a>)
+									</span>   
+								</td>
+							</tr>
+							
+							
+							
+						</table>
+					</li>
+					<li
+						id="alert-type-10">
+						<h4>Petición de Autenticación Identificada</h4>
+						<table class="alert-types-table">
+							<tr>
+								<th scope="row">Source</th>
+								<td>
+									
+									   <span>raised by a passive scanner</span> <span>(<a
+										href="https://www.zaproxy.org/docs/alerts/10111/">Petición de Autenticación Identificada</a>)
+									</span>   
+								</td>
+							</tr>
+							
+							
+							<tr>
+								<th scope="row">Reference</th>
+								<td>
+									<ol>
+										<li><a
+											href="https://www.zaproxy.org/docs/desktop/addons/authentication-helper/auth-req-id/">https://www.zaproxy.org/docs/desktop/addons/authentication-helper/auth-req-id/</a></li>
+									</ol>
+								</td>
+							</tr>
+						</table>
+					</li>
+					<li
+						id="alert-type-11">
+						<h4>Respuesta de Gestión de Sesión Identificada</h4>
+						<table class="alert-types-table">
+							<tr>
+								<th scope="row">Source</th>
+								<td>
+									
+									   <span>raised by a passive scanner</span> <span>(<a
+										href="https://www.zaproxy.org/docs/alerts/10112/">Respuesta de Gestión de Sesión Identificada</a>)
+									</span>   
+								</td>
+							</tr>
+							
+							
+							<tr>
+								<th scope="row">Reference</th>
+								<td>
+									<ol>
+										<li><a
+											href="https://www.zaproxy.org/docs/desktop/addons/authentication-helper/session-mgmt-id/">https://www.zaproxy.org/docs/desktop/addons/authentication-helper/session-mgmt-id/</a></li>
+									</ol>
+								</td>
+							</tr>
+						</table>
+					</li>
+				</ol>
+			</section>
+		</section>
+		 
+	</main>
+</body>
+</html>
+
+
+
