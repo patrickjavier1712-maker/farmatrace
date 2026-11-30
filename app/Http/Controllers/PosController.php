@@ -66,13 +66,20 @@ class PosController extends Controller
             $venta = DB::transaction(function () use ($request, $items, $divisor, $serieBoleta, $serieFactura) {
                 $subtotalBruto = 0;
                 $lineas = [];
+                $conReceta = $request->boolean('con_receta');
 
                 foreach ($items as $item) {
                     $producto = Producto::lockForUpdate()->find($item['id'] ?? 0);
-                    $cantidad = max(1, (int) ($item['cantidad'] ?? 1));
+                    $cantidad = (int) ($item['cantidad'] ?? 0);
 
                     if (! $producto) {
                         throw new \RuntimeException('Uno de los productos ya no existe.');
+                    }
+                    if ($cantidad < 1) {
+                        throw new \RuntimeException("La cantidad para “{$producto->nombre}” debe ser mayor a cero.");
+                    }
+                    if ($producto->requiere_receta && ! $conReceta) {
+                        throw new \RuntimeException("El producto “{$producto->nombre}” requiere receta médica obligatoria.");
                     }
                     if ($producto->stock < $cantidad) {
                         throw new \RuntimeException("Stock insuficiente para “{$producto->nombre}” (disponible: {$producto->stock}).");
@@ -104,7 +111,7 @@ class PosController extends Controller
                     'total' => $total,
                     'metodo_pago' => $request->input('metodo_pago'),
                     'estado' => 'pagada',
-                    'con_receta' => $request->boolean('con_receta'),
+                    'con_receta' => $conReceta,
                 ]);
 
                 foreach ($lineas as $l) {
