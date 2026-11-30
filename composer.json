@@ -1,7 +1,7 @@
 {
-    "name": "botica/saas-botica",
+    "name": "farmatrace/farmatrace",
     "type": "project",
-    "description": "SaaS para gestión de Botica/Farmacia - Laravel + MySQL",
+    "description": "FarmaTrace - Sistema de gestión, inventario y trazabilidad farmacéutica",
     "keywords": ["laravel", "botica", "farmacia", "saas"],
     "license": "MIT",
     "require": {
